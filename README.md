@@ -6,6 +6,7 @@ Static JSON datasets from KCT, served as a free, read-only **API over public CDN
 |---|---|---|---|
 | AksaraGo question bank | [`aksara-go/`](aksara-go/) | 4,718 questions and answers across 15 learning games for SD, SMP, and SMA (dataset version 1.2.0) | [`aksara-go/README.md`](aksara-go/README.md) |
 | Sambung Titik content | [`sambung-titik/`](sambung-titik/) | Dot-to-dot shapes for 0-9, A-Z, a-z, plus cards, word banks, missions, quizzes, counting and Jagoan rules, unlock thresholds, and praise phrases for PAUD to grade 3 (dataset version 1.6.0) | [`sambung-titik/README.md`](sambung-titik/README.md) |
+| Jurnal Guru reference data | [`jurnal-guru/`](jurnal-guru/) | School levels (SD/MI to university) and 19 subject suggestions grouped as general and religion, each labelled with the levels it belongs to (dataset version 1.0.0) | [`jurnal-guru/README.md`](jurnal-guru/README.md) |
 
 The numbers above are a snapshot. Each dataset's `manifest.json` is always the source of truth for which files exist, their SHA-256 checksums, and review status.
 

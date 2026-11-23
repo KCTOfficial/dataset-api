@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "jenjang": [
+    {
+      "id": "sd-mi",
+      "label": "SD/MI"
+    },
+    {
+      "id": "smp-mts",
+      "label": "SMP/MTs"
+    },
+    {
+      "id": "sma-smk-ma",
+      "label": "SMA/SMK/MA"
+    },
+    {
+      "id": "kuliah",
+      "label": "Kuliah"
+    },
+    {
+      "id": "lainnya",
+      "label": "Lainnya",
+      "semua": true
+    }
+  ]
+}

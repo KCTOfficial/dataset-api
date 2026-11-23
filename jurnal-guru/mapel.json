@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "mapel": [
+    {
+      "id": "pancasila",
+      "nama": "Pendidikan Pancasila",
+      "kelompok": "umum",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma",
+        "kuliah"
+      ]
+    },
+    {
+      "id": "bahasa-indonesia",
+      "nama": "Bahasa Indonesia",
+      "kelompok": "umum",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma",
+        "kuliah"
+      ]
+    },
+    {
+      "id": "matematika",
+      "nama": "Matematika",
+      "kelompok": "umum",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma"
+      ]
+    },
+    {
+      "id": "bahasa-inggris",
+      "nama": "Bahasa Inggris",
+      "kelompok": "umum",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma",
+        "kuliah"
+      ]
+    },
+    {
+      "id": "pjok",
+      "nama": "PJOK",
+      "kelompok": "umum",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma"
+      ]
+    },
+    {
+      "id": "ipas",
+      "nama": "IPAS",
+      "kelompok": "umum",
+      "jenjang": [
+        "sd-mi"
+      ]
+    },
+    {
+      "id": "ipa",
+      "nama": "IPA",
+      "kelompok": "umum",
+      "jenjang": [
+        "smp-mts"
+      ]
+    },
+    {
+      "id": "ips",
+      "nama": "IPS",
+      "kelompok": "umum",
+      "jenjang": [
+        "smp-mts"
+      ]
+    },
+    {
+      "id": "informatika",
+      "nama": "Informatika",
+      "kelompok": "umum",
+      "jenjang": [
+        "smp-mts",
+        "sma-smk-ma"
+      ]
+    },
+    {
+      "id": "seni-budaya",
+      "nama": "Seni Budaya",
+      "kelompok": "umum",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma"
+      ]
+    },
+    {
+      "id": "prakarya",
+      "nama": "Prakarya",
+      "kelompok": "umum",
+      "jenjang": [
+        "smp-mts",
+        "sma-smk-ma"
+      ]
+    },
+    {
+      "id": "bahasa-daerah",
+      "nama": "Bahasa Daerah",
+      "kelompok": "umum",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma"
+      ]
+    },
+    {
+      "id": "muatan-lokal",
+      "nama": "Muatan Lokal",
+      "kelompok": "umum",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma"
+      ]
+    },
+    {
+      "id": "pai",
+      "nama": "PAI",
+      "kelompok": "agama",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma",
+        "kuliah"
+      ]
+    },
+    {
+      "id": "agama-kristen",
+      "nama": "Agama Kristen",
+      "kelompok": "agama",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma",
+        "kuliah"
+      ]
+    },
+    {
+      "id": "agama-katolik",
+      "nama": "Agama Katolik",
+      "kelompok": "agama",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma",
+        "kuliah"
+      ]
+    },
+    {
+      "id": "agama-hindu",
+      "nama": "Agama Hindu",
+      "kelompok": "agama",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma",
+        "kuliah"
+      ]
+    },
+    {
+      "id": "agama-buddha",
+      "nama": "Agama Buddha",
+      "kelompok": "agama",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma",
+        "kuliah"
+      ]
+    },
+    {
+      "id": "agama-khonghucu",
+      "nama": "Agama Khonghucu",
+      "kelompok": "agama",
+      "jenjang": [
+        "sd-mi",
+        "smp-mts",
+        "sma-smk-ma",
+        "kuliah"
+      ]
+    }
+  ]
+}
