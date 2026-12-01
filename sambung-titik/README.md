@@ -31,9 +31,10 @@ sambung-titik/
 +-- aturan.json            <- unlock threshold, Papan Bintang targets and labels, praise phrases
 +-- suara.json             <- spoken help sentences on the dashboard (for children who cannot read yet)
 +-- hadiah.json            <- Lemari Ayam rewards: mascot accessories unlocked by collected stars
++-- buku.json              <- Buku Latihan: one Jagoan practice book per school class, chapters in order
 ```
 
-Optional files (`kelas.json`, `hitung.json`, `jagoan.json`, `kelompok.json`, `aturan.json`, `suara.json`, `hadiah.json`) may be missing from older dataset versions; the app then uses built-in defaults identical to the first published values.
+Optional files (`kelas.json`, `hitung.json`, `jagoan.json`, `kelompok.json`, `aturan.json`, `suara.json`, `hadiah.json`, `buku.json`) may be missing from older dataset versions; the app then uses built-in defaults identical to the first published values.
 
 ## Manifest
 
@@ -132,13 +133,36 @@ Accessories for the child's mascot on the dashboard. A reward unlocks automatica
 - **`ambang`** (0–100000) is the collection needed. List rewards from the smallest threshold. Leaving an id out hides that reward; a child wearing it falls back to no item in that slot.
 - Status is `draft` while the thresholds are being tuned. The HTML prototype reads this file; the native app does not use it yet.
 
+### `buku.json`: Buku Latihan (Jagoan)
+
+```json
+{ "lancar": { "bintang": 3, "kali": 2 },
+  "buku": [ { "kelas": 1, "nama": "Buku Kelas 1", "ikon": "🐣", "warna": "#FFE3A8", "bab": [
+    { "id": "k1-tambah-10", "judul": "Tambah sampai 10", "ikon": "➕", "jenis": "hitung", "op": "+", "maks": 10, "gambar": true, "soal": 5 },
+    { "id": "k2-tulis-kalimat", "judul": "Tulis kalimat pendek", "ikon": "✏️", "jenis": "tulis", "misi": "kalimat-pendek", "soal": 3, "dari": { "misi": "kalimat-pendek" } }, … ] } ] }
+```
+
+One book per school class replaces the Kata & Kalimat and Berhitung cards. The app opens the book of the profile's class (Kelas 1 when empty or PAUD/TK); other books can be tried.
+
+- **Chapters** open in order: a chapter opens when the previous one has `minBintangBuka` stars. A chapter is "Lancar" after `lancar.kali` sessions with `lancar.bintang` stars. "Lanjut halaman" opens the first open chapter that is not Lancar.
+- **`id`** is permanent: progress is stored per chapter id. **`soal`** (1–10) is the number of questions in one session.
+- **`jenis`**: `hitung` (`op` `+`, `-`, `campur`, `cerita`, `cerita2` with `maks` 5–99; `×`, `÷` with `faktor` 2–10; optional `gambar`, `simpan`; `cerita2` also needs `cerita`: templates with `op` `×-`/`×+` and `{a}`, `{b}`, `{c}`, `{benda}`), `tulis` (`misi`: a writing mission in `misi.json`), and four kinds with a question bank `latihan` plus an optional instruction `tanya`:
+  - `susun-kata`: `text` = syllables joined by `-` (2–6, lowercase), e.g. `mem-per-ha-ti-kan`; the child writes the word after a correct answer.
+  - `susun-kalimat`: `text` = 2–8 pieces split by spaces; a piece is a word or `.` `?` `!` (`Adik main bola .`); the child writes the sentence in lowercase without punctuation.
+  - `lengkapi`: `text` = sentence, `blank` = the missing word (lowercase, written by the child), `pengecoh` = wrong choices.
+  - `pilih`: `text` = what is shown (a word, `bo-__`, a sentence), `blank` = answer, `pengecoh` (≥ 2), optional `gambar` (emoji) and `tulis` (the child writes the lowercase answer).
+  - Each chapter needs at least `soal` valid entries.
+- **`dari`** (optional): `{ "misi": id }` or `{ "hitung": id }`; the best old record of that practice becomes the chapter's starting stars (totals are not added twice).
+- Status is `draft`. The HTML prototype reads this file; the native app does not use it yet. Without this file the old cards stay.
+
 ### `aturan.json`: unlock threshold, Papan Bintang, praise
 
 ```json
 { "minBintangBuka": 2,
   "papanBintang": { "targetPerProfil": 20, "maksLabel": 2,
     "kelebihan": [ { "id": "rajin", "ikon": "✏️", "teks": "Rajin menulis", "min": 10 }, … ] },
-  "pujian": { "hebat": ["Hebat!", "Hebat sekali!"], "bagus": […], "cobaLagi": […], "benar": […], "salahHitung": […] } }
+  "pujian": { "hebat": ["Hebat!", "Hebat sekali!"], "bagus": […], "cobaLagi": […], "benar": […], "salahHitung": […] },
+  "nilaiTulis": { "bawaan": { "zona": 0.15, "luruh": 0.8, "bobotArah": 0.3 }, "krayon": { "zona": 0.2, "luruh": 1.0 } } }
 ```
 
 - **`minBintangBuka`** (1–3) is the stars needed to open the next post, zone, practice, or level. It is also the stars for a "passed" result. Raising it never re-locks content a child already has stars in.
@@ -159,6 +183,12 @@ Accessories for the child's mascot on the dashboard. A reward unlocks automatica
 
   - `teks` may use `{n}` for the number (≤ 30 chars).
   - Leaving an id out hides that label.
+- **`nilaiTulis`** (optional): how a written letter is scored.
+  - Score = `bobotArah` × Arah + (1 − `bobotArah`) × Rapi, then ≥ 85 → 3 stars, ≥ 65 → 2 stars, else 1.
+  - Each touch sample counts as fully neat within `zona` × tolerance of the path, then drops linearly to 0 at (`zona` + `luruh`) × tolerance.
+  - `bawaan` applies to every level; a level key (`krayon`, `pensil`, `pulpen`, `penaEmas`) overrides single fields.
+  - Ranges: `zona` 0–1, `luruh` 0.1–3, `bobotArah` 0–1.
+  - Without this key the app uses the values above. Stored scores are never recalculated.
 - **`pujian`**: each situation lists 1–10 phrases (≤ 40 chars). The app picks one at random each time.
   - `hebat`: 3 stars or passed.
   - `bagus`: 2 stars.

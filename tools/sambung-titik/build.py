@@ -39,6 +39,8 @@ KELOMPOK = ("kenalan", "menulis", "jagoan")
 # Label kelebihan Papan Bintang yang dikenal aplikasi (AturanPapan); dataset mengatur urutan, syarat, ikon, teks.
 KELEBIHAN = ("rajin", "teliti", "tekun", "susun", "hitung", "kenal", "semangat")
 PUJIAN = ("hebat", "bagus", "cobaLagi", "benar", "salahHitung")
+NILAI_TULIS_TINGKAT = ("bawaan", "krayon", "pensil", "pulpen", "penaEmas")
+NILAI_TULIS_RENTANG = {"zona": (0, 1), "luruh": (0.1, 3), "bobotArah": (0, 1)}
 # Kalimat suara dashboard (SuaraDashboard di aplikasi) dan penanda yang wajib ada di kalimat itu.
 SUARA_DASHBOARD = {
     "sapa": ("nama",), "sapaLanjut": (), "sapaTanpaNama": (), "main": (), "lanjut": (), "buku": (), "pemain": (),
@@ -54,6 +56,13 @@ HADIAH_GAMBAR = {
     "latar": ("taman", "pantai", "angkasa"),
 }
 MAKS_AMBANG_HADIAH = 100000
+# Buku Latihan: jenis bab dan operasi berhitung yang dikenal aplikasi. Jawaban berhitung paling banyak dua angka (99).
+JENIS_BAB = ("hitung", "tulis", "susun-kata", "susun-kalimat", "lengkapi", "pilih")
+OP_BAB = ("+", "-", "×", "÷", "campur", "cerita", "cerita2")
+# Bab yang soalnya dari bank `latihan` di bab itu; tanda baca boleh jadi kepingan susun kalimat.
+JENIS_BANK = ("susun-kata", "susun-kalimat", "lengkapi", "pilih")
+KECIL_RE = re.compile(r"^[a-z]+$")
+TOKEN_KALIMAT_RE = re.compile(r"^([A-Za-z]+|[.?!])$")
 
 
 class Problems:
@@ -169,6 +178,7 @@ def collect_ids(p: Problems, data: dict[str, dict], chars: dict[str, set[str]]) 
     check_aturan(p, data)
     check_suara(p, data)
     check_hadiah(p, data)
+    check_buku(p, data)
 
     # Daftar kelas (kelas.json): id angka unik dan label; dirujuk oleh `kelas` di misi.json dan kelas profil.
     kelas_ids: set[int] = set()
@@ -435,6 +445,27 @@ def check_aturan(p: Problems, data: dict[str, dict]) -> None:
     for key in pj:
         if key not in PUJIAN:
             p.add(rel, f"pujian.{key} tidak dikenal ({', '.join(PUJIAN)})")
+    # nilaiTulis (feature-nilai-tulisan-adil): parameter nilai Rapi/Arah per tingkat; opsional.
+    nt = doc.get("nilaiTulis")
+    if nt is None:
+        return
+    if not isinstance(nt, dict):
+        p.add(rel, "nilaiTulis harus objek")
+        return
+    for lvl, v in nt.items():
+        if lvl not in NILAI_TULIS_TINGKAT:
+            p.add(rel, f"nilaiTulis.{lvl} tidak dikenal ({', '.join(NILAI_TULIS_TINGKAT)})")
+            continue
+        if not isinstance(v, dict):
+            p.add(rel, f"nilaiTulis.{lvl} harus objek")
+            continue
+        for f, val in v.items():
+            if f not in NILAI_TULIS_RENTANG:
+                p.add(rel, f"nilaiTulis.{lvl}.{f} tidak dikenal ({', '.join(NILAI_TULIS_RENTANG)})")
+                continue
+            lo, hi = NILAI_TULIS_RENTANG[f]
+            if not isinstance(val, (int, float)) or isinstance(val, bool) or not lo <= val <= hi:
+                p.add(rel, f"nilaiTulis.{lvl}.{f} harus angka {lo} sampai {hi}: {val}")
 
 
 def check_suara(p: Problems, data: dict[str, dict]) -> None:
@@ -503,6 +534,167 @@ def check_hadiah(p: Problems, data: dict[str, dict]) -> None:
         for k in h:
             if k not in ("id", "slot", "nama", "ambang"):
                 p.add(rel, f"{w}: kunci {k} tidak dikenal")
+    unique(p, rel, ids)
+
+
+def cek_bank(p: Problems, rel: str, w: str, jenis: str, x: dict) -> None:
+    """Bank soal satu bab: bentuk tiap entri menurut jenis, dan cukup entri sah untuk satu sesi."""
+    if "tanya" in x and (not isinstance(x["tanya"], str) or not x["tanya"].strip() or len(x["tanya"]) > 60):
+        p.add(rel, f"{w}.tanya harus teks 1 sampai 60 karakter")
+    bank = x.get("latihan")
+    if not isinstance(bank, list) or not bank:
+        p.add(rel, f"{w}: latihan (bank soal) kosong")
+        return
+    ids, sah = [], 0
+    for e in bank:
+        we = f"{w} soal {e.get('id') if isinstance(e, dict) else e}"
+        if not isinstance(e, dict):
+            p.add(rel, f"{we}: harus objek")
+            continue
+        if isinstance(e.get("id"), str):
+            ids.append(e["id"])
+        t = e.get("text")
+        if not isinstance(t, str) or not t.strip() or len(t) > 120:
+            p.add(rel, f"{we}: text 1 sampai 120 karakter")
+            continue
+        if e.get("retired"):
+            continue
+        ok = True
+        if jenis == "susun-kata":
+            keping = t.split("-")
+            if not 2 <= len(keping) <= 6 or not all(KECIL_RE.match(k) for k in keping):
+                p.add(rel, f"{we}: susun kata harus 2 sampai 6 suku kata huruf kecil dipisah tanda hubung")
+                ok = False
+            ok = ok and len(set(keping)) > 1
+        elif jenis == "susun-kalimat":
+            keping = t.split()
+            if not 2 <= len(keping) <= 8 or not all(TOKEN_KALIMAT_RE.match(k) for k in keping):
+                p.add(rel, f"{we}: susun kalimat harus 2 sampai 8 kepingan (kata atau . ? !)")
+                ok = False
+            ok = ok and len(set(keping)) > 1
+        else:
+            blank, pengecoh = e.get("blank"), e.get("pengecoh", [])
+            if not isinstance(blank, str) or not blank.strip() or len(blank) > 20:
+                p.add(rel, f"{we}: blank (jawaban) 1 sampai 20 karakter")
+                continue
+            if not isinstance(pengecoh, list) or len(set(pengecoh)) != len(pengecoh) or blank in pengecoh or not all(isinstance(g, str) and g.strip() for g in pengecoh):
+                p.add(rel, f"{we}: pengecoh harus unik dan tidak sama dengan jawaban")
+                ok = False
+            if jenis == "lengkapi":
+                if blank not in t.split():
+                    p.add(rel, f"{we}: '{blank}' tidak ada di kalimat")
+                    ok = False
+                if not KECIL_RE.match(blank):
+                    p.add(rel, f"{we}: jawaban lengkapi ditulis anak, jadi harus huruf kecil")
+                    ok = False
+            else:
+                if len(pengecoh) < 2:
+                    p.add(rel, f"{we}: pilih butuh minimal 2 pengecoh")
+                    ok = False
+                if e.get("tulis") and not KECIL_RE.match(blank):
+                    p.add(rel, f"{we}: jawaban yang ditulis harus huruf kecil")
+                    ok = False
+                g = e.get("gambar")
+                if g is not None and (not isinstance(g, str) or not g.strip() or len(g) > 8):
+                    p.add(rel, f"{we}: gambar 1 sampai 8 karakter")
+        sah += 1 if ok else 0
+    unique(p, f"{rel} {w}", ids)
+    if isinstance(x.get("soal"), int) and sah < x["soal"]:
+        p.add(rel, f"{w}: hanya {sah} soal sah, butuh minimal {x['soal']}")
+
+
+def check_buku(p: Problems, data: dict[str, dict]) -> None:
+    """buku.json: Buku Latihan Jagoan, satu buku per kelas berisi bab berurutan."""
+    doc = data.get("buku.json")
+    if doc is None:
+        return
+    rel = "buku.json"
+
+    def angka(where: str, v, lo: int, hi: int) -> bool:
+        ok = isinstance(v, int) and not isinstance(v, bool) and lo <= v <= hi
+        if not ok:
+            p.add(rel, f"{where} harus angka {lo} sampai {hi}: {v}")
+        return ok
+
+    def teks(where: str, v, maks: int) -> None:
+        if not isinstance(v, str) or not v.strip() or len(v) > maks:
+            p.add(rel, f"{where} harus teks 1 sampai {maks} karakter")
+
+    lancar = doc.get("lancar", {})
+    angka("lancar.bintang", lancar.get("bintang"), 1, 3)
+    angka("lancar.kali", lancar.get("kali"), 1, 10)
+    misi = {m["id"]: m for m in data.get("misi.json", {}).get("misi", []) if not m.get("retired")}
+    hitung = {h["id"] for h in data.get("jagoan.json", {}).get("berhitung", {}).get("latihan", [])}
+    buku = doc.get("buku")
+    if not isinstance(buku, list) or not buku:
+        p.add(rel, "buku harus daftar berisi minimal 1 buku")
+        return
+    kelas, ids = [], []
+    for b in buku:
+        wb = f"buku {b.get('kelas')}"
+        if angka(f"{wb}.kelas", b.get("kelas"), 1, 9):
+            kelas.append(b["kelas"])
+        teks(f"{wb}.nama", b.get("nama"), 30)
+        teks(f"{wb}.ikon", b.get("ikon"), 8)
+        if not isinstance(b.get("warna"), str) or not HEX_RE.match(b["warna"]):
+            p.add(rel, f"{wb}.warna harus #RRGGBB")
+        bab = b.get("bab")
+        if not isinstance(bab, list) or not bab:
+            p.add(rel, f"{wb}: bab kosong")
+            continue
+        for x in bab:
+            w = f"{wb} bab {x.get('id')}"
+            if isinstance(x.get("id"), str):
+                ids.append(x["id"])
+            teks(f"{w}.judul", x.get("judul"), 40)
+            teks(f"{w}.ikon", x.get("ikon"), 8)
+            if "ket" in x:
+                teks(f"{w}.ket", x.get("ket"), 80)
+            angka(f"{w}.soal", x.get("soal"), 1, 10)
+            j = x.get("jenis")
+            if j not in JENIS_BAB:
+                p.add(rel, f"{w}: jenis harus salah satu dari {', '.join(JENIS_BAB)}")
+            elif j == "hitung":
+                op = x.get("op")
+                if op not in OP_BAB:
+                    p.add(rel, f"{w}: op harus salah satu dari {', '.join(OP_BAB)}")
+                elif op in ("×", "÷"):
+                    angka(f"{w}.faktor", x.get("faktor"), 2, 10)
+                else:
+                    angka(f"{w}.maks", x.get("maks"), 5, 99)
+            elif j == "tulis":
+                m = misi.get(x.get("misi"))
+                if m is None or m.get("jenis"):
+                    p.add(rel, f"{w}: misi menulis '{x.get('misi')}' tidak ada di misi.json")
+            if j in JENIS_BANK:
+                cek_bank(p, rel, w, j, x)
+            if j == "hitung" and x.get("op") == "cerita2":
+                cerita = x.get("cerita")
+                if not isinstance(cerita, list) or not cerita:
+                    p.add(rel, f"{w}: cerita2 butuh daftar cerita")
+                else:
+                    for c in cerita:
+                        t = c.get("teks") if isinstance(c, dict) else None
+                        if not isinstance(c, dict) or c.get("op") not in ("\u00d7-", "\u00d7+"):
+                            p.add(rel, f"{w}.cerita: op harus \u00d7- atau \u00d7+")
+                        elif not isinstance(t, str) or not t.strip() or len(t) > 200:
+                            p.add(rel, f"{w}.cerita: teks 1 sampai 200 karakter")
+                        else:
+                            lain = [m for m in PENANDA_RE.findall(t) if m not in ("a", "b", "c", "benda")]
+                            if lain or not all("{" + k + "}" in t for k in ("a", "b", "c")):
+                                p.add(rel, f"{w}.cerita: penanda harus {{a}}, {{b}}, {{c}} (dan boleh {{benda}})")
+            dari = x.get("dari")
+            if dari is not None:
+                if not isinstance(dari, dict) or len(dari) != 1:
+                    p.add(rel, f"{w}.dari harus satu dari {{misi}} atau {{hitung}}")
+                elif "misi" in dari and dari["misi"] not in misi:
+                    p.add(rel, f"{w}.dari: misi '{dari['misi']}' tidak ada")
+                elif "hitung" in dari and dari["hitung"] not in hitung:
+                    p.add(rel, f"{w}.dari: latihan berhitung '{dari['hitung']}' tidak ada di jagoan.json")
+                elif not ({"misi", "hitung"} & set(dari)):
+                    p.add(rel, f"{w}.dari harus {{misi}} atau {{hitung}}")
+    if len(set(kelas)) != len(kelas):
+        p.add(rel, "kelas buku kembar")
     unique(p, rel, ids)
 
 

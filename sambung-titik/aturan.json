@@ -68,5 +68,16 @@
     "salahHitung": [
       "Coba hitung lagi ya."
     ]
+  },
+  "nilaiTulis": {
+    "bawaan": {
+      "zona": 0.15,
+      "luruh": 0.8,
+      "bobotArah": 0.3
+    },
+    "krayon": {
+      "zona": 0.2,
+      "luruh": 1.0
+    }
   }
 }

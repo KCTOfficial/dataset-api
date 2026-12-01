@@ -55,6 +55,12 @@ Violations are printed as `<file>: <message>`.
   - at least one reward; unique ids;
   - each id is a known drawing for its slot (`topi`, `kacamata`, `leher`, `latar`);
   - `nama` 1–30 characters, `ambang` 0–100000, listed from the smallest threshold.
+- `buku.json`:
+  - unique class per book, `#RRGGBB` colour, unique chapter ids;
+  - known `jenis`; `hitung` with a known `op` and `maks` 5–99 or `faktor` 2–10;
+  - `tulis` and `dari` refer to existing missions and Berhitung practices;
+  - question banks: entry shape per kind (syllables, sentence pieces, answer in the sentence, ≥ 2 distractors, lowercase when written), unique ids, at least `soal` valid entries;
+  - `cerita2` templates use `{a}`, `{b}`, `{c}` (and `{benda}`).
 
 The app runs the same content checks when it downloads a new version. If one fails, it rejects that version and keeps the previous one.
 
