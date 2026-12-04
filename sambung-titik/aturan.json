@@ -71,13 +71,9 @@
   },
   "nilaiTulis": {
     "bawaan": {
-      "zona": 0.15,
-      "luruh": 0.8,
-      "bobotArah": 0.3
-    },
-    "krayon": {
-      "zona": 0.2,
-      "luruh": 1.0
+      "zona": 0.4,
+      "luruh": 1.6,
+      "bobotArah": 0.5
     }
   }
 }

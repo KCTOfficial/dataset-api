@@ -162,7 +162,7 @@ One book per school class replaces the Kata & Kalimat and Berhitung cards. The a
   "papanBintang": { "targetPerProfil": 20, "maksLabel": 2,
     "kelebihan": [ { "id": "rajin", "ikon": "✏️", "teks": "Rajin menulis", "min": 10 }, … ] },
   "pujian": { "hebat": ["Hebat!", "Hebat sekali!"], "bagus": […], "cobaLagi": […], "benar": […], "salahHitung": […] },
-  "nilaiTulis": { "bawaan": { "zona": 0.15, "luruh": 0.8, "bobotArah": 0.3 }, "krayon": { "zona": 0.2, "luruh": 1.0 } } }
+  "nilaiTulis": { "bawaan": { "zona": 0.4, "luruh": 1.6, "bobotArah": 0.5 } } }
 ```
 
 - **`minBintangBuka`** (1–3) is the stars needed to open the next post, zone, practice, or level. It is also the stars for a "passed" result. Raising it never re-locks content a child already has stars in.
