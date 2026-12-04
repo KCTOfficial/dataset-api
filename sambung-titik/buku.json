@@ -560,7 +560,7 @@
           "ikon": "🚂",
           "jenis": "susun-kalimat",
           "soal": 5,
-          "ket": "2–4 kata, kapital di awal, titik di akhir",
+          "ket": "2–4 kata, kapital di awal",
           "dari": {
             "misi": "susun-kalimat"
           },
@@ -568,63 +568,63 @@
           "latihan": [
             {
               "id": "sk-1",
-              "text": "Ibu ke kebun ."
+              "text": "Ibu ke kebun"
             },
             {
               "id": "sk-2",
-              "text": "Aku suka susu ."
+              "text": "Aku suka susu"
             },
             {
               "id": "sk-3",
-              "text": "Adik main bola ."
+              "text": "Adik main bola"
             },
             {
               "id": "sk-4",
-              "text": "Ayah baca buku ."
+              "text": "Ayah baca buku"
             },
             {
               "id": "sk-5",
-              "text": "Ibu masak nasi ."
+              "text": "Ibu masak nasi"
             },
             {
               "id": "sk-6",
-              "text": "Aku minum air ."
+              "text": "Aku minum air"
             },
             {
               "id": "sk-7",
-              "text": "Kucing tidur ."
+              "text": "Kucing tidur"
             },
             {
               "id": "sk-8",
-              "text": "Kakak makan roti ."
+              "text": "Kakak makan roti"
             },
             {
               "id": "sk-9",
-              "text": "Aku sikat gigi ."
+              "text": "Aku sikat gigi"
             },
             {
               "id": "sk-10",
-              "text": "Adik tidur siang ."
+              "text": "Adik tidur siang"
             },
             {
               "id": "sk-11",
-              "text": "Ayah minum kopi ."
+              "text": "Ayah minum kopi"
             },
             {
               "id": "sk-12",
-              "text": "Ibu cuci baju ."
+              "text": "Ibu cuci baju"
             },
             {
               "id": "sk-13",
-              "text": "Aku baca buku ."
+              "text": "Aku baca buku"
             },
             {
               "id": "sk-14",
-              "text": "Kami main bola ."
+              "text": "Kami main bola"
             },
             {
               "id": "sk-15",
-              "text": "Ayah pergi kerja ."
+              "text": "Ayah pergi kerja"
             }
           ]
         },
@@ -1011,51 +1011,51 @@
           "latihan": [
             {
               "id": "sp-1",
-              "text": "Ibu pergi ke pasar pagi ini ."
+              "text": "Ibu pergi ke pasar pagi ini"
             },
             {
               "id": "sp-2",
-              "text": "Adik main bola di taman ."
+              "text": "Adik main bola di taman"
             },
             {
               "id": "sp-3",
-              "text": "Ayah membaca koran di teras ."
+              "text": "Ayah membaca koran di teras"
             },
             {
               "id": "sp-4",
-              "text": "Kakak minum susu setiap pagi ."
+              "text": "Kakak minum susu setiap pagi"
             },
             {
               "id": "sp-5",
-              "text": "Kami belajar di kelas ."
+              "text": "Kami belajar di kelas"
             },
             {
               "id": "sp-6",
-              "text": "Nenek menyiram bunga di kebun ."
+              "text": "Nenek menyiram bunga di kebun"
             },
             {
               "id": "sp-7",
-              "text": "Paman pulang dari kota ."
+              "text": "Paman pulang dari kota"
             },
             {
               "id": "sp-8",
-              "text": "Aku makan nasi di dapur ."
+              "text": "Aku makan nasi di dapur"
             },
             {
               "id": "sp-9",
-              "text": "Kucing tidur di atas kursi ."
+              "text": "Kucing tidur di atas kursi"
             },
             {
               "id": "sp-10",
-              "text": "Budi menulis surat untuk ibu ."
+              "text": "Budi menulis surat untuk ibu"
             },
             {
               "id": "sp-11",
-              "text": "Ani membeli roti di toko ."
+              "text": "Ani membeli roti di toko"
             },
             {
               "id": "sp-12",
-              "text": "Pak guru mengajar di sekolah ."
+              "text": "Pak guru mengajar di sekolah"
             }
           ]
         },

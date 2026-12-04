@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "1.9.1",
+  "datasetVersion": "1.9.2",
   "files": [
     {
       "path": "aturan.json",
@@ -9,7 +9,7 @@
     },
     {
       "path": "buku.json",
-      "sha256": "5020f2ff9f918fe6beea19f0a46f8c978e29d0c8c6cd62b5d73ded9135e16a80",
+      "sha256": "ac3c93c1afcb735deb3497610b79487b50aee822aefb2cad8ec29de14143e3f6",
       "status": "draft"
     },
     {
