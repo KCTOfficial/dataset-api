@@ -1196,24 +1196,6 @@
       ]
     },
     {
-      "name": "Tarsius",
-      "emoji": null,
-      "idwiki": "Tarsius",
-      "enwiki": "Tarsier",
-      "facts": {
-        "region": "peralihan"
-      },
-      "evidence": {
-        "region": {
-          "id": "sulawesi",
-          "en": "sulawesi"
-        }
-      },
-      "excluded": [
-        "cls"
-      ]
-    },
-    {
       "name": "Cenderawasih",
       "emoji": null,
       "idwiki": "Cenderawasih",

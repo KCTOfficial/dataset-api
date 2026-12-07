@@ -150,60 +150,6 @@
       "explanation": "Perilaku ini sesuai dengan sila pertama: Ketuhanan Yang Maha Esa."
     },
     {
-      "id": "pancasila.sd-c.0009",
-      "difficulty": 2,
-      "prompt": {
-        "instruction": "Perilaku ini sesuai dengan sila ke berapa?",
-        "text": "Menolong teman yang terjatuh."
-      },
-      "answer": "sila kedua",
-      "payload": {
-        "options": [
-          "sila keempat",
-          "sila kedua",
-          "sila pertama",
-          "sila kelima"
-        ]
-      },
-      "explanation": "Perilaku ini sesuai dengan sila kedua: Kemanusiaan yang adil dan beradab."
-    },
-    {
-      "id": "pancasila.sd-c.0010",
-      "difficulty": 2,
-      "prompt": {
-        "instruction": "Perilaku ini sesuai dengan sila ke berapa?",
-        "text": "Menjenguk teman yang sedang sakit."
-      },
-      "answer": "sila kedua",
-      "payload": {
-        "options": [
-          "sila kedua",
-          "sila keempat",
-          "sila pertama",
-          "sila kelima"
-        ]
-      },
-      "explanation": "Perilaku ini sesuai dengan sila kedua: Kemanusiaan yang adil dan beradab."
-    },
-    {
-      "id": "pancasila.sd-c.0011",
-      "difficulty": 2,
-      "prompt": {
-        "instruction": "Perilaku ini sesuai dengan sila ke berapa?",
-        "text": "Tidak mengejek teman yang memiliki kekurangan."
-      },
-      "answer": "sila kedua",
-      "payload": {
-        "options": [
-          "sila keempat",
-          "sila kedua",
-          "sila kelima",
-          "sila ketiga"
-        ]
-      },
-      "explanation": "Perilaku ini sesuai dengan sila kedua: Kemanusiaan yang adil dan beradab."
-    },
-    {
       "id": "pancasila.sd-c.0012",
       "difficulty": 2,
       "prompt": {
@@ -217,24 +163,6 @@
           "sila ketiga",
           "sila keempat",
           "sila pertama"
-        ]
-      },
-      "explanation": "Perilaku ini sesuai dengan sila ketiga: Persatuan Indonesia."
-    },
-    {
-      "id": "pancasila.sd-c.0013",
-      "difficulty": 2,
-      "prompt": {
-        "instruction": "Perilaku ini sesuai dengan sila ke berapa?",
-        "text": "Mengikuti upacara bendera dengan tertib."
-      },
-      "answer": "sila ketiga",
-      "payload": {
-        "options": [
-          "sila kedua",
-          "sila kelima",
-          "sila ketiga",
-          "sila keempat"
         ]
       },
       "explanation": "Perilaku ini sesuai dengan sila ketiga: Persatuan Indonesia."
@@ -382,6 +310,78 @@
         ]
       },
       "explanation": "Perilaku ini sesuai dengan sila kelima: Keadilan sosial bagi seluruh rakyat Indonesia."
+    },
+    {
+      "id": "pancasila.sd-c.0030",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Perilaku ini sesuai dengan sila ke berapa?",
+        "text": "Bersikap tenggang rasa kepada teman."
+      },
+      "answer": "sila kedua",
+      "payload": {
+        "options": [
+          "sila keempat",
+          "sila kedua",
+          "sila pertama",
+          "sila kelima"
+        ]
+      },
+      "explanation": "Perilaku ini sesuai dengan sila kedua: Kemanusiaan yang adil dan beradab."
+    },
+    {
+      "id": "pancasila.sd-c.0031",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Perilaku ini sesuai dengan sila ke berapa?",
+        "text": "Tidak bersikap semena-mena kepada orang lain."
+      },
+      "answer": "sila kedua",
+      "payload": {
+        "options": [
+          "sila kedua",
+          "sila keempat",
+          "sila pertama",
+          "sila kelima"
+        ]
+      },
+      "explanation": "Perilaku ini sesuai dengan sila kedua: Kemanusiaan yang adil dan beradab."
+    },
+    {
+      "id": "pancasila.sd-c.0032",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Perilaku ini sesuai dengan sila ke berapa?",
+        "text": "Ikut kegiatan kemanusiaan, seperti menggalang bantuan untuk korban bencana."
+      },
+      "answer": "sila kedua",
+      "payload": {
+        "options": [
+          "sila keempat",
+          "sila kedua",
+          "sila kelima",
+          "sila ketiga"
+        ]
+      },
+      "explanation": "Perilaku ini sesuai dengan sila kedua: Kemanusiaan yang adil dan beradab."
+    },
+    {
+      "id": "pancasila.sd-c.0033",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Perilaku ini sesuai dengan sila ke berapa?",
+        "text": "Bergaul dengan teman dari berbagai suku demi persatuan bangsa."
+      },
+      "answer": "sila ketiga",
+      "payload": {
+        "options": [
+          "sila ketiga",
+          "sila pertama",
+          "sila kedua",
+          "sila keempat"
+        ]
+      },
+      "explanation": "Perilaku ini sesuai dengan sila ketiga: Persatuan Indonesia."
     },
     {
       "id": "pancasila.sd-c.0022",

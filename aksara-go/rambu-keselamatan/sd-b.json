@@ -294,24 +294,6 @@
       "explanation": "Rambu perintah memiliki warna dasar biru dengan lambang putih."
     },
     {
-      "id": "rambu-keselamatan.sd-b.0017",
-      "difficulty": 3,
-      "prompt": {
-        "instruction": "Apa warna dasar rambu ini?",
-        "text": "Rambu petunjuk"
-      },
-      "answer": "hijau",
-      "payload": {
-        "options": [
-          "kuning",
-          "hijau",
-          "putih",
-          "biru"
-        ]
-      },
-      "explanation": "Rambu petunjuk memiliki warna dasar hijau berisi nama tempat dan arah (petunjuk jurusan)."
-    },
-    {
       "id": "rambu-keselamatan.sd-b.0018",
       "difficulty": 3,
       "prompt": {
@@ -382,6 +364,24 @@
         ]
       },
       "explanation": "Rambu petunjuk digunakan untuk memandu pengguna jalan dan memberi informasi."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0036",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Apa warna dasar rambu petunjuk jurusan (berisi nama tempat dan arah)?"
+      },
+      "answer": "hijau",
+      "payload": {
+        "options": [
+          "kuning",
+          "hijau",
+          "putih",
+          "biru"
+        ]
+      },
+      "explanation": "Rambu petunjuk jurusan berwarna dasar hijau dengan tulisan putih. Rambu petunjuk lain bisa berwarna biru atau cokelat."
     },
     {
       "id": "rambu-keselamatan.sd-b.0022",

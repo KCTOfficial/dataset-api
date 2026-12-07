@@ -11,9 +11,9 @@ EASY_NUMBERS = ["110", "113", "118", "112"]
 PLAN = {
     "sd-a": [("light>meaning", 1), ("meaning>light", 1), ("single:lightCount", 1), ("number>service:easy", 2),
              ("service>number:easy", 2), ("single:zebra", 2), ("look>group", 3), ("sign>group:easy", 3)],
-    "sd-b": [("number>service", 1), ("service>number", 2), ("look>group", 2), ("group>base", 3),
+    "sd-b": [("number>service", 1), ("service>number", 2), ("look>group", 2), ("group>base", 3), ("single:petunjukJurusan", 3),
              ("purpose>group", 3), ("group>purpose", 4), ("sign>base:easy", 4)],
-    "sd-c": [("look>group", 1), ("group>base", 2), ("purpose>group", 2), ("group>purpose", 3),
+    "sd-c": [("look>group", 1), ("group>base", 2), ("single:petunjukJurusan", 2), ("purpose>group", 2), ("group>purpose", 3),
              ("sign>group:hard", 3), ("sign>base:hard", 4)],
 }
 
@@ -73,6 +73,8 @@ def questions(rng, segment):
                     out.append(_q(rng, d, kind, R.capitalize(g["look"]), g["label"], R.GROUP_LABELS,
                                   f"{R.capitalize(g['label'])} memiliki {g['look']}."))
                 elif kind == "group>base":
+                    if g["base"] not in R.UNIQUE_BASE_GROUPS_BASES:
+                        continue  # rambu petunjuk can also be blue or brown: no single defensible base color
                     out.append(_q(rng, d, kind, R.capitalize(g["label"]), g["base"], R.BASE_COLORS,
                                   f"{R.capitalize(g['label'])} memiliki {g['look']}."))
                 elif kind == "purpose>group":

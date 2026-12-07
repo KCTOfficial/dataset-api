@@ -46,6 +46,8 @@ SOURCES = [
      "url": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations"},
     {"title": "United Nations: Member States", "url": "https://www.un.org/en/about-us/member-states"},
     {"title": "Unicode Technical Standard #51: flag emoji sequences", "url": "https://unicode.org/reports/tr51/#Flags"},
+    {"title": "Unicode CLDR: nama wilayah bahasa Indonesia dan wilayah UN M49 (validasi silang nama dan benua)",
+     "url": "https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-localenames-full/main/id/territories.json"},
 ]
 
 

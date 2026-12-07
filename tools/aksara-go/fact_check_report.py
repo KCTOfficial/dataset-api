@@ -26,6 +26,13 @@ EXCLUDED_NOTES = [
     ("pancasila", "Kepala Garuda menoleh ke kanan", "found in only one source"),
     ("pancasila", "Capitalization of the sila", "transcriptions of the Pembukaan differ only in capitalization; "
                                                  "the list form is lowercase except 'Yang Maha Esa' and 'Indonesia'"),
+    ("dunia-hewan", "Tarsius as fauna Peralihan (asked in 1.3.0, retired in 1.3.1)",
+     "Horsfield's tarsier also lives in Sumatra and Borneo (Asiatis), per en.wikipedia; no single defensible region"),
+    ("pancasila", "'Menolong teman', 'Menjenguk teman sakit', 'Tidak mengejek teman' as sila 2; 'Upacara bendera' as sila 3 "
+                  "(asked in 1.3.0, retired in 1.3.1)",
+     "'Suka menolong' is a sila-5 butir (Tap MPR II/MPR/1978); the others are not butir; replaced by butir-based behaviors"),
+    ("rambu-keselamatan", "'Rambu petunjuk' -> base color green (asked in 1.3.0, retired in 1.3.1)",
+     "some rambu petunjuk are blue or brown (PM 13/2014); replaced by the specific 'rambu petunjuk jurusan'"),
     ("rambu-keselamatan", "Earthquake, flood, and fire safety steps", "no matching text found in the sources checked"),
     ("rambu-keselamatan", "'Nomor 112 untuk siapa?' and 112 as a distractor",
      "112 reaches every emergency service, so it has no single defensible answer"),

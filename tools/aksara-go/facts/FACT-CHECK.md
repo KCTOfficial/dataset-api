@@ -366,8 +366,6 @@ a keyword for it (shown as id / en). Habitat 'darat' for common land animals is 
 | Maleo | cls | aves | burung / bird | id: Maleo; en: Maleo |
 | Maleo | region | EXCLUDED | not confirmed by both articles | id: Maleo; en: Maleo |
 | Maleo | repro | EXCLUDED | not confirmed by both articles | id: Maleo; en: Maleo |
-| Tarsius | region | peralihan | sulawesi / sulawesi | id: Tarsius; en: Tarsier |
-| Tarsius | cls | EXCLUDED | not confirmed by both articles | id: Tarsius; en: Tarsier |
 | Cenderawasih | cls | aves | burung / bird | id: Cenderawasih; en: Bird-of-paradise |
 | Cenderawasih | region | australis | papua / new guinea | id: Cenderawasih; en: Bird-of-paradise |
 | Cenderawasih | repro | EXCLUDED | not confirmed by both articles | id: Cenderawasih; en: Bird-of-paradise |
@@ -451,12 +449,12 @@ Behavior examples (each tied to one sila by its own wording; please review):
 | Berdoa sebelum belajar sesuai agama masing-masing. | sila pertama |
 | Menghormati teman yang sedang beribadah. | sila pertama |
 | Tidak memaksakan agama kepada orang lain. | sila pertama |
-| Menolong teman yang terjatuh. | sila kedua |
-| Menjenguk teman yang sedang sakit. | sila kedua |
-| Tidak mengejek teman yang memiliki kekurangan. | sila kedua |
+| Bersikap tenggang rasa kepada teman. | sila kedua |
+| Tidak bersikap semena-mena kepada orang lain. | sila kedua |
+| Ikut kegiatan kemanusiaan, seperti menggalang bantuan untuk korban bencana. | sila kedua |
 | Bangga memakai produk buatan Indonesia. | sila ketiga |
-| Mengikuti upacara bendera dengan tertib. | sila ketiga |
 | Rela berkorban demi bangsa dan negara. | sila ketiga |
+| Bergaul dengan teman dari berbagai suku demi persatuan bangsa. | sila ketiga |
 | Memilih ketua kelas dengan musyawarah. | sila keempat |
 | Menerima hasil musyawarah dengan lapang dada. | sila keempat |
 | Tidak memaksakan kehendak saat rapat kelas. | sila keempat |
@@ -521,6 +519,7 @@ Ambulans juga bisa dihubungi di 119, jadi 119 tidak pernah dipakai sebagai pilih
 |---|---|
 | Di mana sebaiknya pejalan kaki menyeberang jalan? | di zebra cross (penyeberangan pejalan kaki) |
 | Lampu lalu lintas memiliki berapa warna lampu? | 3 |
+| Apa warna dasar rambu petunjuk jurusan (berisi nama tempat dan arah)? | hijau |
 
 ## Considered and excluded
 
@@ -533,6 +532,9 @@ Ambulans juga bisa dihubungi di 119, jadi 119 tidak pernah dipakai sebagai pilih
 | dunia-hewan | Reproduction 'bertelur dan melahirkan' (ovovivipar) as an answer | classification differs between species and sources; kept only as a wrong option |
 | pancasila | Kepala Garuda menoleh ke kanan | found in only one source |
 | pancasila | Capitalization of the sila | transcriptions of the Pembukaan differ only in capitalization; the list form is lowercase except 'Yang Maha Esa' and 'Indonesia' |
+| dunia-hewan | Tarsius as fauna Peralihan (asked in 1.3.0, retired in 1.3.1) | Horsfield's tarsier also lives in Sumatra and Borneo (Asiatis), per en.wikipedia; no single defensible region |
+| pancasila | 'Menolong teman', 'Menjenguk teman sakit', 'Tidak mengejek teman' as sila 2; 'Upacara bendera' as sila 3 (asked in 1.3.0, retired in 1.3.1) | 'Suka menolong' is a sila-5 butir (Tap MPR II/MPR/1978); the others are not butir; replaced by butir-based behaviors |
+| rambu-keselamatan | 'Rambu petunjuk' -> base color green (asked in 1.3.0, retired in 1.3.1) | some rambu petunjuk are blue or brown (PM 13/2014); replaced by the specific 'rambu petunjuk jurusan' |
 | rambu-keselamatan | Earthquake, flood, and fire safety steps | no matching text found in the sources checked |
 | rambu-keselamatan | 'Nomor 112 untuk siapa?' and 112 as a distractor | 112 reaches every emergency service, so it has no single defensible answer |
 | rambu-keselamatan | 119 as an option | also an ambulance number next to 118 |

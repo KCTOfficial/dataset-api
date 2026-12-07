@@ -1,5 +1,5 @@
 {
-  "note": "Sila text is word for word from the Pembukaan UUD 1945 (alinea keempat), written as a list: lowercase except 'Yang Maha Esa' and 'Indonesia' (transcriptions differ only in capitalization). Every fact lists at least two sources. Behavior examples are tied to one sila by its own wording and are marked for teacher review.",
+  "note": "Sila text is word for word from the Pembukaan UUD 1945 (alinea keempat), written as a list: lowercase except 'Yang Maha Esa' and 'Indonesia' (transcriptions differ only in capitalization). Every fact lists at least two sources. Behavior examples follow the butir pengamalan of exactly one sila (Tap MPR II/MPR/1978, as listed on id.wikipedia); behaviors whose butir sits under another sila too (e.g. 'suka menolong', which is a sila-5 butir) are not used.",
   "sources": {
     "uud": {
       "title": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, naskah asli (Pembukaan alinea keempat)",
@@ -48,6 +48,10 @@
     "en_raya": {
       "title": "Wikipedia: Indonesia Raya",
       "url": "https://en.wikipedia.org/wiki/Indonesia_Raya"
+    },
+    "id_p4": {
+      "title": "Wikipedia bahasa Indonesia: Pedoman Penghayatan dan Pengamalan Pancasila (butir pengamalan, Tap MPR II/MPR/1978)",
+      "url": "https://id.wikipedia.org/wiki/Pedoman_Penghayatan_dan_Pengamalan_Pancasila"
     }
   },
   "sila": [
@@ -743,15 +747,15 @@
     },
     {
       "sila": 2,
-      "text": "Menolong teman yang terjatuh."
+      "text": "Bersikap tenggang rasa kepada teman."
     },
     {
       "sila": 2,
-      "text": "Menjenguk teman yang sedang sakit."
+      "text": "Tidak bersikap semena-mena kepada orang lain."
     },
     {
       "sila": 2,
-      "text": "Tidak mengejek teman yang memiliki kekurangan."
+      "text": "Ikut kegiatan kemanusiaan, seperti menggalang bantuan untuk korban bencana."
     },
     {
       "sila": 3,
@@ -759,11 +763,11 @@
     },
     {
       "sila": 3,
-      "text": "Mengikuti upacara bendera dengan tertib."
+      "text": "Rela berkorban demi bangsa dan negara."
     },
     {
       "sila": 3,
-      "text": "Rela berkorban demi bangsa dan negara."
+      "text": "Bergaul dengan teman dari berbagai suku demi persatuan bangsa."
     },
     {
       "sila": 4,

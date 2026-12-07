@@ -461,23 +461,6 @@
       "explanation": "Jalak bali termasuk fauna Asiatis (Indonesia bagian barat)."
     },
     {
-      "id": "dunia-hewan.sd-c.0018",
-      "difficulty": 3,
-      "prompt": {
-        "instruction": "Hewan khas Indonesia ini termasuk fauna daerah mana?",
-        "text": "Tarsius"
-      },
-      "answer": "Peralihan (Indonesia bagian tengah)",
-      "payload": {
-        "options": [
-          "Asiatis (Indonesia bagian barat)",
-          "Australis (Indonesia bagian timur)",
-          "Peralihan (Indonesia bagian tengah)"
-        ]
-      },
-      "explanation": "Tarsius termasuk fauna Peralihan (Indonesia bagian tengah)."
-    },
-    {
       "id": "dunia-hewan.sd-c.0023",
       "difficulty": 3,
       "prompt": {
@@ -510,6 +493,23 @@
         ]
       },
       "explanation": "Harimau sumatra termasuk fauna Asiatis (Indonesia bagian barat)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0031",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan khas Indonesia ini termasuk fauna daerah mana?",
+        "text": "Orangutan"
+      },
+      "answer": "Asiatis (Indonesia bagian barat)",
+      "payload": {
+        "options": [
+          "Peralihan (Indonesia bagian tengah)",
+          "Asiatis (Indonesia bagian barat)",
+          "Australis (Indonesia bagian timur)"
+        ]
+      },
+      "explanation": "Orangutan termasuk fauna Asiatis (Indonesia bagian barat)."
     }
   ]
 }

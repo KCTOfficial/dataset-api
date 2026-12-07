@@ -320,5 +320,20 @@
       "enLabel": "Non-motorized vehicles only",
       "file": "ID Rambu perintah 6b7.svg"
     }
-  ]
+  ],
+  "petunjukJurusan": {
+    "text": "Apa warna dasar rambu petunjuk jurusan (berisi nama tempat dan arah)?",
+    "answer": "hijau",
+    "options": [
+      "hijau",
+      "biru",
+      "kuning",
+      "putih"
+    ],
+    "sources": [
+      "id_rambu",
+      "en_rambu"
+    ],
+    "explanation": "Rambu petunjuk jurusan berwarna dasar hijau dengan tulisan putih. Rambu petunjuk lain bisa berwarna biru atau cokelat."
+  }
 }

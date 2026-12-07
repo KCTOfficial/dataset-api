@@ -504,7 +504,10 @@ def _rambu_expected(text):
             return {"group": g["label"], "base": g["base"]}, None
     for g in groups:
         if text == cap(g["label"]):
-            return {"base": g["base"], "purpose": g["purpose"]}, None
+            expected = {"purpose": g["purpose"]}
+            if g["base"] in rambu.UNIQUE_BASE_GROUPS_BASES:
+                expected["base"] = g["base"]
+            return expected, None
     return None
 
 

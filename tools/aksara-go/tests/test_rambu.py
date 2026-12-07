@@ -71,6 +71,14 @@ class RambuScenarios(unittest.TestCase):
         self.assertTrue(any("same fact list" in m for m in messages(report, "rambu-keselamatan.sd-b.0004")))
         self.assertTrue(any("not a fact" in m for m in messages(report, "rambu-keselamatan.sd-b.0005")))
 
+    def test_petunjuk_has_no_single_base_color(self):
+        """Some rambu petunjuk are blue or brown, so only the specific 'petunjuk jurusan' is asked for green."""
+        bad = q(4, "Rambu petunjuk", "hijau", list(R.BASE_COLORS), difficulty=3)
+        good = q(5, R.DATA["petunjukJurusan"]["text"], "hijau", list(R.DATA["petunjukJurusan"]["options"]), difficulty=3)
+        report = validate("sd-b", clean() + [bad, good])
+        self.assertTrue(any("does not fit this prompt" in m for m in messages(report, "rambu-keselamatan.sd-b.0004")))
+        self.assertEqual(messages(report, "rambu-keselamatan.sd-b.0005"), [])
+
     def test_119_never_an_option(self):
         bad = q(4, "Ambulans", "118", ["118", "119", "110", "113"], difficulty=3)
         report = validate("sd-b", clean() + [bad])

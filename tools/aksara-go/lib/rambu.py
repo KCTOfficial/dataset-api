@@ -13,10 +13,13 @@ GROUPS = DATA["groups"]
 LIGHTS = DATA["lights"]
 EMERGENCY = DATA["emergency"]
 SIGNS = DATA["signs"]
-SINGLES = {DATA["zebra"]["text"]: DATA["zebra"], DATA["lightCount"]["text"]: DATA["lightCount"]}
+SINGLES = {DATA[k]["text"]: DATA[k] for k in ("zebra", "lightCount", "petunjukJurusan")}
 GROUP_LABELS = [g["label"] for g in GROUPS.values()]
 BASE_COLORS = ["putih", "biru", "kuning", "hijau"]
 FORBIDDEN_NUMBERS = {"119"}  # also an ambulance number, so never a distractor
+# Groups whose base color is the same for every sign of the group. Rambu petunjuk is not one of them: besides
+# green (jurusan), some petunjuk signs are blue and tourism ones brown (PM 13/2014, as listed on id.wikipedia).
+UNIQUE_BASE_GROUPS_BASES = {"kuning", "putih", "biru"}
 UMBRELLA_NUMBER = "112"  # reaches every service, so never a distractor and never asked "for whom"
 
 INSTRUCTIONS = {
