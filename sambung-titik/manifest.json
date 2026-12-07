@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.9.2",
+  "files": [
+    {
+      "path": "aturan.json",
+      "sha256": "a79abf9665a4e4399a52d78dba1cecdd7f583013a213915f228351ee24916ff0",
+      "status": "reviewed"
+    },
+    {
+      "path": "buku.json",
+      "sha256": "ac3c93c1afcb735deb3497610b79487b50aee822aefb2cad8ec29de14143e3f6",
+      "status": "draft"
+    },
+    {
+      "path": "ejaan.json",
+      "sha256": "70175b76f47436693fd2c8205b40cb864b0501801dc3fc4964031f780ab0a79b",
+      "status": "reviewed"
+    },
+    {
+      "path": "gambar.json",
+      "sha256": "80bf24f756fd8b71f1cc38fbe3d5639f45870f7fb0497c77e903e3686268fdf2",
+      "status": "draft"
+    },
+    {
+      "path": "glyph/angka.json",
+      "sha256": "cb7636a820f8c4e8e6d42fe3b94fda5d11c331ed73b512ca3809efc426bed066",
+      "status": "reviewed"
+    },
+    {
+      "path": "glyph/kapital.json",
+      "sha256": "cde546d9e86bbdf6ff8b5f012f9b055b5d35425935bd187e6ac139c6a9a654e0",
+      "status": "reviewed"
+    },
+    {
+      "path": "glyph/kecil.json",
+      "sha256": "6073b34f2cc9a5b3196304ef451f8b52b94dbfbde04ab6cd909673e4dffad119",
+      "status": "reviewed"
+    },
+    {
+      "path": "hadiah.json",
+      "sha256": "1ef63ea23142b402d1123633e342804cb7425a353f068a109bd811599aa343c3",
+      "status": "draft"
+    },
+    {
+      "path": "hitung.json",
+      "sha256": "71f9e1e4bb55a690f144f780924737a5365cadc2316c06036bb78b4fe9fc9543",
+      "status": "reviewed"
+    },
+    {
+      "path": "jagoan.json",
+      "sha256": "85deab7fa279403d5684781ffe2ba66aae626f2cc59f847bcbc3e051942a6695",
+      "status": "reviewed"
+    },
+    {
+      "path": "kartu.json",
+      "sha256": "b8cfce6b6efe359e9f23b0dd2edc45d0deb462e5efc56a3e06c200b90c69c316",
+      "status": "reviewed"
+    },
+    {
+      "path": "kata/barang.json",
+      "sha256": "4c082819fdb9d5cf09b5e1898b0e37e3873754dbca425155edd479414d0ec61a",
+      "status": "reviewed"
+    },
+    {
+      "path": "kata/buah.json",
+      "sha256": "ace95241533c3f0abc77982650261a36904650b46af2f4bf7f440791bfbfd16a",
+      "status": "reviewed"
+    },
+    {
+      "path": "kata/hewan.json",
+      "sha256": "0e761faf969b0e3e639bace055c521a5e989602a44ae2d0b2c406e8bf9825556",
+      "status": "reviewed"
+    },
+    {
+      "path": "kata/kendaraan.json",
+      "sha256": "d54579a0db1e29ea724dc866496d2160f87b07ed8d2244330338d61284782988",
+      "status": "reviewed"
+    },
+    {
+      "path": "kata/makanan.json",
+      "sha256": "bee112405af2e8823479ae66ff1b39c8fb2624b634ce7983c4e37cfac8f40acd",
+      "status": "reviewed"
+    },
+    {
+      "path": "kelas.json",
+      "sha256": "3e539a6e2b0c45332b7401ffd12721fac4cbc2597c99ac23effd6e79ded17187",
+      "status": "draft"
+    },
+    {
+      "path": "kelompok.json",
+      "sha256": "134ffa1f25b751f40124cc340cf57d0ce866d50371e34e2252b8a6654ffd859e",
+      "status": "reviewed"
+    },
+    {
+      "path": "menulis-dasar.json",
+      "sha256": "0572548c282de2f66849a0a488a301c8b82bc2b110b1d2c75056f1824eb7f6a7",
+      "status": "reviewed"
+    },
+    {
+      "path": "misi.json",
+      "sha256": "a88a7e8f7f6425efe866e074a5d2976b3473c49b4e032f4e80f95a8d10bda7ed",
+      "status": "draft"
+    },
+    {
+      "path": "suara.json",
+      "sha256": "0d4eb3d60a96fe3c28264df8303f53a48efde6a2783c19785e08263f535a83b5",
+      "status": "reviewed"
+    }
+  ]
+}

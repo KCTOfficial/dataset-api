@@ -1,0 +1,30 @@
+{
+  "jenjang": [
+    "sd-mi",
+    "smp-mts",
+    "sma-smk-ma",
+    "kuliah",
+    "lainnya"
+  ],
+  "mapel": [
+    "pancasila",
+    "bahasa-indonesia",
+    "matematika",
+    "bahasa-inggris",
+    "pjok",
+    "ipas",
+    "ipa",
+    "ips",
+    "informatika",
+    "seni-budaya",
+    "prakarya",
+    "bahasa-daerah",
+    "muatan-lokal",
+    "pai",
+    "agama-kristen",
+    "agama-katolik",
+    "agama-hindu",
+    "agama-buddha",
+    "agama-khonghucu"
+  ]
+}

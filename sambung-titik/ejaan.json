@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "huruf": {
+    "a": "a",
+    "b": "bé",
+    "c": "ce",
+    "d": "dé",
+    "e": "e",
+    "f": "ef",
+    "g": "ge",
+    "h": "ha",
+    "i": "i",
+    "j": "je",
+    "k": "ka",
+    "l": "el",
+    "m": "em",
+    "n": "en",
+    "o": "o",
+    "p": "pé",
+    "q": "ki",
+    "r": "er",
+    "s": "es",
+    "t": "te",
+    "u": "u",
+    "v": "ve",
+    "w": "wé",
+    "x": "eks",
+    "y": "ye",
+    "z": "zet"
+  },
+  "angka": [
+    "nol",
+    "satu",
+    "dua",
+    "tiga",
+    "empat",
+    "lima",
+    "enam",
+    "tujuh",
+    "delapan",
+    "sembilan"
+  ]
+}

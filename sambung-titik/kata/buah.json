@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "kartu": "buah",
+  "mode": "tetap",
+  "zona": {
+    "krayon": [
+      "pir",
+      "apel",
+      "ceri"
+    ],
+    "pensil": [
+      "kiwi",
+      "jeruk",
+      "lemon"
+    ],
+    "pulpen": [
+      "melon",
+      "nanas",
+      "pisang"
+    ]
+  }
+}

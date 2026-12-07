@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.0.0",
+  "files": [
+    {
+      "path": "jenjang.json",
+      "sha256": "d64adc4d1efe6c13aa3ee17a7f193b8ea08f5935197872f51584a51e9c830e80",
+      "status": "draft"
+    },
+    {
+      "path": "mapel.json",
+      "sha256": "c8157ef3d2d43884383c68c6e4548bc0b744753ef8475933683250909bf2cb0a",
+      "status": "draft"
+    }
+  ]
+}

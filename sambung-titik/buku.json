@@ -1,0 +1,1914 @@
+{
+  "schemaVersion": 1,
+  "lancar": {
+    "bintang": 3,
+    "kali": 2
+  },
+  "buku": [
+    {
+      "kelas": 1,
+      "nama": "Buku Kelas 1",
+      "ikon": "🐣",
+      "warna": "#FFE3A8",
+      "bab": [
+        {
+          "id": "k1-suku-terbuka",
+          "judul": "Suku kata terbuka",
+          "ikon": "🧩",
+          "jenis": "susun-kata",
+          "soal": 5,
+          "ket": "ba-ju, bo-la, ma-ta",
+          "dari": {
+            "misi": "suku-2"
+          },
+          "tanya": "Susun suku kata menjadi kata.",
+          "latihan": [
+            {
+              "id": "st-1",
+              "text": "ba-ju"
+            },
+            {
+              "id": "st-2",
+              "text": "bo-la"
+            },
+            {
+              "id": "st-3",
+              "text": "bu-ku"
+            },
+            {
+              "id": "st-4",
+              "text": "to-pi"
+            },
+            {
+              "id": "st-5",
+              "text": "ka-ki"
+            },
+            {
+              "id": "st-6",
+              "text": "ma-ta"
+            },
+            {
+              "id": "st-7",
+              "text": "ku-da"
+            },
+            {
+              "id": "st-8",
+              "text": "sa-pi"
+            },
+            {
+              "id": "st-9",
+              "text": "sa-pu"
+            },
+            {
+              "id": "st-10",
+              "text": "ro-ti"
+            },
+            {
+              "id": "st-11",
+              "text": "su-su"
+            },
+            {
+              "id": "st-12",
+              "text": "gi-gi"
+            },
+            {
+              "id": "st-13",
+              "text": "ba-tu"
+            },
+            {
+              "id": "st-14",
+              "text": "ka-yu"
+            },
+            {
+              "id": "st-15",
+              "text": "ba-ca"
+            },
+            {
+              "id": "st-16",
+              "text": "la-ri"
+            },
+            {
+              "id": "st-17",
+              "text": "pa-gi"
+            },
+            {
+              "id": "st-18",
+              "text": "na-si"
+            },
+            {
+              "id": "st-19",
+              "text": "me-ja"
+            },
+            {
+              "id": "st-20",
+              "text": "se-pe-da"
+            },
+            {
+              "id": "st-21",
+              "text": "ke-re-ta"
+            },
+            {
+              "id": "st-22",
+              "text": "ke-la-pa"
+            },
+            {
+              "id": "st-23",
+              "text": "bu-a-ya"
+            },
+            {
+              "id": "st-24",
+              "text": "pe-pa-ya"
+            },
+            {
+              "id": "st-25",
+              "text": "le-ma-ri"
+            },
+            {
+              "id": "st-26",
+              "text": "ka-me-ra"
+            },
+            {
+              "id": "st-27",
+              "text": "se-pa-tu"
+            }
+          ]
+        },
+        {
+          "id": "k1-tambah-10",
+          "judul": "Tambah sampai 10",
+          "ikon": "➕",
+          "jenis": "hitung",
+          "op": "+",
+          "maks": 10,
+          "gambar": true,
+          "soal": 5,
+          "ket": "Dengan gambar"
+        },
+        {
+          "id": "k1-suku-tertutup",
+          "judul": "Suku kata tertutup",
+          "ikon": "🧩",
+          "jenis": "susun-kata",
+          "soal": 5,
+          "ket": "ma-kan, i-kan, ru-mah",
+          "dari": {
+            "misi": "suku-3"
+          },
+          "tanya": "Susun suku kata menjadi kata.",
+          "latihan": [
+            {
+              "id": "sc-1",
+              "text": "i-kan"
+            },
+            {
+              "id": "sc-2",
+              "text": "a-yam"
+            },
+            {
+              "id": "sc-3",
+              "text": "bu-lan"
+            },
+            {
+              "id": "sc-4",
+              "text": "ru-mah"
+            },
+            {
+              "id": "sc-5",
+              "text": "ma-kan"
+            },
+            {
+              "id": "sc-6",
+              "text": "ti-dur"
+            },
+            {
+              "id": "sc-7",
+              "text": "tu-lis"
+            },
+            {
+              "id": "sc-8",
+              "text": "sa-yur"
+            },
+            {
+              "id": "sc-9",
+              "text": "ke-bun"
+            },
+            {
+              "id": "sc-10",
+              "text": "ma-lam"
+            },
+            {
+              "id": "sc-11",
+              "text": "ga-jah"
+            },
+            {
+              "id": "sc-12",
+              "text": "mo-bil"
+            },
+            {
+              "id": "sc-13",
+              "text": "je-ruk"
+            },
+            {
+              "id": "sc-14",
+              "text": "kur-si"
+            },
+            {
+              "id": "sc-15",
+              "text": "pen-sil"
+            },
+            {
+              "id": "sc-16",
+              "text": "a-yah"
+            },
+            {
+              "id": "sc-17",
+              "text": "a-dik"
+            },
+            {
+              "id": "sc-18",
+              "text": "ka-kak"
+            },
+            {
+              "id": "sc-19",
+              "text": "pin-tu"
+            },
+            {
+              "id": "sc-20",
+              "text": "a-pel"
+            },
+            {
+              "id": "sc-21",
+              "text": "be-bek"
+            },
+            {
+              "id": "sc-22",
+              "text": "dom-ba"
+            },
+            {
+              "id": "sc-23",
+              "text": "se-mut"
+            },
+            {
+              "id": "sc-24",
+              "text": "ze-bra"
+            },
+            {
+              "id": "sc-25",
+              "text": "ma-ka-nan"
+            },
+            {
+              "id": "sc-26",
+              "text": "mi-nu-man"
+            },
+            {
+              "id": "sc-27",
+              "text": "pe-sa-wat"
+            },
+            {
+              "id": "sc-28",
+              "text": "se-ko-lah"
+            },
+            {
+              "id": "sc-29",
+              "text": "pe-la-jar"
+            },
+            {
+              "id": "sc-30",
+              "text": "ben-de-ra"
+            },
+            {
+              "id": "sc-31",
+              "text": "je-ra-pah"
+            },
+            {
+              "id": "sc-32",
+              "text": "ram-bu-tan"
+            },
+            {
+              "id": "sc-33",
+              "text": "du-ri-an"
+            },
+            {
+              "id": "sc-34",
+              "text": "te-le-pon"
+            },
+            {
+              "id": "sc-35",
+              "text": "kom-pu-ter"
+            },
+            {
+              "id": "sc-36",
+              "text": "se-li-mut"
+            }
+          ]
+        },
+        {
+          "id": "k1-kurang-10",
+          "judul": "Kurang sampai 10",
+          "ikon": "➖",
+          "jenis": "hitung",
+          "op": "-",
+          "maks": 10,
+          "gambar": true,
+          "soal": 5,
+          "ket": "Dengan gambar"
+        },
+        {
+          "id": "k1-suku-hilang",
+          "judul": "Suku kata yang hilang",
+          "ikon": "🔤",
+          "jenis": "pilih",
+          "soal": 5,
+          "ket": "bo-__ → la",
+          "tanya": "Suku kata apa yang hilang?",
+          "latihan": [
+            {
+              "id": "sh-1",
+              "text": "ba-__",
+              "blank": "ju",
+              "pengecoh": [
+                "ja",
+                "ji"
+              ],
+              "gambar": "👕"
+            },
+            {
+              "id": "sh-2",
+              "text": "bo-__",
+              "blank": "la",
+              "pengecoh": [
+                "li",
+                "lu"
+              ],
+              "gambar": "⚽"
+            },
+            {
+              "id": "sh-3",
+              "text": "bu-__",
+              "blank": "ku",
+              "pengecoh": [
+                "ka",
+                "ki"
+              ],
+              "gambar": "📖"
+            },
+            {
+              "id": "sh-4",
+              "text": "to-__",
+              "blank": "pi",
+              "pengecoh": [
+                "pa",
+                "pu"
+              ],
+              "gambar": "🧢"
+            },
+            {
+              "id": "sh-5",
+              "text": "ka-__",
+              "blank": "ki",
+              "pengecoh": [
+                "ka",
+                "ku"
+              ],
+              "gambar": "🦶"
+            },
+            {
+              "id": "sh-6",
+              "text": "ma-__",
+              "blank": "ta",
+              "pengecoh": [
+                "ti",
+                "tu"
+              ],
+              "gambar": "👀"
+            },
+            {
+              "id": "sh-7",
+              "text": "ku-__",
+              "blank": "da",
+              "pengecoh": [
+                "di",
+                "du"
+              ],
+              "gambar": "🐴"
+            },
+            {
+              "id": "sh-8",
+              "text": "sa-__",
+              "blank": "pi",
+              "pengecoh": [
+                "pa",
+                "pu"
+              ],
+              "gambar": "🐄"
+            },
+            {
+              "id": "sh-9",
+              "text": "sa-__",
+              "blank": "pu",
+              "pengecoh": [
+                "pa",
+                "pi"
+              ],
+              "gambar": "🧹"
+            },
+            {
+              "id": "sh-10",
+              "text": "ro-__",
+              "blank": "ti",
+              "pengecoh": [
+                "ta",
+                "tu"
+              ],
+              "gambar": "🍞"
+            },
+            {
+              "id": "sh-11",
+              "text": "su-__",
+              "blank": "su",
+              "pengecoh": [
+                "sa",
+                "si"
+              ],
+              "gambar": "🥛"
+            },
+            {
+              "id": "sh-12",
+              "text": "gi-__",
+              "blank": "gi",
+              "pengecoh": [
+                "ga",
+                "gu"
+              ],
+              "gambar": "🦷"
+            },
+            {
+              "id": "sh-13",
+              "text": "ba-__",
+              "blank": "tu",
+              "pengecoh": [
+                "ta",
+                "ti"
+              ],
+              "gambar": "🪨"
+            },
+            {
+              "id": "sh-14",
+              "text": "ka-__",
+              "blank": "yu",
+              "pengecoh": [
+                "ya",
+                "yi"
+              ],
+              "gambar": "🪵"
+            },
+            {
+              "id": "sh-15",
+              "text": "la-__",
+              "blank": "ri",
+              "pengecoh": [
+                "ra",
+                "ru"
+              ],
+              "gambar": "🏃"
+            },
+            {
+              "id": "sh-16",
+              "text": "na-__",
+              "blank": "si",
+              "pengecoh": [
+                "sa",
+                "su"
+              ],
+              "gambar": "🍚"
+            },
+            {
+              "id": "sh-17",
+              "text": "se-pe-__",
+              "blank": "da",
+              "pengecoh": [
+                "di",
+                "du"
+              ],
+              "gambar": "🚲"
+            },
+            {
+              "id": "sh-18",
+              "text": "ke-re-__",
+              "blank": "ta",
+              "pengecoh": [
+                "ti",
+                "tu"
+              ],
+              "gambar": "🚆"
+            },
+            {
+              "id": "sh-19",
+              "text": "ke-la-__",
+              "blank": "pa",
+              "pengecoh": [
+                "pi",
+                "pu"
+              ],
+              "gambar": "🥥"
+            },
+            {
+              "id": "sh-20",
+              "text": "bu-a-__",
+              "blank": "ya",
+              "pengecoh": [
+                "yi",
+                "yu"
+              ],
+              "gambar": "🐊"
+            },
+            {
+              "id": "sh-21",
+              "text": "ka-me-__",
+              "blank": "ra",
+              "pengecoh": [
+                "ri",
+                "ru"
+              ],
+              "gambar": "📷"
+            },
+            {
+              "id": "sh-22",
+              "text": "se-pa-__",
+              "blank": "tu",
+              "pengecoh": [
+                "ta",
+                "ti"
+              ],
+              "gambar": "👟"
+            }
+          ]
+        },
+        {
+          "id": "k1-tambah-20",
+          "judul": "Tambah sampai 20",
+          "ikon": "➕",
+          "jenis": "hitung",
+          "op": "+",
+          "maks": 20,
+          "soal": 5,
+          "ket": "Jawab lalu tulis angkanya"
+        },
+        {
+          "id": "k1-susun-kalimat",
+          "judul": "Susun kalimat",
+          "ikon": "🚂",
+          "jenis": "susun-kalimat",
+          "soal": 5,
+          "ket": "2–4 kata, kapital di awal",
+          "dari": {
+            "misi": "susun-kalimat"
+          },
+          "tanya": "Susun kata menjadi kalimat.",
+          "latihan": [
+            {
+              "id": "sk-1",
+              "text": "Ibu ke kebun"
+            },
+            {
+              "id": "sk-2",
+              "text": "Aku suka susu"
+            },
+            {
+              "id": "sk-3",
+              "text": "Adik main bola"
+            },
+            {
+              "id": "sk-4",
+              "text": "Ayah baca buku"
+            },
+            {
+              "id": "sk-5",
+              "text": "Ibu masak nasi"
+            },
+            {
+              "id": "sk-6",
+              "text": "Aku minum air"
+            },
+            {
+              "id": "sk-7",
+              "text": "Kucing tidur"
+            },
+            {
+              "id": "sk-8",
+              "text": "Kakak makan roti"
+            },
+            {
+              "id": "sk-9",
+              "text": "Aku sikat gigi"
+            },
+            {
+              "id": "sk-10",
+              "text": "Adik tidur siang"
+            },
+            {
+              "id": "sk-11",
+              "text": "Ayah minum kopi"
+            },
+            {
+              "id": "sk-12",
+              "text": "Ibu cuci baju"
+            },
+            {
+              "id": "sk-13",
+              "text": "Aku baca buku"
+            },
+            {
+              "id": "sk-14",
+              "text": "Kami main bola"
+            },
+            {
+              "id": "sk-15",
+              "text": "Ayah pergi kerja"
+            }
+          ]
+        },
+        {
+          "id": "k1-kurang-20",
+          "judul": "Kurang sampai 20",
+          "ikon": "➖",
+          "jenis": "hitung",
+          "op": "-",
+          "maks": 20,
+          "soal": 5,
+          "ket": "Jawab lalu tulis angkanya"
+        },
+        {
+          "id": "k1-cerita",
+          "judul": "Soal cerita bergambar",
+          "ikon": "📖",
+          "jenis": "hitung",
+          "op": "cerita",
+          "maks": 10,
+          "gambar": true,
+          "soal": 5,
+          "ket": "Dibacakan, 1 langkah",
+          "dari": {
+            "hitung": "cerita"
+          }
+        }
+      ]
+    },
+    {
+      "kelas": 2,
+      "nama": "Buku Kelas 2",
+      "ikon": "🐥",
+      "warna": "#C9EFD9",
+      "bab": [
+        {
+          "id": "k2-digraf",
+          "judul": "ng, ny, kh, sy",
+          "ikon": "🧩",
+          "jenis": "susun-kata",
+          "soal": 5,
+          "ket": "bu-nga, nyo-nya, ta-ngan",
+          "tanya": "Susun suku kata menjadi kata.",
+          "latihan": [
+            {
+              "id": "dg-1",
+              "text": "ta-ngan"
+            },
+            {
+              "id": "dg-2",
+              "text": "bu-nga"
+            },
+            {
+              "id": "dg-3",
+              "text": "pi-sang"
+            },
+            {
+              "id": "dg-4",
+              "text": "ku-cing"
+            },
+            {
+              "id": "dg-5",
+              "text": "si-nga"
+            },
+            {
+              "id": "dg-6",
+              "text": "ja-gung"
+            },
+            {
+              "id": "dg-7",
+              "text": "ge-dung"
+            },
+            {
+              "id": "dg-8",
+              "text": "nya-nyi"
+            },
+            {
+              "id": "dg-9",
+              "text": "nyo-nya"
+            },
+            {
+              "id": "dg-10",
+              "text": "ba-nyak"
+            },
+            {
+              "id": "dg-11",
+              "text": "ta-nya"
+            },
+            {
+              "id": "dg-12",
+              "text": "nya-muk"
+            },
+            {
+              "id": "dg-13",
+              "text": "khu-sus"
+            },
+            {
+              "id": "dg-14",
+              "text": "a-khir"
+            },
+            {
+              "id": "dg-15",
+              "text": "syu-kur"
+            },
+            {
+              "id": "dg-16",
+              "text": "sya-rat"
+            }
+          ]
+        },
+        {
+          "id": "k2-tambah-100",
+          "judul": "Tambah sampai 100",
+          "ikon": "➕",
+          "jenis": "hitung",
+          "op": "+",
+          "maks": 99,
+          "simpan": false,
+          "soal": 5,
+          "ket": "Tanpa menyimpan"
+        },
+        {
+          "id": "k2-diftong",
+          "judul": "ai, au, oi",
+          "ikon": "🧩",
+          "jenis": "susun-kata",
+          "soal": 5,
+          "ket": "pan-tai, pu-lau, ker-bau",
+          "tanya": "Susun suku kata menjadi kata.",
+          "latihan": [
+            {
+              "id": "df-1",
+              "text": "pan-tai"
+            },
+            {
+              "id": "df-2",
+              "text": "pu-lau"
+            },
+            {
+              "id": "df-3",
+              "text": "ker-bau"
+            },
+            {
+              "id": "df-4",
+              "text": "pi-sau"
+            },
+            {
+              "id": "df-5",
+              "text": "sam-pai"
+            },
+            {
+              "id": "df-6",
+              "text": "pa-kai"
+            },
+            {
+              "id": "df-7",
+              "text": "san-tai"
+            },
+            {
+              "id": "df-8",
+              "text": "su-ngai"
+            },
+            {
+              "id": "df-9",
+              "text": "ha-ri-mau"
+            },
+            {
+              "id": "df-10",
+              "text": "ka-lau"
+            },
+            {
+              "id": "df-11",
+              "text": "ba-lai"
+            },
+            {
+              "id": "df-12",
+              "text": "a-tau"
+            }
+          ]
+        },
+        {
+          "id": "k2-kurang-100",
+          "judul": "Kurang sampai 100",
+          "ikon": "➖",
+          "jenis": "hitung",
+          "op": "-",
+          "maks": 99,
+          "simpan": false,
+          "soal": 5,
+          "ket": "Tanpa meminjam"
+        },
+        {
+          "id": "k2-hitung-suku",
+          "judul": "Hitung suku kata",
+          "ikon": "🔢",
+          "jenis": "pilih",
+          "soal": 5,
+          "ket": "ke-lin-ci → 3",
+          "tanya": "Ada berapa suku kata?",
+          "latihan": [
+            {
+              "id": "hs-1",
+              "text": "kelinci",
+              "blank": "3",
+              "pengecoh": [
+                "2",
+                "4"
+              ],
+              "gambar": "🐰"
+            },
+            {
+              "id": "hs-2",
+              "text": "sepeda",
+              "blank": "3",
+              "pengecoh": [
+                "2",
+                "4"
+              ],
+              "gambar": "🚲"
+            },
+            {
+              "id": "hs-3",
+              "text": "bola",
+              "blank": "2",
+              "pengecoh": [
+                "1",
+                "3"
+              ],
+              "gambar": "⚽"
+            },
+            {
+              "id": "hs-4",
+              "text": "buku",
+              "blank": "2",
+              "pengecoh": [
+                "1",
+                "3"
+              ],
+              "gambar": "📖"
+            },
+            {
+              "id": "hs-5",
+              "text": "kupukupu",
+              "blank": "4",
+              "pengecoh": [
+                "3",
+                "5"
+              ],
+              "gambar": "🦋"
+            },
+            {
+              "id": "hs-6",
+              "text": "jagung",
+              "blank": "2",
+              "pengecoh": [
+                "1",
+                "3"
+              ],
+              "gambar": "🌽"
+            },
+            {
+              "id": "hs-7",
+              "text": "matahari",
+              "blank": "4",
+              "pengecoh": [
+                "3",
+                "5"
+              ],
+              "gambar": "☀️"
+            },
+            {
+              "id": "hs-8",
+              "text": "pisang",
+              "blank": "2",
+              "pengecoh": [
+                "1",
+                "3"
+              ],
+              "gambar": "🍌"
+            },
+            {
+              "id": "hs-9",
+              "text": "gajah",
+              "blank": "2",
+              "pengecoh": [
+                "1",
+                "3"
+              ],
+              "gambar": "🐘"
+            },
+            {
+              "id": "hs-10",
+              "text": "semangka",
+              "blank": "3",
+              "pengecoh": [
+                "2",
+                "4"
+              ],
+              "gambar": "🍉"
+            },
+            {
+              "id": "hs-11",
+              "text": "televisi",
+              "blank": "4",
+              "pengecoh": [
+                "3",
+                "5"
+              ],
+              "gambar": "📺"
+            },
+            {
+              "id": "hs-12",
+              "text": "rumah",
+              "blank": "2",
+              "pengecoh": [
+                "1",
+                "3"
+              ],
+              "gambar": "🏠"
+            },
+            {
+              "id": "hs-13",
+              "text": "jeruk",
+              "blank": "2",
+              "pengecoh": [
+                "1",
+                "3"
+              ],
+              "gambar": "🍊"
+            },
+            {
+              "id": "hs-14",
+              "text": "harimau",
+              "blank": "3",
+              "pengecoh": [
+                "2",
+                "4"
+              ],
+              "gambar": "🐯"
+            },
+            {
+              "id": "hs-15",
+              "text": "pesawat",
+              "blank": "3",
+              "pengecoh": [
+                "2",
+                "4"
+              ],
+              "gambar": "✈️"
+            },
+            {
+              "id": "hs-16",
+              "text": "kucing",
+              "blank": "2",
+              "pengecoh": [
+                "1",
+                "3"
+              ],
+              "gambar": "🐱"
+            }
+          ]
+        },
+        {
+          "id": "k2-kali-5",
+          "judul": "Perkalian ×1–×5",
+          "ikon": "✖️",
+          "jenis": "hitung",
+          "op": "×",
+          "faktor": 5,
+          "soal": 5,
+          "ket": "Penjumlahan berulang",
+          "dari": {
+            "hitung": "perkalian"
+          }
+        },
+        {
+          "id": "k2-susun-spok",
+          "judul": "Susun kalimat S-P-O-K",
+          "ikon": "🚂",
+          "jenis": "susun-kalimat",
+          "soal": 5,
+          "ket": "Ibu pergi ke pasar pagi ini.",
+          "tanya": "Susun kata menjadi kalimat.",
+          "latihan": [
+            {
+              "id": "sp-1",
+              "text": "Ibu pergi ke pasar pagi ini"
+            },
+            {
+              "id": "sp-2",
+              "text": "Adik main bola di taman"
+            },
+            {
+              "id": "sp-3",
+              "text": "Ayah membaca koran di teras"
+            },
+            {
+              "id": "sp-4",
+              "text": "Kakak minum susu setiap pagi"
+            },
+            {
+              "id": "sp-5",
+              "text": "Kami belajar di kelas"
+            },
+            {
+              "id": "sp-6",
+              "text": "Nenek menyiram bunga di kebun"
+            },
+            {
+              "id": "sp-7",
+              "text": "Paman pulang dari kota"
+            },
+            {
+              "id": "sp-8",
+              "text": "Aku makan nasi di dapur"
+            },
+            {
+              "id": "sp-9",
+              "text": "Kucing tidur di atas kursi"
+            },
+            {
+              "id": "sp-10",
+              "text": "Budi menulis surat untuk ibu"
+            },
+            {
+              "id": "sp-11",
+              "text": "Ani membeli roti di toko"
+            },
+            {
+              "id": "sp-12",
+              "text": "Pak guru mengajar di sekolah"
+            }
+          ]
+        },
+        {
+          "id": "k2-tanda-baca",
+          "judul": "Tanda baca",
+          "ikon": "❓",
+          "jenis": "pilih",
+          "soal": 5,
+          "ket": "Titik, tanya, seru",
+          "tanya": "Pilih tanda baca yang pas.",
+          "latihan": [
+            {
+              "id": "tb-1",
+              "text": "Siapa nama temanmu ___",
+              "blank": "?",
+              "pengecoh": [
+                ".",
+                "!"
+              ]
+            },
+            {
+              "id": "tb-2",
+              "text": "Adik makan nasi ___",
+              "blank": ".",
+              "pengecoh": [
+                "?",
+                "!"
+              ]
+            },
+            {
+              "id": "tb-3",
+              "text": "Wah, indah sekali ___",
+              "blank": "!",
+              "pengecoh": [
+                ".",
+                "?"
+              ]
+            },
+            {
+              "id": "tb-4",
+              "text": "Di mana tasmu ___",
+              "blank": "?",
+              "pengecoh": [
+                ".",
+                "!"
+              ]
+            },
+            {
+              "id": "tb-5",
+              "text": "Ayah pergi ke kantor ___",
+              "blank": ".",
+              "pengecoh": [
+                "?",
+                "!"
+              ]
+            },
+            {
+              "id": "tb-6",
+              "text": "Hore, kita menang ___",
+              "blank": "!",
+              "pengecoh": [
+                ".",
+                "?"
+              ]
+            },
+            {
+              "id": "tb-7",
+              "text": "Kapan kamu pulang ___",
+              "blank": "?",
+              "pengecoh": [
+                ".",
+                "!"
+              ]
+            },
+            {
+              "id": "tb-8",
+              "text": "Kakak membaca buku ___",
+              "blank": ".",
+              "pengecoh": [
+                "?",
+                "!"
+              ]
+            },
+            {
+              "id": "tb-9",
+              "text": "Awas, ada ular ___",
+              "blank": "!",
+              "pengecoh": [
+                ".",
+                "?"
+              ]
+            },
+            {
+              "id": "tb-10",
+              "text": "Apa warna bajumu ___",
+              "blank": "?",
+              "pengecoh": [
+                ".",
+                "!"
+              ]
+            },
+            {
+              "id": "tb-11",
+              "text": "Ibu memasak sayur ___",
+              "blank": ".",
+              "pengecoh": [
+                "?",
+                "!"
+              ]
+            },
+            {
+              "id": "tb-12",
+              "text": "Aduh, kakiku sakit ___",
+              "blank": "!",
+              "pengecoh": [
+                ".",
+                "?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k2-lengkapi",
+          "judul": "Lengkapi kalimat",
+          "ikon": "🔍",
+          "jenis": "lengkapi",
+          "soal": 5,
+          "ket": "Kata depan di, ke, dari",
+          "dari": {
+            "misi": "lengkapi-kalimat"
+          },
+          "tanya": "Pilih kata yang pas.",
+          "latihan": [
+            {
+              "id": "kd-1",
+              "text": "ibu pergi ke pasar",
+              "blank": "ke",
+              "pengecoh": [
+                "di",
+                "dari"
+              ]
+            },
+            {
+              "id": "kd-2",
+              "text": "adik bermain di taman",
+              "blank": "di",
+              "pengecoh": [
+                "ke",
+                "dari"
+              ]
+            },
+            {
+              "id": "kd-3",
+              "text": "ayah pulang dari kantor",
+              "blank": "dari",
+              "pengecoh": [
+                "di",
+                "ke"
+              ]
+            },
+            {
+              "id": "kd-4",
+              "text": "buku itu ada di meja",
+              "blank": "di",
+              "pengecoh": [
+                "ke",
+                "dari"
+              ]
+            },
+            {
+              "id": "kd-5",
+              "text": "kami berangkat ke sekolah",
+              "blank": "ke",
+              "pengecoh": [
+                "di",
+                "dari"
+              ]
+            },
+            {
+              "id": "kd-6",
+              "text": "kakak datang dari rumah nenek",
+              "blank": "dari",
+              "pengecoh": [
+                "di",
+                "ke"
+              ]
+            },
+            {
+              "id": "kd-7",
+              "text": "kucing tidur di kursi",
+              "blank": "di",
+              "pengecoh": [
+                "ke",
+                "dari"
+              ]
+            },
+            {
+              "id": "kd-8",
+              "text": "aku pergi ke kebun",
+              "blank": "ke",
+              "pengecoh": [
+                "di",
+                "dari"
+              ]
+            },
+            {
+              "id": "kd-9",
+              "text": "paman pulang dari kota",
+              "blank": "dari",
+              "pengecoh": [
+                "di",
+                "ke"
+              ]
+            },
+            {
+              "id": "kd-10",
+              "text": "bola ada di bawah meja",
+              "blank": "di",
+              "pengecoh": [
+                "ke",
+                "dari"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k2-tulis-kalimat",
+          "judul": "Tulis kalimat pendek",
+          "ikon": "✏️",
+          "jenis": "tulis",
+          "misi": "kalimat-pendek",
+          "soal": 3,
+          "ket": "ibu ke kebun",
+          "dari": {
+            "misi": "kalimat-pendek"
+          }
+        },
+        {
+          "id": "k2-cerita",
+          "judul": "Soal cerita",
+          "ikon": "📖",
+          "jenis": "hitung",
+          "op": "cerita",
+          "maks": 20,
+          "soal": 5,
+          "ket": "Tambah dan kurang"
+        }
+      ]
+    },
+    {
+      "kelas": 3,
+      "nama": "Buku Kelas 3",
+      "ikon": "🐓",
+      "warna": "#FFD6D1",
+      "bab": [
+        {
+          "id": "k3-kata-dasar",
+          "judul": "Kata dasar",
+          "ikon": "🌱",
+          "jenis": "pilih",
+          "soal": 5,
+          "ket": "menulis → tulis",
+          "tanya": "Apa kata dasarnya?",
+          "latihan": [
+            {
+              "id": "ks-1",
+              "text": "menulis",
+              "blank": "tulis",
+              "pengecoh": [
+                "tulisan",
+                "penulis"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-2",
+              "text": "membaca",
+              "blank": "baca",
+              "pengecoh": [
+                "bacaan",
+                "pembaca"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-3",
+              "text": "bermain",
+              "blank": "main",
+              "pengecoh": [
+                "mainan",
+                "pemain"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-4",
+              "text": "menyapu",
+              "blank": "sapu",
+              "pengecoh": [
+                "sapuan",
+                "penyapu"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-5",
+              "text": "memasak",
+              "blank": "masak",
+              "pengecoh": [
+                "masakan",
+                "pemasak"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-6",
+              "text": "berlari",
+              "blank": "lari",
+              "pengecoh": [
+                "pelari",
+                "larian"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-7",
+              "text": "menggambar",
+              "blank": "gambar",
+              "pengecoh": [
+                "gambaran",
+                "penggambar"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-8",
+              "text": "minuman",
+              "blank": "minum",
+              "pengecoh": [
+                "peminum",
+                "meminum"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-9",
+              "text": "makanan",
+              "blank": "makan",
+              "pengecoh": [
+                "pemakan",
+                "memakan"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-10",
+              "text": "pelukis",
+              "blank": "lukis",
+              "pengecoh": [
+                "lukisan",
+                "melukis"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-11",
+              "text": "bernyanyi",
+              "blank": "nyanyi",
+              "pengecoh": [
+                "nyanyian",
+                "penyanyi"
+              ],
+              "tulis": true
+            },
+            {
+              "id": "ks-12",
+              "text": "melompat",
+              "blank": "lompat",
+              "pengecoh": [
+                "lompatan",
+                "pelompat"
+              ],
+              "tulis": true
+            }
+          ]
+        },
+        {
+          "id": "k3-kali-10",
+          "judul": "Perkalian ×1–×10",
+          "ikon": "✖️",
+          "jenis": "hitung",
+          "op": "×",
+          "faktor": 10,
+          "soal": 5,
+          "ket": "Hasil sampai 90"
+        },
+        {
+          "id": "k3-kata-hubung",
+          "judul": "Lengkapi: kata hubung",
+          "ikon": "🔗",
+          "jenis": "lengkapi",
+          "soal": 5,
+          "ket": "dan, tetapi, karena, saat · tulis katanya",
+          "tanya": "Pilih kata hubung yang pas.",
+          "latihan": [
+            {
+              "id": "kh-1",
+              "text": "adik menangis karena jatuh dari sepeda",
+              "blank": "karena",
+              "pengecoh": [
+                "dan",
+                "tetapi"
+              ]
+            },
+            {
+              "id": "kh-2",
+              "text": "aku suka makan apel dan jeruk",
+              "blank": "dan",
+              "pengecoh": [
+                "tetapi",
+                "karena"
+              ]
+            },
+            {
+              "id": "kh-3",
+              "text": "kakak rajin belajar tetapi adik suka bermain",
+              "blank": "tetapi",
+              "pengecoh": [
+                "dan",
+                "karena"
+              ]
+            },
+            {
+              "id": "kh-4",
+              "text": "ayah membaca koran saat ibu memasak",
+              "blank": "saat",
+              "pengecoh": [
+                "dan",
+                "tetapi"
+              ]
+            },
+            {
+              "id": "kh-5",
+              "text": "kami tidak sekolah karena hari ini libur",
+              "blank": "karena",
+              "pengecoh": [
+                "dan",
+                "tetapi"
+              ]
+            },
+            {
+              "id": "kh-6",
+              "text": "rina membeli buku dan pensil di toko",
+              "blank": "dan",
+              "pengecoh": [
+                "tetapi",
+                "karena"
+              ]
+            },
+            {
+              "id": "kh-7",
+              "text": "hari ini hujan tetapi kami tetap berangkat",
+              "blank": "tetapi",
+              "pengecoh": [
+                "dan",
+                "karena"
+              ]
+            },
+            {
+              "id": "kh-8",
+              "text": "adik tertidur saat menonton televisi",
+              "blank": "saat",
+              "pengecoh": [
+                "dan",
+                "tetapi"
+              ]
+            },
+            {
+              "id": "kh-9",
+              "text": "budi senang karena mendapat hadiah dari ibu",
+              "blank": "karena",
+              "pengecoh": [
+                "dan",
+                "tetapi"
+              ]
+            },
+            {
+              "id": "kh-10",
+              "text": "nenek menanam cabai dan tomat di kebun",
+              "blank": "dan",
+              "pengecoh": [
+                "tetapi",
+                "karena"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k3-bagi",
+          "judul": "Pembagian",
+          "ikon": "➗",
+          "jenis": "hitung",
+          "op": "÷",
+          "faktor": 9,
+          "soal": 5,
+          "ket": "Kebalikan perkalian",
+          "dari": {
+            "hitung": "pembagian"
+          }
+        },
+        {
+          "id": "k3-penggal-imbuhan",
+          "judul": "Memenggal kata berimbuhan",
+          "ikon": "🧩",
+          "jenis": "susun-kata",
+          "soal": 5,
+          "ket": "mem-per-ha-ti-kan",
+          "dari": {
+            "misi": "suku-4"
+          },
+          "tanya": "Susun suku kata menjadi kata.",
+          "latihan": [
+            {
+              "id": "pi-1",
+              "text": "mem-per-ha-ti-kan"
+            },
+            {
+              "id": "pi-2",
+              "text": "me-nu-lis"
+            },
+            {
+              "id": "pi-3",
+              "text": "mem-ba-ca"
+            },
+            {
+              "id": "pi-4",
+              "text": "ber-ma-in"
+            },
+            {
+              "id": "pi-5",
+              "text": "per-ma-in-an"
+            },
+            {
+              "id": "pi-6",
+              "text": "ke-se-ha-tan"
+            },
+            {
+              "id": "pi-7",
+              "text": "ke-ra-ja-an"
+            },
+            {
+              "id": "pi-8",
+              "text": "peng-ga-ris"
+            },
+            {
+              "id": "pi-9",
+              "text": "peng-ha-pus"
+            },
+            {
+              "id": "pi-10",
+              "text": "pe-nu-lis"
+            },
+            {
+              "id": "pi-11",
+              "text": "ma-kan-an"
+            },
+            {
+              "id": "pi-12",
+              "text": "me-nya-nyi"
+            },
+            {
+              "id": "pi-13",
+              "text": "ber-sa-ma"
+            },
+            {
+              "id": "pi-14",
+              "text": "pe-ker-ja-an"
+            }
+          ]
+        },
+        {
+          "id": "k3-campur",
+          "judul": "Tambah dan kurang campur",
+          "ikon": "🧮",
+          "jenis": "hitung",
+          "op": "campur",
+          "maks": 99,
+          "simpan": true,
+          "soal": 5,
+          "ket": "Sampai 99"
+        },
+        {
+          "id": "k3-kata-imbuhan",
+          "judul": "Lengkapi: kata berimbuhan",
+          "ikon": "🔍",
+          "jenis": "lengkapi",
+          "soal": 5,
+          "ket": "membaca, bermain · tulis katanya",
+          "tanya": "Pilih kata yang pas.",
+          "latihan": [
+            {
+              "id": "ki-1",
+              "text": "setiap pagi kakak membaca buku di perpustakaan",
+              "blank": "membaca",
+              "pengecoh": [
+                "baca",
+                "bacaan"
+              ]
+            },
+            {
+              "id": "ki-2",
+              "text": "adik sedang bermain bola di halaman rumah",
+              "blank": "bermain",
+              "pengecoh": [
+                "main",
+                "mainan"
+              ]
+            },
+            {
+              "id": "ki-3",
+              "text": "ibu memasak sayur untuk makan siang kami",
+              "blank": "memasak",
+              "pengecoh": [
+                "masak",
+                "masakan"
+              ]
+            },
+            {
+              "id": "ki-4",
+              "text": "kami menulis cerita tentang liburan sekolah",
+              "blank": "menulis",
+              "pengecoh": [
+                "tulis",
+                "tulisan"
+              ]
+            },
+            {
+              "id": "ki-5",
+              "text": "ayah menyiram tanaman di kebun setiap sore",
+              "blank": "menyiram",
+              "pengecoh": [
+                "siram",
+                "siraman"
+              ]
+            },
+            {
+              "id": "ki-6",
+              "text": "dina menggambar pemandangan gunung yang indah",
+              "blank": "menggambar",
+              "pengecoh": [
+                "gambar",
+                "gambaran"
+              ]
+            },
+            {
+              "id": "ki-7",
+              "text": "para siswa berlari mengelilingi lapangan sekolah",
+              "blank": "berlari",
+              "pengecoh": [
+                "lari",
+                "larian"
+              ]
+            },
+            {
+              "id": "ki-8",
+              "text": "nenek menjahit baju baru untuk cucunya",
+              "blank": "menjahit",
+              "pengecoh": [
+                "jahit",
+                "jahitan"
+              ]
+            },
+            {
+              "id": "ki-9",
+              "text": "kakak membantu ibu membersihkan rumah",
+              "blank": "membantu",
+              "pengecoh": [
+                "bantu",
+                "bantuan"
+              ]
+            },
+            {
+              "id": "ki-10",
+              "text": "paman menjual buah segar di pasar",
+              "blank": "menjual",
+              "pengecoh": [
+                "jual",
+                "jualan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k3-jenis-kalimat",
+          "judul": "Jenis kalimat",
+          "ikon": "💬",
+          "jenis": "pilih",
+          "soal": 5,
+          "ket": "Berita, tanya, perintah",
+          "tanya": "Kalimat apa ini?",
+          "latihan": [
+            {
+              "id": "jk-1",
+              "text": "Tolong tutup pintunya.",
+              "blank": "perintah",
+              "pengecoh": [
+                "berita",
+                "tanya"
+              ]
+            },
+            {
+              "id": "jk-2",
+              "text": "Adik sedang tidur.",
+              "blank": "berita",
+              "pengecoh": [
+                "tanya",
+                "perintah"
+              ]
+            },
+            {
+              "id": "jk-3",
+              "text": "Kapan kamu pulang?",
+              "blank": "tanya",
+              "pengecoh": [
+                "berita",
+                "perintah"
+              ]
+            },
+            {
+              "id": "jk-4",
+              "text": "Ayo, rapikan mainanmu!",
+              "blank": "perintah",
+              "pengecoh": [
+                "berita",
+                "tanya"
+              ]
+            },
+            {
+              "id": "jk-5",
+              "text": "Ibu membeli sayur di pasar.",
+              "blank": "berita",
+              "pengecoh": [
+                "tanya",
+                "perintah"
+              ]
+            },
+            {
+              "id": "jk-6",
+              "text": "Siapa yang membawa bola?",
+              "blank": "tanya",
+              "pengecoh": [
+                "berita",
+                "perintah"
+              ]
+            },
+            {
+              "id": "jk-7",
+              "text": "Jangan berlari di dalam kelas!",
+              "blank": "perintah",
+              "pengecoh": [
+                "berita",
+                "tanya"
+              ]
+            },
+            {
+              "id": "jk-8",
+              "text": "Hari ini cuacanya cerah.",
+              "blank": "berita",
+              "pengecoh": [
+                "tanya",
+                "perintah"
+              ]
+            },
+            {
+              "id": "jk-9",
+              "text": "Di mana sepatumu?",
+              "blank": "tanya",
+              "pengecoh": [
+                "berita",
+                "perintah"
+              ]
+            },
+            {
+              "id": "jk-10",
+              "text": "Buanglah sampah pada tempatnya!",
+              "blank": "perintah",
+              "pengecoh": [
+                "berita",
+                "tanya"
+              ]
+            },
+            {
+              "id": "jk-11",
+              "text": "Kucing itu berwarna putih.",
+              "blank": "berita",
+              "pengecoh": [
+                "tanya",
+                "perintah"
+              ]
+            },
+            {
+              "id": "jk-12",
+              "text": "Mengapa kamu terlambat?",
+              "blank": "tanya",
+              "pengecoh": [
+                "berita",
+                "perintah"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k3-cerita-2",
+          "judul": "Soal cerita 2 langkah",
+          "ikon": "📖",
+          "jenis": "hitung",
+          "op": "cerita2",
+          "maks": 99,
+          "soal": 5,
+          "ket": "Kali lalu kurang",
+          "cerita": [
+            {
+              "op": "×-",
+              "teks": "Kakak membeli {a} bungkus {benda}. Setiap bungkus berisi {b}. Dimakan {c}. Berapa sisa {benda}?"
+            },
+            {
+              "op": "×+",
+              "teks": "Ada {a} kotak. Setiap kotak berisi {b} {benda}. Ibu menambah {c} {benda} lagi. Berapa semuanya?"
+            },
+            {
+              "op": "×-",
+              "teks": "Di kelas ada {a} meja. Di setiap meja ada {b} {benda}. Diambil {c}. Berapa {benda} yang tersisa?"
+            },
+            {
+              "op": "×+",
+              "teks": "Ayah punya {a} keranjang berisi {b} {benda}. Paman memberi {c} {benda}. Berapa {benda} ayah sekarang?"
+            }
+          ]
+        },
+        {
+          "id": "k3-tulis-garis",
+          "judul": "Tulis di garis",
+          "ikon": "📝",
+          "jenis": "tulis",
+          "misi": "tulis-garis",
+          "soal": 3,
+          "ket": "Paling banyak 5 kata",
+          "dari": {
+            "misi": "tulis-garis"
+          }
+        }
+      ]
+    }
+  ]
+}
