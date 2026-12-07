@@ -8,7 +8,7 @@ pairs for rules that span a whole file.
 import re
 from fractions import Fraction
 
-from lib import equation, expr, javanese, roman, sequence, terbilang
+from lib import animals, arabic_digits, countries, pancasila, rambu, equation, expr, javanese, roman, sequence, terbilang
 from lib.rules import is_int, is_text
 
 NUMBER_LIMITS = {"sd-a": 100, "sd-b": 10_000, "sd-c": 1_000_000, "smp": 999_999_999_999,
@@ -230,6 +230,310 @@ def check_angka_romawi(q, segment):
     return errors
 
 
+RAGAM_RANGES = {"sd-a": (0, 20), "sd-b": (0, 100), "sd-c": (0, 1000), "smp": (0, 1000)}
+RAGAM_ROMAN_MAX = {"sd-b": 50, "sd-c": 1000, "smp": 1000}
+
+
+def _ragam_read(text):
+    """(system, value) for an Arabic-digit, everyday-digit, or Roman string; (None, None) otherwise."""
+    value = arabic_digits.from_arabic(text)
+    if value is not None:
+        return "arab", value
+    if isinstance(text, str) and text.isascii() and text.isdigit() and text == str(int(text)):
+        return "biasa", int(text)
+    value = roman.from_roman(text)
+    if value is not None:
+        return "romawi", value
+    return None, None
+
+
+def _ragam_range_errors(segment, systems, value):
+    if value == 0 and "romawi" in systems:
+        return ["0 cannot be written as a Roman numeral"]
+    if "romawi" in systems:
+        if segment not in RAGAM_ROMAN_MAX:
+            return [f"{segment} does not use Roman numerals"]
+        if not 1 <= value <= RAGAM_ROMAN_MAX[segment]:
+            return [f"Roman value {value} is outside the {segment} range 1-{RAGAM_ROMAN_MAX[segment]}"]
+        return []
+    low, high = RAGAM_RANGES[segment]
+    return [] if low <= value <= high else [f"value {value} is outside the {segment} range {low}-{high}"]
+
+
+def check_ragam_angka(q, segment):
+    interaction = q.get("interaction", "NUMPAD")
+    prompt, answer, payload = q["prompt"], q["answer"], q.get("payload", {})
+    if interaction == "COMPARE":
+        left, right = prompt.get("left"), prompt.get("right")
+        (ls, lv), (rs, rv) = _ragam_read(left), _ragam_read(right)
+        if ls is None or rs is None:
+            return ["COMPARE sides must be Arabic digits, everyday digits, or Roman numerals"]
+        errors = []
+        if ls == rs:
+            errors.append("COMPARE sides must use two different number systems")
+        if "arab" not in (ls, rs):
+            errors.append("every question must show Arabic digits")
+        if prompt["text"] != f"{left} ? {right}":
+            errors.append("prompt.text must read '<left> ? <right>'")
+        expected = "<" if lv < rv else ">" if lv > rv else "="
+        if answer != expected:
+            errors.append(f"answer {answer!r} but {left} ? {right} is {expected!r} ({lv} vs {rv})")
+        for system, value in ((ls, lv), (rs, rv)):
+            errors += _ragam_range_errors(segment, {system}, value)
+        return errors
+    source, value = _ragam_read(prompt["text"])
+    if source is None:
+        return [f"prompt.text {prompt['text']!r} is not a number in a known system"]
+    if interaction == "NUMPAD":
+        errors = [] if source == "arab" else ["NUMPAD questions show Arabic digits and ask for the everyday number"]
+        if answer != value:
+            errors.append(f"answer {answer} but {prompt['text']} is {value}")
+        if segment == "sd-a" and "options" not in payload:
+            errors.append("sd-a NUMPAD questions need 4 payload.options")
+        return errors + _ragam_range_errors(segment, {source}, value)
+    if interaction == "MULTI_CHOICE":
+        errors = [] if source in ("biasa", "romawi") else ["MULTI_CHOICE questions convert everyday or Roman to Arabic"]
+        expected = arabic_digits.to_arabic(value)
+        if answer != expected:
+            errors.append(f"answer {answer!r} but {prompt['text']} in Arabic digits is {expected!r}")
+        options = payload.get("options", [])
+        if any(arabic_digits.from_arabic(o) is None for o in options):
+            errors.append("every option must be a canonical Arabic-digit number")
+        elif [arabic_digits.from_arabic(o) for o in options].count(value) != 1:
+            errors.append("exactly one option must equal the answer")
+        return errors + _ragam_range_errors(segment, {source}, value)
+    if interaction == "TILE_BANK":
+        errors = [] if source == "arab" else ["TILE_BANK questions convert Arabic digits to Roman numerals"]
+        if value == 0:
+            return errors + ["0 cannot be written as a Roman numeral"]
+        expected = roman.to_roman(value) if 1 <= value <= 3999 else None
+        if answer != expected:
+            errors.append(f"answer {answer!r} but {prompt['text']} is {expected!r} in Roman numerals")
+        distractors = payload.get("distractors", [])
+        if not distractors:
+            errors.append("TILE_BANK questions need at least one distractor letter")
+        for letter in distractors:
+            if letter not in roman.LETTERS:
+                errors.append(f"distractor {letter!r} is not a Roman letter")
+        return errors + _ragam_range_errors(segment, {"arab", "romawi"}, value)
+    return [f"interaction {interaction} is not used by ragam-angka"]
+
+
+def file_check_ragam_angka(questions, segment):
+    errors = []
+    compare = [q for q in questions if isinstance(q, dict) and q.get("interaction") == "COMPARE"]
+    for symbol in ("<", ">", "="):
+        share = sum(1 for q in compare if q.get("answer") == symbol)
+        if compare and share * 5 < len(compare):
+            errors.append((None, f"compare answer {symbol!r} appears in {share}/{len(compare)} comparisons "
+                                 f"(needs at least 20%)"))
+    if segment == "smp" and questions:
+        share = len(compare) / len(questions)
+        if not 0.2 <= share <= 0.4:
+            errors.append((None, f"smp needs 20-40% COMPARE questions, has {len(compare)}/{len(questions)}"))
+    return errors
+
+
+def check_tebak_bendera(q, segment):
+    if q.get("interaction", "MULTI_CHOICE") != "MULTI_CHOICE":
+        return ["tebak-bendera uses MULTI_CHOICE only"]
+    prompt, answer = q["prompt"], q["answer"]
+    options = q.get("payload", {}).get("options", [])
+    emoji = prompt.get("emoji")
+    errors = []
+    if answer in countries.CONTINENTS:
+        if segment not in ("smp", "sma"):
+            errors.append("continent questions are for smp and sma only")
+        country = countries.BY_NAME.get(prompt["text"])
+        if country is None:
+            return errors + [f"prompt.text {prompt['text']!r} is not a state in the country table"]
+        if country["continent"] is None:
+            return errors + [f"{country['name']} has more than one defensible continent and is excluded"]
+        if answer != country["continent"]:
+            errors.append(f"answer {answer!r} but {country['name']} is in {country['continent']}")
+        if emoji is not None and emoji != countries.flag(country["code"]):
+            errors.append(f"prompt.emoji is not the flag of {country['name']}")
+        if any(o not in countries.CONTINENTS for o in options):
+            errors.append(f"options must be continents from {countries.CONTINENTS}")
+        involved = [country]
+    elif countries.code_of_flag(answer):
+        country = countries.BY_NAME.get(prompt["text"])
+        if country is None:
+            return [f"prompt.text {prompt['text']!r} is not a state in the country table"]
+        if answer != countries.flag(country["code"]):
+            errors.append(f"answer is not the flag of {country['name']}")
+        involved = [countries.BY_FLAG.get(o) for o in options]
+        if None in involved:
+            return errors + ["every option must be the flag of a state in the country table"]
+    else:
+        country = countries.BY_FLAG.get(emoji)
+        if country is None:
+            return [f"prompt.emoji {emoji!r} is not the flag of a state in the country table"]
+        if answer != country["name"]:
+            errors.append(f"answer {answer!r} but {emoji} is the flag of {country['name']}")
+        involved = [countries.BY_NAME.get(o) for o in options]
+        if None in involved:
+            return errors + ["every option must be a state name from the country table"]
+    codes = [c["code"] for c in involved]
+    for i, a in enumerate(codes):
+        for b in codes[i + 1:]:
+            if countries.lookalikes(a, b):
+                errors.append(f"look-alike flags {a} and {b} must not share a question")
+    if segment == "sd-a" and any(c["tier"] != 1 for c in involved):
+        errors.append("sd-a uses only familiar (tier 1) states")
+    return errors
+
+
+DUNIA_HEWAN_TOPICS = {"sd-a": {"diet", "habitat"}, "sd-b": {"repro", "meta"}, "sd-c": {"vertebrata", "region"},
+                      "smp": {"cls", "adaptation"}}
+
+
+def check_dunia_hewan(q, segment):
+    if q.get("interaction", "MULTI_CHOICE") != "MULTI_CHOICE":
+        return ["dunia-hewan uses MULTI_CHOICE only"]
+    prompt, answer = q["prompt"], q["answer"]
+    options = q.get("payload", {}).get("options", [])
+    item = animals.ADAPTATION_BY_TEXT.get(prompt["text"])
+    if item is not None:
+        errors = [] if "adaptation" in DUNIA_HEWAN_TOPICS[segment] else [f"adaptation questions are not used in {segment}"]
+        if answer != item["answer"]:
+            errors.append(f"answer {answer!r} but the fact table says {item['answer']!r}")
+        if sorted(options) != sorted(item["options"]):
+            errors.append("options must be the fact table's options for this adaptation question")
+        return errors
+    animal = animals.BY_NAME.get(prompt["text"])
+    if animal is None:
+        return [f"prompt.text {prompt['text']!r} is not an animal in the fact table"]
+    topics = [t for t, labels in animals.LABELS.items() if answer in labels.values()]
+    if len(topics) != 1:
+        return [f"answer {answer!r} is not a known fact label"]
+    topic = topics[0]
+    errors = []
+    if topic not in DUNIA_HEWAN_TOPICS[segment]:
+        errors.append(f"topic {topic} is not used in {segment}")
+    expected = animals.fact(animal, topic)
+    if expected is None:
+        errors.append(f"the fact table has no verified {topic} fact for {animal['name']} (excluded facts are never asked)")
+    elif answer != expected:
+        errors.append(f"answer {answer!r} but the fact table says {expected!r}")
+    if any(o not in animals.LABELS[topic].values() for o in options):
+        errors.append(f"options must be {topic} labels, one per value, so only one is defensible")
+    emoji = prompt.get("emoji")
+    if emoji is not None and emoji != animal["emoji"]:
+        errors.append(f"prompt.emoji {emoji} is not the exact emoji for {animal['name']} (use none)")
+    if emoji in animals.NEWER_THAN_UNICODE_9:
+        errors.append(f"emoji {emoji} is newer than Unicode 9 and may not render on Android 7")
+    return errors
+
+
+def _sila_text_errors(values):
+    """Any string that is a sila apart from capitalization or spacing must be the exact canonical text."""
+    canonical = {" ".join(s["text"].casefold().split()): s["text"] for s in pancasila.SILA}
+    errors = []
+    for value in values:
+        key = " ".join(str(value).casefold().split())
+        if key in canonical and value != canonical[key]:
+            errors.append(f"sila text {value!r} must be written exactly {canonical[key]!r}")
+    return errors
+
+
+def check_pancasila(q, segment):
+    if q.get("interaction", "MULTI_CHOICE") != "MULTI_CHOICE":
+        return ["pancasila uses MULTI_CHOICE only"]
+    prompt, answer = q["prompt"], q["answer"]
+    options = q.get("payload", {}).get("options", [])
+    errors = _sila_text_errors([prompt["text"], answer, *options])
+    fact = pancasila.FACT_BY_TEXT.get(prompt["text"])
+    if fact is not None:
+        if segment not in fact["segments"]:
+            errors.append(f"this fact is listed for {fact['segments']}, not {segment}")
+        if answer != fact["answer"]:
+            errors.append(f"answer {answer!r} but the fact table says {fact['answer']!r}")
+        if sorted(options) != sorted(fact["options"]):
+            errors.append("options must be the fact table's options for this question")
+        return errors
+    behavior = pancasila.BEHAVIOR_BY_TEXT.get(prompt["text"])
+    if behavior is not None:
+        expected = pancasila.BY_NUMBER[behavior["sila"]]["ordinal"]
+        if answer != expected:
+            errors.append(f"answer {answer!r} but this behavior matches {expected}")
+        if any(o not in pancasila.BY_ORDINAL for o in options):
+            errors.append("behavior options must be sila ordinals, each a different sila")
+        return errors
+    fields = {"symbol": pancasila.BY_SYMBOL, "ordinal": pancasila.BY_ORDINAL, "text": pancasila.BY_TEXT}
+    shown = prompt["text"]
+    source = next((f for f, table in fields.items() if (shown if f == "text" else shown[:1].lower() + shown[1:]) in table),
+                  None)
+    if source is None:
+        return errors + [f"prompt.text {shown!r} is not a sila, sila symbol, fact, or behavior from the fact table"]
+    sila = fields[source][shown if source == "text" else shown[:1].lower() + shown[1:]]
+    target = next((f for f, table in fields.items() if answer in table), None)
+    if target is None or target == source:
+        return errors + [f"answer {answer!r} must be a sila {'/'.join(f for f in fields if f != source)}"]
+    if answer != sila[target]:
+        errors.append(f"answer {answer!r} but {sila['ordinal']} has {target} {sila[target]!r}")
+    if any(o not in fields[target] for o in options):
+        errors.append(f"options must all be sila {target}s")
+    return errors
+
+
+def _rambu_expected(text):
+    """(expected answer, allowed option pool) for a Rambu & Keselamatan prompt, or None if unknown."""
+    cap = rambu.capitalize
+    groups = list(rambu.GROUPS.values())
+    if text in rambu.SINGLES:
+        item = rambu.SINGLES[text]
+        return item["answer"], item["options"]
+    for light in rambu.LIGHTS:
+        if text == f"Lampu {light['color']}":
+            return light["meaning"], [l["meaning"] for l in rambu.LIGHTS]
+        if text == cap(light["meaning"]):
+            return light["color"], [l["color"] for l in rambu.LIGHTS]
+    for item in rambu.EMERGENCY:
+        if text == f"Nomor {item['number']}" and item["number"] != rambu.UMBRELLA_NUMBER:
+            return item["service"], [e["service"] for e in rambu.EMERGENCY if e["number"] != rambu.UMBRELLA_NUMBER]
+        if text == cap(item["service"]):
+            umbrella = item["number"] == rambu.UMBRELLA_NUMBER
+            return item["number"], [e["number"] for e in rambu.EMERGENCY if umbrella or e["number"] != rambu.UMBRELLA_NUMBER]
+    for g in groups:
+        if text == cap(g["look"]) or text == cap(g["purpose"]):
+            return g["label"], rambu.GROUP_LABELS
+    for sign in rambu.SIGNS:
+        if text == sign["name"]:
+            g = rambu.GROUPS[sign["group"]]
+            return {"group": g["label"], "base": g["base"]}, None
+    for g in groups:
+        if text == cap(g["label"]):
+            return {"base": g["base"], "purpose": g["purpose"]}, None
+    return None
+
+
+def check_rambu_keselamatan(q, segment):
+    if q.get("interaction", "MULTI_CHOICE") != "MULTI_CHOICE":
+        return ["rambu-keselamatan uses MULTI_CHOICE only"]
+    prompt, answer = q["prompt"], q["answer"]
+    options = q.get("payload", {}).get("options", [])
+    found = _rambu_expected(prompt["text"])
+    if found is None:
+        return [f"prompt.text {prompt['text']!r} is not a fact from the rambu fact table"]
+    expected, pool = found
+    errors = []
+    if any(o in rambu.FORBIDDEN_NUMBERS for o in options):
+        errors.append("119 is also an ambulance number and must never be an option")
+    if isinstance(expected, dict):
+        kinds = {"group": rambu.GROUP_LABELS, "base": rambu.BASE_COLORS,
+                 "purpose": [g["purpose"] for g in rambu.GROUPS.values()]}
+        kind = next((k for k in expected if answer in kinds[k]), None)
+        if kind is None:
+            return errors + [f"answer {answer!r} does not fit this prompt"]
+        expected, pool = expected[kind], kinds[kind]
+    if answer != expected:
+        errors.append(f"answer {answer!r} but the fact table says {expected!r}")
+    if any(o not in pool for o in options):
+        errors.append("options must come from the same fact list, so only one is defensible")
+    return errors
+
+
 def check_cari_x(q, segment):
     text = q["prompt"]["text"]
     sd = _is_sd(segment)
@@ -350,6 +654,11 @@ QUESTION_CHECKS = {
     "banding-angka": check_banding_angka,
     "angka-romawi": check_angka_romawi,
     "cari-x": check_cari_x,
+    "ragam-angka": check_ragam_angka,
+    "tebak-bendera": check_tebak_bendera,
+    "dunia-hewan": check_dunia_hewan,
+    "pancasila": check_pancasila,
+    "rambu-keselamatan": check_rambu_keselamatan,
     "aksara-nusantara": check_aksara_nusantara,
     "lengkapi-kata": check_lengkapi_kata,
     "susun-huruf": check_susun_huruf,
@@ -362,6 +671,7 @@ QUESTION_CHECKS = {
 
 FILE_CHECKS = {
     "banding-angka": file_check_banding_angka,
+    "ragam-angka": file_check_ragam_angka,
 }
 
 

@@ -45,7 +45,9 @@ class AppendOnlyGeneration(unittest.TestCase):
     def test_every_generator_produces_valid_questions(self):
         with tempfile.TemporaryDirectory() as root:
             for game_id, game in REGISTRY.items():
-                generate.generate_game(root, game_id, list(game.TARGETS), target=25)
+                # Curated fixed sets (e.g. pancasila sd-a with 20 questions) can be smaller than 25.
+                for segment, size in game.TARGETS.items():
+                    generate.generate_game(root, game_id, [segment], target=min(25, size))
             report = validator.validate(root, **FLAGS)
             problems = [line for line in report.lines() if "meta.segments lists" not in line]
             self.assertEqual(problems, [])

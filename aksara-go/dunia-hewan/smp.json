@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "gameId": "dunia-hewan",
+  "segment": "smp",
+  "jenjang": "SMP",
+  "interaction": "MULTI_CHOICE",
+  "questions": [
+    {
+      "id": "dunia-hewan.smp.0001",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Kelelawar",
+        "emoji": "🦇"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "pisces (ikan)",
+          "amfibia",
+          "aves (burung)",
+          "mamalia"
+        ]
+      },
+      "explanation": "Kelelawar termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0004",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Harimau",
+        "emoji": "🐅"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "pisces (ikan)",
+          "reptilia",
+          "aves (burung)",
+          "mamalia"
+        ]
+      },
+      "explanation": "Harimau termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0008",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Hiu",
+        "emoji": "🦈"
+      },
+      "answer": "pisces (ikan)",
+      "payload": {
+        "options": [
+          "amfibia",
+          "mamalia",
+          "pisces (ikan)",
+          "reptilia"
+        ]
+      },
+      "explanation": "Hiu termasuk kelompok pisces (ikan)."
+    },
+    {
+      "id": "dunia-hewan.smp.0013",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Burung hantu",
+        "emoji": "🦉"
+      },
+      "answer": "aves (burung)",
+      "payload": {
+        "options": [
+          "pisces (ikan)",
+          "mamalia",
+          "amfibia",
+          "aves (burung)"
+        ]
+      },
+      "explanation": "Burung hantu termasuk kelompok aves (burung)."
+    },
+    {
+      "id": "dunia-hewan.smp.0017",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Kadal",
+        "emoji": "🦎"
+      },
+      "answer": "reptilia",
+      "payload": {
+        "options": [
+          "reptilia",
+          "pisces (ikan)",
+          "amfibia",
+          "mamalia"
+        ]
+      },
+      "explanation": "Kadal termasuk kelompok reptilia."
+    },
+    {
+      "id": "dunia-hewan.smp.0018",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Serigala",
+        "emoji": "🐺"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "pisces (ikan)",
+          "mamalia",
+          "aves (burung)",
+          "reptilia"
+        ]
+      },
+      "explanation": "Serigala termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0020",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Elang",
+        "emoji": "🦅"
+      },
+      "answer": "aves (burung)",
+      "payload": {
+        "options": [
+          "mamalia",
+          "aves (burung)",
+          "amfibia",
+          "reptilia"
+        ]
+      },
+      "explanation": "Elang termasuk kelompok aves (burung)."
+    },
+    {
+      "id": "dunia-hewan.smp.0023",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Kuda",
+        "emoji": "🐎"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "amfibia",
+          "aves (burung)",
+          "reptilia",
+          "mamalia"
+        ]
+      },
+      "explanation": "Kuda termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0025",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Buaya",
+        "emoji": "🐊"
+      },
+      "answer": "reptilia",
+      "payload": {
+        "options": [
+          "aves (burung)",
+          "mamalia",
+          "amfibia",
+          "reptilia"
+        ]
+      },
+      "explanation": "Buaya termasuk kelompok reptilia."
+    },
+    {
+      "id": "dunia-hewan.smp.0027",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Sapi",
+        "emoji": "🐄"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "amfibia",
+          "reptilia",
+          "pisces (ikan)",
+          "mamalia"
+        ]
+      },
+      "explanation": "Sapi termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0029",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Koala",
+        "emoji": "🐨"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "pisces (ikan)",
+          "mamalia",
+          "aves (burung)",
+          "reptilia"
+        ]
+      },
+      "explanation": "Koala termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0030",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Unta",
+        "emoji": "🐪"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "amfibia",
+          "aves (burung)",
+          "pisces (ikan)",
+          "mamalia"
+        ]
+      },
+      "explanation": "Unta termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0002",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Kelinci",
+        "emoji": "🐇"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "mamalia",
+          "reptilia",
+          "amfibia",
+          "pisces (ikan)"
+        ]
+      },
+      "explanation": "Kelinci termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0005",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Kambing",
+        "emoji": "🐐"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "pisces (ikan)",
+          "reptilia",
+          "mamalia",
+          "amfibia"
+        ]
+      },
+      "explanation": "Kambing termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0009",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Badak jawa"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "aves (burung)",
+          "amfibia",
+          "reptilia",
+          "mamalia"
+        ]
+      },
+      "explanation": "Badak jawa termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0010",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Maleo"
+      },
+      "answer": "aves (burung)",
+      "payload": {
+        "options": [
+          "aves (burung)",
+          "mamalia",
+          "reptilia",
+          "pisces (ikan)"
+        ]
+      },
+      "explanation": "Maleo termasuk kelompok aves (burung)."
+    },
+    {
+      "id": "dunia-hewan.smp.0012",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Badak",
+        "emoji": "🦏"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "pisces (ikan)",
+          "amfibia",
+          "aves (burung)",
+          "mamalia"
+        ]
+      },
+      "explanation": "Badak termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0014",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Ular",
+        "emoji": "🐍"
+      },
+      "answer": "reptilia",
+      "payload": {
+        "options": [
+          "reptilia",
+          "mamalia",
+          "pisces (ikan)",
+          "amfibia"
+        ]
+      },
+      "explanation": "Ular termasuk kelompok reptilia."
+    },
+    {
+      "id": "dunia-hewan.smp.0015",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Paus",
+        "emoji": "🐋"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "mamalia",
+          "pisces (ikan)",
+          "amfibia",
+          "reptilia"
+        ]
+      },
+      "explanation": "Paus termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0019",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Zebra"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "aves (burung)",
+          "amfibia",
+          "reptilia",
+          "mamalia"
+        ]
+      },
+      "explanation": "Zebra termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0021",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Orangutan"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "reptilia",
+          "aves (burung)",
+          "mamalia",
+          "amfibia"
+        ]
+      },
+      "explanation": "Orangutan termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0022",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Singa",
+        "emoji": "🦁"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "aves (burung)",
+          "pisces (ikan)",
+          "mamalia",
+          "reptilia"
+        ]
+      },
+      "explanation": "Singa termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0024",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Kasuari"
+      },
+      "answer": "aves (burung)",
+      "payload": {
+        "options": [
+          "aves (burung)",
+          "reptilia",
+          "mamalia",
+          "pisces (ikan)"
+        ]
+      },
+      "explanation": "Kasuari termasuk kelompok aves (burung)."
+    },
+    {
+      "id": "dunia-hewan.smp.0026",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Lumba-lumba",
+        "emoji": "🐬"
+      },
+      "answer": "mamalia",
+      "payload": {
+        "options": [
+          "mamalia",
+          "aves (burung)",
+          "reptilia",
+          "amfibia"
+        ]
+      },
+      "explanation": "Lumba-lumba termasuk kelompok mamalia."
+    },
+    {
+      "id": "dunia-hewan.smp.0028",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk kelompok apa?",
+        "text": "Penguin",
+        "emoji": "🐧"
+      },
+      "answer": "aves (burung)",
+      "payload": {
+        "options": [
+          "aves (burung)",
+          "reptilia",
+          "pisces (ikan)",
+          "mamalia"
+        ]
+      },
+      "explanation": "Penguin termasuk kelompok aves (burung)."
+    },
+    {
+      "id": "dunia-hewan.smp.0003",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Paus hidup di laut. Paus bernapas dengan apa?"
+      },
+      "answer": "paru-paru",
+      "payload": {
+        "options": [
+          "insang",
+          "trakea",
+          "paru-paru",
+          "kulit"
+        ]
+      },
+      "explanation": "Paus adalah mamalia. Ia muncul ke permukaan air untuk bernapas dengan paru-paru."
+    },
+    {
+      "id": "dunia-hewan.smp.0006",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Ikan hidup di air. Ikan bernapas dengan apa?"
+      },
+      "answer": "insang",
+      "payload": {
+        "options": [
+          "trakea",
+          "paru-paru",
+          "kulit",
+          "insang"
+        ]
+      },
+      "explanation": "Ikan mengambil oksigen dari air dengan insang."
+    },
+    {
+      "id": "dunia-hewan.smp.0007",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Landak melindungi dirinya dari pemangsa dengan apa?"
+      },
+      "answer": "duri",
+      "payload": {
+        "options": [
+          "tinta",
+          "cangkang",
+          "duri",
+          "racun"
+        ]
+      },
+      "explanation": "Tubuh landak ditutupi duri tajam yang melindunginya dari pemangsa."
+    },
+    {
+      "id": "dunia-hewan.smp.0011",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Unta punya punuk di punggungnya. Punuk itu menyimpan apa?"
+      },
+      "answer": "lemak",
+      "payload": {
+        "options": [
+          "darah",
+          "udara",
+          "air",
+          "lemak"
+        ]
+      },
+      "explanation": "Punuk unta berisi lemak sebagai cadangan makanan."
+    },
+    {
+      "id": "dunia-hewan.smp.0016",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Lumba-lumba hidup di laut. Lumba-lumba bernapas dengan apa?"
+      },
+      "answer": "paru-paru",
+      "payload": {
+        "options": [
+          "kulit",
+          "trakea",
+          "insang",
+          "paru-paru"
+        ]
+      },
+      "explanation": "Lumba-lumba adalah mamalia yang bernapas dengan paru-paru."
+    }
+  ]
+}

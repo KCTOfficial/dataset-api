@@ -1,0 +1,51 @@
+{
+  "gameId": "rambu-keselamatan",
+  "title": "Rambu & Keselamatan",
+  "description": "Kenali rambu lalu lintas dan cara menjaga keselamatan.",
+  "category": "kecakapan-hidup",
+  "contentKind": "curated",
+  "interaction": "MULTI_CHOICE",
+  "instruction": "Pilih jawaban yang benar.",
+  "emoji": "🚦",
+  "colorToken": "magenta",
+  "segments": [
+    "sd-a",
+    "sd-b",
+    "sd-c"
+  ],
+  "minClient": 2,
+  "sources": [
+    {
+      "title": "Wikipedia bahasa Indonesia: Rambu lalu lintas di Indonesia (berdasarkan Permenhub PM 13 Tahun 2014)",
+      "url": "https://id.wikipedia.org/wiki/Rambu_lalu_lintas_di_Indonesia"
+    },
+    {
+      "title": "Wikipedia: Road signs in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Road_signs_in_Indonesia"
+    },
+    {
+      "title": "Wikipedia bahasa Indonesia: Lampu lalu lintas",
+      "url": "https://id.wikipedia.org/wiki/Lampu_lalu_lintas"
+    },
+    {
+      "title": "Wikipedia: Traffic light",
+      "url": "https://en.wikipedia.org/wiki/Traffic_light"
+    },
+    {
+      "title": "Wikipedia bahasa Indonesia: Nomor telepon darurat",
+      "url": "https://id.wikipedia.org/wiki/Nomor_telepon_darurat"
+    },
+    {
+      "title": "Wikipedia: List of emergency telephone numbers",
+      "url": "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers"
+    },
+    {
+      "title": "Wikipedia bahasa Indonesia: Penyeberangan pejalan",
+      "url": "https://id.wikipedia.org/wiki/Penyeberangan_pejalan"
+    },
+    {
+      "title": "Wikipedia: Zebra crossing",
+      "url": "https://en.wikipedia.org/wiki/Zebra_crossing"
+    }
+  ]
+}

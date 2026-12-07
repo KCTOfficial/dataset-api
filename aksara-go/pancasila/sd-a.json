@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "gameId": "pancasila",
+  "segment": "sd-a",
+  "jenjang": "SD",
+  "interaction": "MULTI_CHOICE",
+  "questions": [
+    {
+      "id": "pancasila.sd-a.0001",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Lambang ini milik sila ke berapa?",
+        "text": "Bintang"
+      },
+      "answer": "sila pertama",
+      "payload": {
+        "options": [
+          "sila pertama",
+          "sila kedua",
+          "sila keempat",
+          "sila ketiga"
+        ]
+      },
+      "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, dilambangkan dengan bintang."
+    },
+    {
+      "id": "pancasila.sd-a.0002",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Lambang ini milik sila ke berapa?",
+        "text": "Rantai"
+      },
+      "answer": "sila kedua",
+      "payload": {
+        "options": [
+          "sila kelima",
+          "sila keempat",
+          "sila kedua",
+          "sila pertama"
+        ]
+      },
+      "explanation": "Sila kedua, Kemanusiaan yang adil dan beradab, dilambangkan dengan rantai."
+    },
+    {
+      "id": "pancasila.sd-a.0003",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Lambang ini milik sila ke berapa?",
+        "text": "Pohon beringin"
+      },
+      "answer": "sila ketiga",
+      "payload": {
+        "options": [
+          "sila kelima",
+          "sila pertama",
+          "sila keempat",
+          "sila ketiga"
+        ]
+      },
+      "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
+    },
+    {
+      "id": "pancasila.sd-a.0004",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Lambang ini milik sila ke berapa?",
+        "text": "Kepala banteng"
+      },
+      "answer": "sila keempat",
+      "payload": {
+        "options": [
+          "sila kedua",
+          "sila keempat",
+          "sila pertama",
+          "sila ketiga"
+        ]
+      },
+      "explanation": "Sila keempat, Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, dilambangkan dengan kepala banteng."
+    },
+    {
+      "id": "pancasila.sd-a.0005",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Lambang ini milik sila ke berapa?",
+        "text": "Padi dan kapas"
+      },
+      "answer": "sila kelima",
+      "payload": {
+        "options": [
+          "sila kedua",
+          "sila keempat",
+          "sila ketiga",
+          "sila kelima"
+        ]
+      },
+      "explanation": "Sila kelima, Keadilan sosial bagi seluruh rakyat Indonesia, dilambangkan dengan padi dan kapas."
+    },
+    {
+      "id": "pancasila.sd-a.0011",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Apa nama bendera negara Indonesia?"
+      },
+      "answer": "Sang Merah Putih",
+      "payload": {
+        "options": [
+          "Indonesia Raya",
+          "Sang Merah Putih",
+          "Bhinneka Tunggal Ika",
+          "Garuda Pancasila"
+        ]
+      },
+      "explanation": "Bendera negara Indonesia adalah Sang Merah Putih."
+    },
+    {
+      "id": "pancasila.sd-a.0012",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Apa nama lambang negara Indonesia?"
+      },
+      "answer": "Garuda Pancasila",
+      "payload": {
+        "options": [
+          "Bhinneka Tunggal Ika",
+          "Sang Merah Putih",
+          "Garuda Pancasila",
+          "Indonesia Raya"
+        ]
+      },
+      "explanation": "Lambang negara Indonesia adalah Garuda Pancasila."
+    },
+    {
+      "id": "pancasila.sd-a.0013",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Apa judul lagu kebangsaan Indonesia?"
+      },
+      "answer": "Indonesia Raya",
+      "payload": {
+        "options": [
+          "Sang Merah Putih",
+          "Garuda Pancasila",
+          "Bhinneka Tunggal Ika",
+          "Indonesia Raya"
+        ]
+      },
+      "explanation": "Lagu kebangsaan Indonesia adalah Indonesia Raya."
+    },
+    {
+      "id": "pancasila.sd-a.0014",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Apa bahasa negara Indonesia?"
+      },
+      "answer": "bahasa Indonesia",
+      "payload": {
+        "options": [
+          "bahasa Arab",
+          "bahasa Indonesia",
+          "bahasa Inggris",
+          "bahasa Belanda"
+        ]
+      },
+      "explanation": "Bahasa negara Indonesia adalah bahasa Indonesia."
+    },
+    {
+      "id": "pancasila.sd-a.0015",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Bendera Indonesia berwarna apa?"
+      },
+      "answer": "merah dan putih",
+      "payload": {
+        "options": [
+          "putih dan biru",
+          "merah dan kuning",
+          "merah dan hitam",
+          "merah dan putih"
+        ]
+      },
+      "explanation": "Bendera Indonesia berwarna merah dan putih."
+    },
+    {
+      "id": "pancasila.sd-a.0016",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Warna apa yang ada di bagian atas bendera Indonesia?"
+      },
+      "answer": "merah",
+      "payload": {
+        "options": [
+          "kuning",
+          "putih",
+          "merah",
+          "biru"
+        ]
+      },
+      "explanation": "Bagian atas bendera Indonesia berwarna merah, bagian bawahnya putih."
+    },
+    {
+      "id": "pancasila.sd-a.0017",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Apa semboyan yang tertulis pada pita yang dicengkeram Garuda Pancasila?"
+      },
+      "answer": "Bhinneka Tunggal Ika",
+      "payload": {
+        "options": [
+          "Sang Merah Putih",
+          "Indonesia Raya",
+          "Tut Wuri Handayani",
+          "Bhinneka Tunggal Ika"
+        ]
+      },
+      "explanation": "Garuda Pancasila mencengkeram pita bertuliskan Bhinneka Tunggal Ika."
+    },
+    {
+      "id": "pancasila.sd-a.0018",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Pancasila terdiri dari berapa sila?"
+      },
+      "answer": "5",
+      "payload": {
+        "options": [
+          "3",
+          "5",
+          "6",
+          "4"
+        ]
+      },
+      "explanation": "Pancasila terdiri dari lima sila."
+    },
+    {
+      "id": "pancasila.sd-a.0019",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Lambang negara Indonesia berbentuk burung apa?"
+      },
+      "answer": "garuda",
+      "payload": {
+        "options": [
+          "garuda",
+          "merak",
+          "merpati",
+          "kakatua"
+        ]
+      },
+      "explanation": "Lambang negara Indonesia adalah burung Garuda Pancasila."
+    },
+    {
+      "id": "pancasila.sd-a.0006",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Apa lambang sila ini?",
+        "text": "Sila pertama"
+      },
+      "answer": "bintang",
+      "payload": {
+        "options": [
+          "bintang",
+          "kepala banteng",
+          "pohon beringin",
+          "rantai"
+        ]
+      },
+      "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, dilambangkan dengan bintang."
+    },
+    {
+      "id": "pancasila.sd-a.0007",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Apa lambang sila ini?",
+        "text": "Sila kedua"
+      },
+      "answer": "rantai",
+      "payload": {
+        "options": [
+          "bintang",
+          "kepala banteng",
+          "rantai",
+          "pohon beringin"
+        ]
+      },
+      "explanation": "Sila kedua, Kemanusiaan yang adil dan beradab, dilambangkan dengan rantai."
+    },
+    {
+      "id": "pancasila.sd-a.0008",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Apa lambang sila ini?",
+        "text": "Sila ketiga"
+      },
+      "answer": "pohon beringin",
+      "payload": {
+        "options": [
+          "rantai",
+          "pohon beringin",
+          "padi dan kapas",
+          "bintang"
+        ]
+      },
+      "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
+    },
+    {
+      "id": "pancasila.sd-a.0009",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Apa lambang sila ini?",
+        "text": "Sila keempat"
+      },
+      "answer": "kepala banteng",
+      "payload": {
+        "options": [
+          "bintang",
+          "kepala banteng",
+          "padi dan kapas",
+          "rantai"
+        ]
+      },
+      "explanation": "Sila keempat, Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, dilambangkan dengan kepala banteng."
+    },
+    {
+      "id": "pancasila.sd-a.0010",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Apa lambang sila ini?",
+        "text": "Sila kelima"
+      },
+      "answer": "padi dan kapas",
+      "payload": {
+        "options": [
+          "padi dan kapas",
+          "kepala banteng",
+          "rantai",
+          "bintang"
+        ]
+      },
+      "explanation": "Sila kelima, Keadilan sosial bagi seluruh rakyat Indonesia, dilambangkan dengan padi dan kapas."
+    },
+    {
+      "id": "pancasila.sd-a.0020",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bagaimana bunyi sila ini?",
+        "text": "Sila ketiga"
+      },
+      "answer": "Persatuan Indonesia",
+      "payload": {
+        "options": [
+          "Ketuhanan Yang Maha Esa",
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "Kemanusiaan yang adil dan beradab",
+          "Persatuan Indonesia"
+        ]
+      },
+      "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
+    }
+  ]
+}

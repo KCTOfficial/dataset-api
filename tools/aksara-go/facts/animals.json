@@ -1,0 +1,1474 @@
+{
+  "note": "Every fact here appeared in both the Indonesian and the English Wikipedia article named in the row (keywords in `evidence`). Facts that did not are listed in `excluded` and are never asked. Habitat 'darat' for common land animals is marked self-evident.",
+  "animals": [
+    {
+      "name": "Sapi",
+      "emoji": "🐄",
+      "idwiki": "Sapi",
+      "enwiki": "Cattle",
+      "facts": {
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "give birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": [
+        "diet"
+      ]
+    },
+    {
+      "name": "Kambing",
+      "emoji": "🐐",
+      "idwiki": "Kambing",
+      "enwiki": "Goat",
+      "facts": {
+        "diet": "herbivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "herbivor",
+          "en": "herbivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "give birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Kuda",
+      "emoji": "🐎",
+      "idwiki": "Kuda",
+      "enwiki": "Horse",
+      "facts": {
+        "diet": "herbivora",
+        "habitat": "darat",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "herbivor",
+          "en": "herbivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": [
+        "repro"
+      ]
+    },
+    {
+      "name": "Kelinci",
+      "emoji": "🐇",
+      "idwiki": "Kelinci",
+      "enwiki": "Rabbit",
+      "facts": {
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "give birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": [
+        "diet"
+      ]
+    },
+    {
+      "name": "Gajah",
+      "emoji": "🐘",
+      "idwiki": "Gajah",
+      "enwiki": "Elephant",
+      "facts": {
+        "diet": "herbivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "herbivor",
+          "en": "herbivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "kehamilan",
+          "en": "give birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Jerapah",
+      "emoji": null,
+      "idwiki": "Jerapah",
+      "enwiki": "Giraffe",
+      "facts": {
+        "diet": "herbivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "herbivor",
+          "en": "herbivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "gives birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Zebra",
+      "emoji": null,
+      "idwiki": "Zebra",
+      "enwiki": "Zebra",
+      "facts": {
+        "diet": "herbivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "herbivor",
+          "en": "herbivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "litter"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Unta",
+      "emoji": "🐪",
+      "idwiki": "Unta",
+      "enwiki": "Camel",
+      "facts": {
+        "habitat": "darat",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": [
+        "diet",
+        "repro"
+      ]
+    },
+    {
+      "name": "Koala",
+      "emoji": "🐨",
+      "idwiki": "Koala",
+      "enwiki": "Koala",
+      "facts": {
+        "diet": "herbivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "herbivor",
+          "en": "herbivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "give birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Kanguru",
+      "emoji": null,
+      "idwiki": "Kanguru",
+      "enwiki": "Kangaroo",
+      "facts": {
+        "diet": "herbivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "herbivor",
+          "en": "herbivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "gives birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Badak",
+      "emoji": "🦏",
+      "idwiki": "Badak",
+      "enwiki": "Rhinoceros",
+      "facts": {
+        "diet": "herbivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "herbivor",
+          "en": "herbivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "mengandung",
+          "en": "gives birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Harimau",
+      "emoji": "🐅",
+      "idwiki": "Harimau",
+      "enwiki": "Tiger",
+      "facts": {
+        "diet": "karnivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "karnivor",
+          "en": "carnivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "give birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Singa",
+      "emoji": "🦁",
+      "idwiki": "Singa",
+      "enwiki": "Lion",
+      "facts": {
+        "diet": "karnivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "karnivor",
+          "en": "carnivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "gives birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Serigala",
+      "emoji": "🐺",
+      "idwiki": "Serigala",
+      "enwiki": "Wolf",
+      "facts": {
+        "diet": "karnivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "karnivor",
+          "en": "carnivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "give birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Kucing",
+      "emoji": "🐈",
+      "idwiki": "Kucing",
+      "enwiki": "Cat",
+      "facts": {
+        "diet": "karnivora",
+        "habitat": "darat",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "karnivor",
+          "en": "carnivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "litter"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Tikus",
+      "emoji": "🐀",
+      "idwiki": "Tikus",
+      "enwiki": "Rat",
+      "facts": {
+        "habitat": "darat"
+      },
+      "evidence": {
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        }
+      },
+      "excluded": [
+        "cls",
+        "diet",
+        "repro"
+      ]
+    },
+    {
+      "name": "Paus",
+      "emoji": "🐋",
+      "idwiki": "Paus (mamalia)",
+      "enwiki": "Whale",
+      "facts": {
+        "habitat": "air",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "habitat": {
+          "id": "laut",
+          "en": "ocean"
+        },
+        "repro": {
+          "id": "melahirkan",
+          "en": "give birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Lumba-lumba",
+      "emoji": "🐬",
+      "idwiki": "Lumba-lumba",
+      "enwiki": "Dolphin",
+      "facts": {
+        "habitat": "air",
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "habitat": {
+          "id": "laut",
+          "en": "ocean"
+        },
+        "repro": {
+          "id": "mengandung",
+          "en": "give birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": [
+        "diet"
+      ]
+    },
+    {
+      "name": "Kelelawar",
+      "emoji": "🦇",
+      "idwiki": "Kelelawar",
+      "enwiki": "Bat",
+      "facts": {
+        "repro": "melahirkan",
+        "cls": "mamalia"
+      },
+      "evidence": {
+        "repro": {
+          "id": "melahirkan",
+          "en": "give birth"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Ayam",
+      "emoji": "🐓",
+      "idwiki": "Ayam",
+      "enwiki": "Chicken",
+      "facts": {
+        "diet": "omnivora",
+        "habitat": "darat",
+        "repro": "bertelur",
+        "cls": "aves"
+      },
+      "evidence": {
+        "diet": {
+          "id": "omnivor",
+          "en": "omnivor"
+        },
+        "habitat": {
+          "note": "self-evident (no keyword check)"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "burung",
+          "en": "bird"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Bebek",
+      "emoji": "🦆",
+      "idwiki": "Bebek",
+      "enwiki": "Duck",
+      "facts": {
+        "repro": "bertelur",
+        "cls": "aves"
+      },
+      "evidence": {
+        "repro": {
+          "id": "telur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "burung",
+          "en": "bird"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Elang",
+      "emoji": "🦅",
+      "idwiki": "Elang",
+      "enwiki": "Eagle",
+      "facts": {
+        "diet": "karnivora",
+        "repro": "bertelur",
+        "cls": "aves"
+      },
+      "evidence": {
+        "diet": {
+          "id": "predator",
+          "en": "predator"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "burung",
+          "en": "bird"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Burung hantu",
+      "emoji": "🦉",
+      "idwiki": "Burung hantu",
+      "enwiki": "Owl",
+      "facts": {
+        "diet": "karnivora",
+        "repro": "bertelur",
+        "cls": "aves"
+      },
+      "evidence": {
+        "diet": {
+          "id": "karnivor",
+          "en": "carnivor"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "burung",
+          "en": "bird"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Penguin",
+      "emoji": "🐧",
+      "idwiki": "Penguin",
+      "enwiki": "Penguin",
+      "facts": {
+        "diet": "karnivora",
+        "repro": "bertelur",
+        "cls": "aves"
+      },
+      "evidence": {
+        "diet": {
+          "id": "predator",
+          "en": "predator"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "burung",
+          "en": "bird"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Buaya",
+      "emoji": "🐊",
+      "idwiki": "Buaya",
+      "enwiki": "Crocodile",
+      "facts": {
+        "diet": "karnivora",
+        "habitat": "darat dan air",
+        "repro": "bertelur",
+        "cls": "reptilia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "memakan daging",
+          "en": "carnivor"
+        },
+        "habitat": {
+          "id": "air",
+          "en": "semiaquatic"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "reptil",
+          "en": "reptile"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Ular",
+      "emoji": "🐍",
+      "idwiki": "Ular",
+      "enwiki": "Snake",
+      "facts": {
+        "diet": "karnivora",
+        "cls": "reptilia"
+      },
+      "evidence": {
+        "diet": {
+          "id": "karnivor",
+          "en": "carnivor"
+        },
+        "cls": {
+          "id": "reptil",
+          "en": "reptile"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Kadal",
+      "emoji": "🦎",
+      "idwiki": "Kadal",
+      "enwiki": "Lizard",
+      "facts": {
+        "cls": "reptilia"
+      },
+      "evidence": {
+        "cls": {
+          "id": "reptil",
+          "en": "reptile"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Katak",
+      "emoji": "🐸",
+      "idwiki": "Katak",
+      "enwiki": "Frog",
+      "facts": {
+        "habitat": "darat dan air",
+        "repro": "bertelur",
+        "cls": "amfibia"
+      },
+      "evidence": {
+        "habitat": {
+          "id": "semiakuatik",
+          "en": "semiaquatic"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "amfibi",
+          "en": "amphibian"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Hiu",
+      "emoji": "🦈",
+      "idwiki": "Hiu",
+      "enwiki": "Shark",
+      "facts": {
+        "diet": "karnivora",
+        "habitat": "air",
+        "cls": "pisces"
+      },
+      "evidence": {
+        "diet": {
+          "id": "karnivor",
+          "en": "carnivor"
+        },
+        "habitat": {
+          "id": "laut",
+          "en": "ocean"
+        },
+        "cls": {
+          "id": "ikan",
+          "en": "fish"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Kupu-kupu",
+      "emoji": "🦋",
+      "idwiki": "Kupu-kupu",
+      "enwiki": "Butterfly",
+      "facts": {
+        "meta": "sempurna",
+        "repro": "bertelur",
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "meta": {
+          "id": "metamorfosis sempurna",
+          "en": "holometabol"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "invertebrata",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Lebah",
+      "emoji": "🐝",
+      "idwiki": "Lebah",
+      "enwiki": "Bee",
+      "facts": {
+        "meta": "sempurna",
+        "repro": "bertelur",
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "meta": {
+          "id": "holometabol",
+          "en": "holometabol"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "serangga",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Semut",
+      "emoji": "🐜",
+      "idwiki": "Semut",
+      "enwiki": "Ant",
+      "facts": {
+        "meta": "sempurna",
+        "repro": "bertelur",
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "meta": {
+          "id": "metamorfosis sempurna",
+          "en": "holometabol"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "serangga",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Nyamuk",
+      "emoji": null,
+      "idwiki": "Nyamuk",
+      "enwiki": "Mosquito",
+      "facts": {
+        "meta": "sempurna",
+        "repro": "bertelur",
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "meta": {
+          "id": "larva",
+          "en": "pupa"
+        },
+        "repro": {
+          "id": "telur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "invertebrata",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Kumbang",
+      "emoji": null,
+      "idwiki": "Kumbang",
+      "enwiki": "Beetle",
+      "facts": {
+        "meta": "sempurna",
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "meta": {
+          "id": "larva",
+          "en": "holometabol"
+        },
+        "cls": {
+          "id": "invertebrata",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": [
+        "repro"
+      ]
+    },
+    {
+      "name": "Jangkrik",
+      "emoji": null,
+      "idwiki": "Jangkrik",
+      "enwiki": "Cricket (insect)",
+      "facts": {
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "cls": {
+          "id": "serangga",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": [
+        "meta",
+        "repro"
+      ]
+    },
+    {
+      "name": "Kecoak",
+      "emoji": null,
+      "idwiki": "Kecoak",
+      "enwiki": "Cockroach",
+      "facts": {
+        "meta": "tidak sempurna",
+        "repro": "bertelur",
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "meta": {
+          "id": "metamorfosis tidak sempurna",
+          "en": "incomplete metamorphosis"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "serangga",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Belalang",
+      "emoji": null,
+      "idwiki": "Belalang",
+      "enwiki": "Grasshopper",
+      "facts": {
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "cls": {
+          "id": "serangga",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": [
+        "meta",
+        "repro"
+      ]
+    },
+    {
+      "name": "Capung",
+      "emoji": null,
+      "idwiki": "Capung",
+      "enwiki": "Dragonfly",
+      "facts": {
+        "meta": "tidak sempurna",
+        "repro": "bertelur",
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "meta": {
+          "id": "nimfa",
+          "en": "hemimetabol"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "serangga",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Siput",
+      "emoji": "🐌",
+      "idwiki": "Siput",
+      "enwiki": "Snail",
+      "facts": {
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "cls": {
+          "id": "serangga",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Cacing tanah",
+      "emoji": null,
+      "idwiki": "Cacing tanah",
+      "enwiki": "Earthworm",
+      "facts": {
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "cls": {
+          "id": "annelida",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Gurita",
+      "emoji": "🐙",
+      "idwiki": "Gurita",
+      "enwiki": "Octopus",
+      "facts": {
+        "habitat": "air",
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "habitat": {
+          "id": "laut",
+          "en": "ocean"
+        },
+        "cls": {
+          "id": "invertebrata",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Udang",
+      "emoji": "🦐",
+      "idwiki": "Udang",
+      "enwiki": "Shrimp",
+      "facts": {
+        "habitat": "air",
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "habitat": {
+          "id": "laut",
+          "en": "ocean"
+        },
+        "cls": {
+          "id": "krustasea",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Kepiting",
+      "emoji": "🦀",
+      "idwiki": "Kepiting",
+      "enwiki": "Crab",
+      "facts": {
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "cls": {
+          "id": "invertebrata",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Laba-laba",
+      "emoji": "🕷️",
+      "idwiki": "Laba-laba",
+      "enwiki": "Spider",
+      "facts": {
+        "cls": "invertebrata"
+      },
+      "evidence": {
+        "cls": {
+          "id": "serangga",
+          "en": "invertebrate"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Komodo",
+      "emoji": null,
+      "idwiki": "Komodo",
+      "enwiki": "Komodo dragon",
+      "facts": {
+        "diet": "karnivora",
+        "repro": "bertelur",
+        "cls": "reptilia",
+        "region": "peralihan"
+      },
+      "evidence": {
+        "diet": {
+          "id": "karnivor",
+          "en": "carnivor"
+        },
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "reptil",
+          "en": "reptile"
+        },
+        "region": {
+          "id": "nusa tenggara",
+          "en": "nusa tenggara"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Anoa",
+      "emoji": null,
+      "idwiki": "Anoa",
+      "enwiki": "Anoa",
+      "facts": {
+        "cls": "mamalia",
+        "region": "peralihan"
+      },
+      "evidence": {
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        },
+        "region": {
+          "id": "sulawesi",
+          "en": "sulawesi"
+        }
+      },
+      "excluded": [
+        "diet"
+      ]
+    },
+    {
+      "name": "Babirusa",
+      "emoji": null,
+      "idwiki": "Babirusa",
+      "enwiki": "Babirusa",
+      "facts": {
+        "cls": "mamalia",
+        "region": "peralihan"
+      },
+      "evidence": {
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        },
+        "region": {
+          "id": "sulawesi",
+          "en": "sulawesi"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Maleo",
+      "emoji": null,
+      "idwiki": "Maleo",
+      "enwiki": "Maleo",
+      "facts": {
+        "cls": "aves"
+      },
+      "evidence": {
+        "cls": {
+          "id": "burung",
+          "en": "bird"
+        }
+      },
+      "excluded": [
+        "region",
+        "repro"
+      ]
+    },
+    {
+      "name": "Tarsius",
+      "emoji": null,
+      "idwiki": "Tarsius",
+      "enwiki": "Tarsier",
+      "facts": {
+        "region": "peralihan"
+      },
+      "evidence": {
+        "region": {
+          "id": "sulawesi",
+          "en": "sulawesi"
+        }
+      },
+      "excluded": [
+        "cls"
+      ]
+    },
+    {
+      "name": "Cenderawasih",
+      "emoji": null,
+      "idwiki": "Cenderawasih",
+      "enwiki": "Bird-of-paradise",
+      "facts": {
+        "cls": "aves",
+        "region": "australis"
+      },
+      "evidence": {
+        "cls": {
+          "id": "burung",
+          "en": "bird"
+        },
+        "region": {
+          "id": "papua",
+          "en": "new guinea"
+        }
+      },
+      "excluded": [
+        "repro"
+      ]
+    },
+    {
+      "name": "Kasuari",
+      "emoji": null,
+      "idwiki": "Kasuari",
+      "enwiki": "Cassowary",
+      "facts": {
+        "repro": "bertelur",
+        "cls": "aves",
+        "region": "australis"
+      },
+      "evidence": {
+        "repro": {
+          "id": "bertelur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "burung",
+          "en": "bird"
+        },
+        "region": {
+          "id": "papua",
+          "en": "new guinea"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Orangutan",
+      "emoji": null,
+      "idwiki": "Orangutan",
+      "enwiki": "Orangutan",
+      "facts": {
+        "cls": "mamalia",
+        "region": "asiatis"
+      },
+      "evidence": {
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        },
+        "region": {
+          "id": "sumatra",
+          "en": "sumatra"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Jalak bali",
+      "emoji": null,
+      "idwiki": "Jalak bali",
+      "enwiki": "Bali myna",
+      "facts": {
+        "repro": "bertelur",
+        "cls": "aves",
+        "region": "asiatis"
+      },
+      "evidence": {
+        "repro": {
+          "id": "telur",
+          "en": "egg"
+        },
+        "cls": {
+          "id": "burung",
+          "en": "bird"
+        },
+        "region": {
+          "id": "bali",
+          "en": "java"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Badak jawa",
+      "emoji": null,
+      "idwiki": "Badak jawa",
+      "enwiki": "Javan rhinoceros",
+      "facts": {
+        "diet": "herbivora",
+        "cls": "mamalia",
+        "region": "asiatis"
+      },
+      "evidence": {
+        "diet": {
+          "id": "herbivor",
+          "en": "herbivor"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        },
+        "region": {
+          "id": "sumatra",
+          "en": "sumatra"
+        }
+      },
+      "excluded": []
+    },
+    {
+      "name": "Harimau sumatra",
+      "emoji": null,
+      "idwiki": "Harimau sumatra",
+      "enwiki": "Sumatran tiger",
+      "facts": {
+        "diet": "karnivora",
+        "cls": "mamalia",
+        "region": "asiatis"
+      },
+      "evidence": {
+        "diet": {
+          "id": "memangsa",
+          "en": "carnivor"
+        },
+        "cls": {
+          "id": "mamalia",
+          "en": "mammal"
+        },
+        "region": {
+          "id": "sumatra",
+          "en": "sumatra"
+        }
+      },
+      "excluded": []
+    }
+  ],
+  "adaptations": [
+    {
+      "text": "Unta punya punuk di punggungnya. Punuk itu menyimpan apa?",
+      "answer": "lemak",
+      "options": [
+        "lemak",
+        "air",
+        "darah",
+        "udara"
+      ],
+      "idwiki": "Unta",
+      "enwiki": "Camel",
+      "evidence": {
+        "id": [
+          "punuk",
+          "lemak"
+        ],
+        "en": [
+          "hump",
+          "fat"
+        ]
+      },
+      "explanation": "Punuk unta berisi lemak sebagai cadangan makanan."
+    },
+    {
+      "text": "Paus hidup di laut. Paus bernapas dengan apa?",
+      "answer": "paru-paru",
+      "options": [
+        "paru-paru",
+        "insang",
+        "kulit",
+        "trakea"
+      ],
+      "idwiki": "Paus (mamalia)",
+      "enwiki": "Whale",
+      "evidence": {
+        "id": [
+          "paru-paru"
+        ],
+        "en": [
+          "lungs"
+        ]
+      },
+      "explanation": "Paus adalah mamalia. Ia muncul ke permukaan air untuk bernapas dengan paru-paru."
+    },
+    {
+      "text": "Lumba-lumba hidup di laut. Lumba-lumba bernapas dengan apa?",
+      "answer": "paru-paru",
+      "options": [
+        "paru-paru",
+        "insang",
+        "kulit",
+        "trakea"
+      ],
+      "idwiki": "Lumba-lumba",
+      "enwiki": "Dolphin",
+      "evidence": {
+        "id": [
+          "bernapas"
+        ],
+        "en": [
+          "lungs"
+        ]
+      },
+      "explanation": "Lumba-lumba adalah mamalia yang bernapas dengan paru-paru."
+    },
+    {
+      "text": "Ikan hidup di air. Ikan bernapas dengan apa?",
+      "answer": "insang",
+      "options": [
+        "insang",
+        "paru-paru",
+        "kulit",
+        "trakea"
+      ],
+      "idwiki": "Ikan",
+      "enwiki": "Fish",
+      "evidence": {
+        "id": [
+          "insang"
+        ],
+        "en": [
+          "gills"
+        ]
+      },
+      "explanation": "Ikan mengambil oksigen dari air dengan insang."
+    },
+    {
+      "text": "Landak melindungi dirinya dari pemangsa dengan apa?",
+      "answer": "duri",
+      "options": [
+        "duri",
+        "racun",
+        "tinta",
+        "cangkang"
+      ],
+      "idwiki": "Landak",
+      "enwiki": "Porcupine",
+      "evidence": {
+        "id": [
+          "duri"
+        ],
+        "en": [
+          "quills"
+        ]
+      },
+      "explanation": "Tubuh landak ditutupi duri tajam yang melindunginya dari pemangsa."
+    }
+  ]
+}

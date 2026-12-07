@@ -1,4 +1,7 @@
-"""Fixed vocabularies and the first-wave game catalog (see specs/question-bank-content)."""
+"""Fixed vocabularies and the game catalog (see specs/question-bank-content).
+
+The first 15 games are the first content wave (client level 1). The Jelajah Ilmu wave needs
+client level 2 (`minClient`), so it is listed only in `manifest-2.json`."""
 
 SCHEMA_VERSION = 1
 
@@ -12,7 +15,9 @@ SEGMENTS = {
 SEGMENT_ORDER = list(SEGMENTS)
 
 INTERACTIONS = {"NUMPAD", "TILE_BANK", "FILL_GAP", "MULTI_CHOICE", "MATCH_PAIRS", "COMPARE"}
-CATEGORIES = {"numerasi", "literasi", "budaya"}
+CORE_CATEGORIES = ["numerasi", "literasi", "budaya"]
+JELAJAH_CATEGORIES = ["dunia", "ipa", "ppkn", "sejarah", "kecakapan-hidup", "logika"]
+CATEGORIES = set(CORE_CATEGORIES) | set(JELAJAH_CATEGORIES)
 CONTENT_KINDS = {"procedural", "curated"}
 COLOR_TOKENS = {"teal", "yellow", "blue", "green", "purple", "magenta", "orange", "pink"}
 
@@ -22,8 +27,9 @@ CURATED_MIN_PER_FILE = 20
 MIN_DISTINCT_DIFFICULTIES = 3
 
 
-def _game(category, kind, interaction, segments, title, description, instruction, emoji, color):
+def _game(category, kind, interaction, segments, title, description, instruction, emoji, color, min_client=1):
     return {
+        "minClient": min_client,
         "category": category,
         "contentKind": kind,
         "interaction": interaction,
@@ -99,6 +105,34 @@ CATALOG = {
         "budaya", "curated", "MULTI_CHOICE", ["sd-b", "sd-c", "smp"],
         "Aksara Nusantara", "Kenali aksara Jawa dan bacaannya dalam huruf Latin.",
         "Bagaimana cara membacanya?", "ꦲ", "magenta"),
+    # Jelajah Ilmu wave (client level 2).
+    "ragam-angka": _game(
+        "numerasi", "procedural", "NUMPAD", ["sd-a", "sd-b", "sd-c", "smp"],
+        "Ragam Angka", "Kenali angka Arab dan angka Romawi, lalu ubah dari satu bentuk ke bentuk lain.",
+        "Ubah angka ini ke bentuk yang diminta.", "٣", "pink", min_client=2),
+    "tebak-bendera": _game(
+        "dunia", "curated", "MULTI_CHOICE", ALL,
+        "Tebak Bendera", "Kenali bendera negara-negara di dunia.",
+        "Bendera negara manakah ini?", "🚩", "blue", min_client=2),
+    "dunia-hewan": _game(
+        "ipa", "curated", "MULTI_CHOICE", ["sd-a", "sd-b", "sd-c", "smp"],
+        "Dunia Hewan", "Kenali makanan, tempat hidup, dan ciri-ciri hewan.",
+        "Pilih jawaban yang benar.", "🐘", "green", min_client=2),
+    "pancasila": _game(
+        "ppkn", "curated", "MULTI_CHOICE", ["sd-a", "sd-b", "sd-c", "smp"],
+        "Pancasila & Simbol Negara", "Kenali sila Pancasila, lambangnya, dan simbol negara Indonesia.",
+        "Pilih jawaban yang benar.", "🦅", "orange", min_client=2),
+    "rambu-keselamatan": _game(
+        "kecakapan-hidup", "curated", "MULTI_CHOICE", ["sd-a", "sd-b", "sd-c"],
+        "Rambu & Keselamatan", "Kenali rambu lalu lintas dan cara menjaga keselamatan.",
+        "Pilih jawaban yang benar.", "🚦", "magenta", min_client=2),
 }
+
+MAX_CLIENT = max(spec["minClient"] for spec in CATALOG.values())
+
+
+def games_for_client(level):
+    """Catalog game ids a client of `level` can render."""
+    return {g for g, spec in CATALOG.items() if spec["minClient"] <= level}
 
 NUMERASI_GAMES = {g for g, spec in CATALOG.items() if spec["category"] == "numerasi"}

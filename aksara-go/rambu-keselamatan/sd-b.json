@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 1,
+  "gameId": "rambu-keselamatan",
+  "segment": "sd-b",
+  "jenjang": "SD",
+  "interaction": "MULTI_CHOICE",
+  "questions": [
+    {
+      "id": "rambu-keselamatan.sd-b.0001",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Nomor darurat ini untuk menghubungi siapa?",
+        "text": "Nomor 110"
+      },
+      "answer": "polisi",
+      "payload": {
+        "options": [
+          "pemadam kebakaran",
+          "ambulans",
+          "polisi",
+          "pencarian dan pertolongan (SAR)"
+        ]
+      },
+      "explanation": "Nomor 110 adalah nomor darurat untuk polisi."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0002",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Nomor darurat ini untuk menghubungi siapa?",
+        "text": "Nomor 113"
+      },
+      "answer": "pemadam kebakaran",
+      "payload": {
+        "options": [
+          "pemadam kebakaran",
+          "polisi",
+          "pencarian dan pertolongan (SAR)",
+          "ambulans"
+        ]
+      },
+      "explanation": "Nomor 113 adalah nomor darurat untuk pemadam kebakaran."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0003",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Nomor darurat ini untuk menghubungi siapa?",
+        "text": "Nomor 115"
+      },
+      "answer": "pencarian dan pertolongan (SAR)",
+      "payload": {
+        "options": [
+          "ambulans",
+          "pemadam kebakaran",
+          "polisi",
+          "pencarian dan pertolongan (SAR)"
+        ]
+      },
+      "explanation": "Nomor 115 adalah nomor darurat untuk pencarian dan pertolongan (SAR)."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0004",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Nomor darurat ini untuk menghubungi siapa?",
+        "text": "Nomor 118"
+      },
+      "answer": "ambulans",
+      "payload": {
+        "options": [
+          "polisi",
+          "pemadam kebakaran",
+          "pencarian dan pertolongan (SAR)",
+          "ambulans"
+        ]
+      },
+      "explanation": "Nomor 118 adalah nomor darurat untuk ambulans."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0005",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Berapa nomor darurat untuk layanan ini?",
+        "text": "Layanan darurat terpadu (semua keadaan darurat)"
+      },
+      "answer": "112",
+      "payload": {
+        "options": [
+          "112",
+          "113",
+          "118",
+          "110"
+        ]
+      },
+      "explanation": "Nomor 112 adalah nomor darurat untuk layanan darurat terpadu (semua keadaan darurat)."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0006",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Berapa nomor darurat untuk layanan ini?",
+        "text": "Polisi"
+      },
+      "answer": "110",
+      "payload": {
+        "options": [
+          "115",
+          "113",
+          "110",
+          "118"
+        ]
+      },
+      "explanation": "Nomor 110 adalah nomor darurat untuk polisi."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0007",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Berapa nomor darurat untuk layanan ini?",
+        "text": "Pemadam kebakaran"
+      },
+      "answer": "113",
+      "payload": {
+        "options": [
+          "115",
+          "110",
+          "118",
+          "113"
+        ]
+      },
+      "explanation": "Nomor 113 adalah nomor darurat untuk pemadam kebakaran."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0008",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Berapa nomor darurat untuk layanan ini?",
+        "text": "Pencarian dan pertolongan (SAR)"
+      },
+      "answer": "115",
+      "payload": {
+        "options": [
+          "110",
+          "115",
+          "118",
+          "113"
+        ]
+      },
+      "explanation": "Nomor 115 adalah nomor darurat untuk pencarian dan pertolongan (SAR)."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0009",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Berapa nomor darurat untuk layanan ini?",
+        "text": "Ambulans"
+      },
+      "answer": "118",
+      "payload": {
+        "options": [
+          "118",
+          "115",
+          "113",
+          "110"
+        ]
+      },
+      "explanation": "Nomor 118 adalah nomor darurat untuk ambulans."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0010",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Rambu dengan ciri ini termasuk rambu apa?",
+        "text": "Warna dasar kuning dengan lambang hitam"
+      },
+      "answer": "rambu peringatan",
+      "payload": {
+        "options": [
+          "rambu larangan",
+          "rambu petunjuk",
+          "rambu peringatan",
+          "rambu perintah"
+        ]
+      },
+      "explanation": "Rambu peringatan memiliki warna dasar kuning dengan lambang hitam."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0011",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Rambu dengan ciri ini termasuk rambu apa?",
+        "text": "Warna dasar putih dengan garis tepi merah"
+      },
+      "answer": "rambu larangan",
+      "payload": {
+        "options": [
+          "rambu larangan",
+          "rambu perintah",
+          "rambu petunjuk",
+          "rambu peringatan"
+        ]
+      },
+      "explanation": "Rambu larangan memiliki warna dasar putih dengan garis tepi merah."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0012",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Rambu dengan ciri ini termasuk rambu apa?",
+        "text": "Warna dasar biru dengan lambang putih"
+      },
+      "answer": "rambu perintah",
+      "payload": {
+        "options": [
+          "rambu peringatan",
+          "rambu perintah",
+          "rambu petunjuk",
+          "rambu larangan"
+        ]
+      },
+      "explanation": "Rambu perintah memiliki warna dasar biru dengan lambang putih."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0013",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Rambu dengan ciri ini termasuk rambu apa?",
+        "text": "Warna dasar hijau berisi nama tempat dan arah (petunjuk jurusan)"
+      },
+      "answer": "rambu petunjuk",
+      "payload": {
+        "options": [
+          "rambu peringatan",
+          "rambu petunjuk",
+          "rambu perintah",
+          "rambu larangan"
+        ]
+      },
+      "explanation": "Rambu petunjuk memiliki warna dasar hijau berisi nama tempat dan arah (petunjuk jurusan)."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0014",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Rambu peringatan"
+      },
+      "answer": "kuning",
+      "payload": {
+        "options": [
+          "kuning",
+          "putih",
+          "biru",
+          "hijau"
+        ]
+      },
+      "explanation": "Rambu peringatan memiliki warna dasar kuning dengan lambang hitam."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0015",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Rambu larangan"
+      },
+      "answer": "putih",
+      "payload": {
+        "options": [
+          "putih",
+          "hijau",
+          "biru",
+          "kuning"
+        ]
+      },
+      "explanation": "Rambu larangan memiliki warna dasar putih dengan garis tepi merah."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0016",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Rambu perintah"
+      },
+      "answer": "biru",
+      "payload": {
+        "options": [
+          "biru",
+          "putih",
+          "hijau",
+          "kuning"
+        ]
+      },
+      "explanation": "Rambu perintah memiliki warna dasar biru dengan lambang putih."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0017",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Rambu petunjuk"
+      },
+      "answer": "hijau",
+      "payload": {
+        "options": [
+          "kuning",
+          "hijau",
+          "putih",
+          "biru"
+        ]
+      },
+      "explanation": "Rambu petunjuk memiliki warna dasar hijau berisi nama tempat dan arah (petunjuk jurusan)."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0018",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Rambu apa yang digunakan untuk tujuan ini?",
+        "text": "Memberi peringatan bahwa ada kemungkinan bahaya di jalan"
+      },
+      "answer": "rambu peringatan",
+      "payload": {
+        "options": [
+          "rambu petunjuk",
+          "rambu perintah",
+          "rambu larangan",
+          "rambu peringatan"
+        ]
+      },
+      "explanation": "Rambu peringatan digunakan untuk memberi peringatan bahwa ada kemungkinan bahaya di jalan."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0019",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Rambu apa yang digunakan untuk tujuan ini?",
+        "text": "Menyatakan perbuatan yang dilarang bagi pengguna jalan"
+      },
+      "answer": "rambu larangan",
+      "payload": {
+        "options": [
+          "rambu peringatan",
+          "rambu perintah",
+          "rambu petunjuk",
+          "rambu larangan"
+        ]
+      },
+      "explanation": "Rambu larangan digunakan untuk menyatakan perbuatan yang dilarang bagi pengguna jalan."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0020",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Rambu apa yang digunakan untuk tujuan ini?",
+        "text": "Menyatakan perintah yang wajib dilakukan pengguna jalan"
+      },
+      "answer": "rambu perintah",
+      "payload": {
+        "options": [
+          "rambu petunjuk",
+          "rambu peringatan",
+          "rambu perintah",
+          "rambu larangan"
+        ]
+      },
+      "explanation": "Rambu perintah digunakan untuk menyatakan perintah yang wajib dilakukan pengguna jalan."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0021",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Rambu apa yang digunakan untuk tujuan ini?",
+        "text": "Memandu pengguna jalan dan memberi informasi"
+      },
+      "answer": "rambu petunjuk",
+      "payload": {
+        "options": [
+          "rambu larangan",
+          "rambu peringatan",
+          "rambu perintah",
+          "rambu petunjuk"
+        ]
+      },
+      "explanation": "Rambu petunjuk digunakan untuk memandu pengguna jalan dan memberi informasi."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0022",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Untuk apa rambu ini digunakan?",
+        "text": "Rambu peringatan"
+      },
+      "answer": "memberi peringatan bahwa ada kemungkinan bahaya di jalan",
+      "payload": {
+        "options": [
+          "memandu pengguna jalan dan memberi informasi",
+          "menyatakan perbuatan yang dilarang bagi pengguna jalan",
+          "menyatakan perintah yang wajib dilakukan pengguna jalan",
+          "memberi peringatan bahwa ada kemungkinan bahaya di jalan"
+        ]
+      },
+      "explanation": "Rambu peringatan digunakan untuk memberi peringatan bahwa ada kemungkinan bahaya di jalan."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0023",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Untuk apa rambu ini digunakan?",
+        "text": "Rambu larangan"
+      },
+      "answer": "menyatakan perbuatan yang dilarang bagi pengguna jalan",
+      "payload": {
+        "options": [
+          "memberi peringatan bahwa ada kemungkinan bahaya di jalan",
+          "memandu pengguna jalan dan memberi informasi",
+          "menyatakan perbuatan yang dilarang bagi pengguna jalan",
+          "menyatakan perintah yang wajib dilakukan pengguna jalan"
+        ]
+      },
+      "explanation": "Rambu larangan digunakan untuk menyatakan perbuatan yang dilarang bagi pengguna jalan."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0024",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Untuk apa rambu ini digunakan?",
+        "text": "Rambu perintah"
+      },
+      "answer": "menyatakan perintah yang wajib dilakukan pengguna jalan",
+      "payload": {
+        "options": [
+          "memberi peringatan bahwa ada kemungkinan bahaya di jalan",
+          "menyatakan perbuatan yang dilarang bagi pengguna jalan",
+          "memandu pengguna jalan dan memberi informasi",
+          "menyatakan perintah yang wajib dilakukan pengguna jalan"
+        ]
+      },
+      "explanation": "Rambu perintah digunakan untuk menyatakan perintah yang wajib dilakukan pengguna jalan."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0025",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Untuk apa rambu ini digunakan?",
+        "text": "Rambu petunjuk"
+      },
+      "answer": "memandu pengguna jalan dan memberi informasi",
+      "payload": {
+        "options": [
+          "memberi peringatan bahwa ada kemungkinan bahaya di jalan",
+          "menyatakan perbuatan yang dilarang bagi pengguna jalan",
+          "menyatakan perintah yang wajib dilakukan pengguna jalan",
+          "memandu pengguna jalan dan memberi informasi"
+        ]
+      },
+      "explanation": "Rambu petunjuk digunakan untuk memandu pengguna jalan dan memberi informasi."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0026",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Larangan berhenti"
+      },
+      "answer": "putih",
+      "payload": {
+        "options": [
+          "kuning",
+          "putih",
+          "hijau",
+          "biru"
+        ]
+      },
+      "explanation": "Rambu \"Larangan berhenti\" termasuk rambu larangan, dengan warna dasar putih dengan garis tepi merah."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0027",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Larangan parkir"
+      },
+      "answer": "putih",
+      "payload": {
+        "options": [
+          "hijau",
+          "biru",
+          "kuning",
+          "putih"
+        ]
+      },
+      "explanation": "Rambu \"Larangan parkir\" termasuk rambu larangan, dengan warna dasar putih dengan garis tepi merah."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0028",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Larangan belok kiri"
+      },
+      "answer": "putih",
+      "payload": {
+        "options": [
+          "hijau",
+          "biru",
+          "putih",
+          "kuning"
+        ]
+      },
+      "explanation": "Rambu \"Larangan belok kiri\" termasuk rambu larangan, dengan warna dasar putih dengan garis tepi merah."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0029",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Larangan belok kanan"
+      },
+      "answer": "putih",
+      "payload": {
+        "options": [
+          "putih",
+          "hijau",
+          "biru",
+          "kuning"
+        ]
+      },
+      "explanation": "Rambu \"Larangan belok kanan\" termasuk rambu larangan, dengan warna dasar putih dengan garis tepi merah."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0030",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Larangan memutar balik"
+      },
+      "answer": "putih",
+      "payload": {
+        "options": [
+          "biru",
+          "kuning",
+          "hijau",
+          "putih"
+        ]
+      },
+      "explanation": "Rambu \"Larangan memutar balik\" termasuk rambu larangan, dengan warna dasar putih dengan garis tepi merah."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0031",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Larangan membunyikan isyarat suara"
+      },
+      "answer": "putih",
+      "payload": {
+        "options": [
+          "hijau",
+          "kuning",
+          "putih",
+          "biru"
+        ]
+      },
+      "explanation": "Rambu \"Larangan membunyikan isyarat suara\" termasuk rambu larangan, dengan warna dasar putih dengan garis tepi merah."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0032",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Larangan masuk bagi pejalan kaki"
+      },
+      "answer": "putih",
+      "payload": {
+        "options": [
+          "kuning",
+          "hijau",
+          "biru",
+          "putih"
+        ]
+      },
+      "explanation": "Rambu \"Larangan masuk bagi pejalan kaki\" termasuk rambu larangan, dengan warna dasar putih dengan garis tepi merah."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0033",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Larangan masuk bagi sepeda"
+      },
+      "answer": "putih",
+      "payload": {
+        "options": [
+          "kuning",
+          "putih",
+          "hijau",
+          "biru"
+        ]
+      },
+      "explanation": "Rambu \"Larangan masuk bagi sepeda\" termasuk rambu larangan, dengan warna dasar putih dengan garis tepi merah."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0034",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Perintah menggunakan jalur atau lajur lalu lintas khusus sepeda motor"
+      },
+      "answer": "biru",
+      "payload": {
+        "options": [
+          "putih",
+          "kuning",
+          "hijau",
+          "biru"
+        ]
+      },
+      "explanation": "Rambu \"Perintah menggunakan jalur atau lajur lalu lintas khusus sepeda motor\" termasuk rambu perintah, dengan warna dasar biru dengan lambang putih."
+    },
+    {
+      "id": "rambu-keselamatan.sd-b.0035",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Apa warna dasar rambu ini?",
+        "text": "Perintah menggunakan jalur atau lajur lalu lintas khusus mobil bus"
+      },
+      "answer": "biru",
+      "payload": {
+        "options": [
+          "kuning",
+          "biru",
+          "putih",
+          "hijau"
+        ]
+      },
+      "explanation": "Rambu \"Perintah menggunakan jalur atau lajur lalu lintas khusus mobil bus\" termasuk rambu perintah, dengan warna dasar biru dengan lambang putih."
+    }
+  ]
+}

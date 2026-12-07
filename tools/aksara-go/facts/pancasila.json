@@ -1,0 +1,797 @@
+{
+  "note": "Sila text is word for word from the Pembukaan UUD 1945 (alinea keempat), written as a list: lowercase except 'Yang Maha Esa' and 'Indonesia' (transcriptions differ only in capitalization). Every fact lists at least two sources. Behavior examples are tied to one sila by its own wording and are marked for teacher review.",
+  "sources": {
+    "uud": {
+      "title": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, naskah asli (Pembukaan alinea keempat)",
+      "url": "https://id.wikisource.org/wiki/Undang-Undang_Dasar_Negara_Republik_Indonesia_Tahun_1945/Naskah_asli"
+    },
+    "uu24": {
+      "title": "Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan",
+      "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_24_Tahun_2009"
+    },
+    "id_pancasila": {
+      "title": "Wikipedia bahasa Indonesia: Pancasila",
+      "url": "https://id.wikipedia.org/wiki/Pancasila"
+    },
+    "en_pancasila": {
+      "title": "Wikipedia: Pancasila",
+      "url": "https://en.wikipedia.org/wiki/Pancasila"
+    },
+    "id_lambang": {
+      "title": "Wikipedia bahasa Indonesia: Lambang negara Indonesia",
+      "url": "https://id.wikipedia.org/wiki/Lambang_negara_Indonesia"
+    },
+    "en_emblem": {
+      "title": "Wikipedia: National emblem of Indonesia",
+      "url": "https://en.wikipedia.org/wiki/National_emblem_of_Indonesia"
+    },
+    "id_bhinneka": {
+      "title": "Wikipedia bahasa Indonesia: Bhinneka Tunggal Ika",
+      "url": "https://id.wikipedia.org/wiki/Bhinneka_Tunggal_Ika"
+    },
+    "id_piagam": {
+      "title": "Wikipedia bahasa Indonesia: Piagam Jakarta",
+      "url": "https://id.wikipedia.org/wiki/Piagam_Jakarta"
+    },
+    "id_bendera": {
+      "title": "Wikipedia bahasa Indonesia: Bendera Indonesia",
+      "url": "https://id.wikipedia.org/wiki/Bendera_Indonesia"
+    },
+    "en_flag": {
+      "title": "Wikipedia: Flag of Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Indonesia"
+    },
+    "id_raya": {
+      "title": "Wikipedia bahasa Indonesia: Indonesia Raya",
+      "url": "https://id.wikipedia.org/wiki/Indonesia_Raya"
+    },
+    "en_raya": {
+      "title": "Wikipedia: Indonesia Raya",
+      "url": "https://en.wikipedia.org/wiki/Indonesia_Raya"
+    }
+  },
+  "sila": [
+    {
+      "number": 1,
+      "ordinal": "sila pertama",
+      "text": "Ketuhanan Yang Maha Esa",
+      "symbol": "bintang"
+    },
+    {
+      "number": 2,
+      "ordinal": "sila kedua",
+      "text": "Kemanusiaan yang adil dan beradab",
+      "symbol": "rantai"
+    },
+    {
+      "number": 3,
+      "ordinal": "sila ketiga",
+      "text": "Persatuan Indonesia",
+      "symbol": "pohon beringin"
+    },
+    {
+      "number": 4,
+      "ordinal": "sila keempat",
+      "text": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+      "symbol": "kepala banteng"
+    },
+    {
+      "number": 5,
+      "ordinal": "sila kelima",
+      "text": "Keadilan sosial bagi seluruh rakyat Indonesia",
+      "symbol": "padi dan kapas"
+    }
+  ],
+  "silaSources": {
+    "text": [
+      "uud",
+      "id_pancasila"
+    ],
+    "symbol": [
+      "id_lambang",
+      "en_emblem"
+    ]
+  },
+  "facts": [
+    {
+      "segments": [
+        "sd-a"
+      ],
+      "text": "Apa nama bendera negara Indonesia?",
+      "answer": "Sang Merah Putih",
+      "options": [
+        "Sang Merah Putih",
+        "Garuda Pancasila",
+        "Indonesia Raya",
+        "Bhinneka Tunggal Ika"
+      ],
+      "sources": [
+        "uu24",
+        "id_bendera"
+      ],
+      "explanation": "Bendera negara Indonesia adalah Sang Merah Putih."
+    },
+    {
+      "segments": [
+        "sd-a"
+      ],
+      "text": "Apa nama lambang negara Indonesia?",
+      "answer": "Garuda Pancasila",
+      "options": [
+        "Garuda Pancasila",
+        "Sang Merah Putih",
+        "Indonesia Raya",
+        "Bhinneka Tunggal Ika"
+      ],
+      "sources": [
+        "uu24",
+        "id_lambang"
+      ],
+      "explanation": "Lambang negara Indonesia adalah Garuda Pancasila."
+    },
+    {
+      "segments": [
+        "sd-a"
+      ],
+      "text": "Apa judul lagu kebangsaan Indonesia?",
+      "answer": "Indonesia Raya",
+      "options": [
+        "Indonesia Raya",
+        "Garuda Pancasila",
+        "Sang Merah Putih",
+        "Bhinneka Tunggal Ika"
+      ],
+      "sources": [
+        "uu24",
+        "id_raya"
+      ],
+      "explanation": "Lagu kebangsaan Indonesia adalah Indonesia Raya."
+    },
+    {
+      "segments": [
+        "sd-a"
+      ],
+      "text": "Apa bahasa negara Indonesia?",
+      "answer": "bahasa Indonesia",
+      "options": [
+        "bahasa Indonesia",
+        "bahasa Inggris",
+        "bahasa Arab",
+        "bahasa Belanda"
+      ],
+      "sources": [
+        "uu24",
+        "uud"
+      ],
+      "explanation": "Bahasa negara Indonesia adalah bahasa Indonesia."
+    },
+    {
+      "segments": [
+        "sd-a"
+      ],
+      "text": "Bendera Indonesia berwarna apa?",
+      "answer": "merah dan putih",
+      "options": [
+        "merah dan putih",
+        "merah dan kuning",
+        "putih dan biru",
+        "merah dan hitam"
+      ],
+      "sources": [
+        "uu24",
+        "id_bendera"
+      ],
+      "explanation": "Bendera Indonesia berwarna merah dan putih."
+    },
+    {
+      "segments": [
+        "sd-a"
+      ],
+      "text": "Warna apa yang ada di bagian atas bendera Indonesia?",
+      "answer": "merah",
+      "options": [
+        "merah",
+        "putih",
+        "kuning",
+        "biru"
+      ],
+      "sources": [
+        "uu24",
+        "en_flag"
+      ],
+      "explanation": "Bagian atas bendera Indonesia berwarna merah, bagian bawahnya putih."
+    },
+    {
+      "segments": [
+        "sd-a"
+      ],
+      "text": "Apa semboyan yang tertulis pada pita yang dicengkeram Garuda Pancasila?",
+      "answer": "Bhinneka Tunggal Ika",
+      "options": [
+        "Bhinneka Tunggal Ika",
+        "Tut Wuri Handayani",
+        "Indonesia Raya",
+        "Sang Merah Putih"
+      ],
+      "sources": [
+        "uu24",
+        "id_lambang"
+      ],
+      "explanation": "Garuda Pancasila mencengkeram pita bertuliskan Bhinneka Tunggal Ika."
+    },
+    {
+      "segments": [
+        "sd-a"
+      ],
+      "text": "Pancasila terdiri dari berapa sila?",
+      "answer": "5",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "sources": [
+        "uud",
+        "id_pancasila"
+      ],
+      "explanation": "Pancasila terdiri dari lima sila."
+    },
+    {
+      "segments": [
+        "sd-a"
+      ],
+      "text": "Lambang negara Indonesia berbentuk burung apa?",
+      "answer": "garuda",
+      "options": [
+        "garuda",
+        "merpati",
+        "merak",
+        "kakatua"
+      ],
+      "sources": [
+        "uu24",
+        "id_lambang"
+      ],
+      "explanation": "Lambang negara Indonesia adalah burung Garuda Pancasila."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Berapa helai bulu pada setiap sayap Garuda Pancasila?",
+      "answer": "17",
+      "options": [
+        "17",
+        "8",
+        "19",
+        "45"
+      ],
+      "sources": [
+        "uu24",
+        "en_emblem"
+      ],
+      "explanation": "Sayap Garuda berbulu 17, ekor 8, pangkal ekor 19, dan leher 45."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Berapa helai bulu pada ekor Garuda Pancasila?",
+      "answer": "8",
+      "options": [
+        "17",
+        "8",
+        "19",
+        "45"
+      ],
+      "sources": [
+        "uu24",
+        "en_emblem"
+      ],
+      "explanation": "Ekor Garuda berbulu 8, melambangkan bulan Agustus."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Berapa helai bulu pada pangkal ekor Garuda Pancasila?",
+      "answer": "19",
+      "options": [
+        "17",
+        "8",
+        "19",
+        "45"
+      ],
+      "sources": [
+        "uu24",
+        "en_emblem"
+      ],
+      "explanation": "Pangkal ekor Garuda berbulu 19."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Berapa helai bulu pada leher Garuda Pancasila?",
+      "answer": "45",
+      "options": [
+        "17",
+        "8",
+        "19",
+        "45"
+      ],
+      "sources": [
+        "uu24",
+        "en_emblem"
+      ],
+      "explanation": "Leher Garuda berbulu 45."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Jumlah bulu Garuda Pancasila melambangkan tanggal apa?",
+      "answer": "17 Agustus 1945",
+      "options": [
+        "17 Agustus 1945",
+        "1 Juni 1945",
+        "28 Oktober 1928",
+        "22 Juni 1945"
+      ],
+      "sources": [
+        "uu24",
+        "en_emblem"
+      ],
+      "explanation": "Bulu 17, 8, dan 1945 melambangkan tanggal Proklamasi, 17 Agustus 1945."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Warna merah pada bendera Indonesia melambangkan apa?",
+      "answer": "keberanian",
+      "options": [
+        "keberanian",
+        "kesucian",
+        "kesuburan",
+        "kedamaian"
+      ],
+      "sources": [
+        "uu24",
+        "en_flag"
+      ],
+      "explanation": "Merah melambangkan keberanian, putih melambangkan kesucian."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Warna putih pada bendera Indonesia melambangkan apa?",
+      "answer": "kesucian",
+      "options": [
+        "keberanian",
+        "kesucian",
+        "kesuburan",
+        "kemakmuran"
+      ],
+      "sources": [
+        "uu24",
+        "en_flag"
+      ],
+      "explanation": "Putih melambangkan kesucian, merah melambangkan keberanian."
+    },
+    {
+      "segments": [
+        "sd-b",
+        "smp"
+      ],
+      "text": "Apa arti semboyan Bhinneka Tunggal Ika?",
+      "answer": "berbeda-beda tetapi tetap satu",
+      "options": [
+        "berbeda-beda tetapi tetap satu",
+        "bersatu kita teguh",
+        "maju terus pantang mundur",
+        "gotong royong"
+      ],
+      "sources": [
+        "uu24",
+        "id_bhinneka"
+      ],
+      "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Berapa jumlah mata rantai pada lambang sila kedua?",
+      "answer": "17",
+      "options": [
+        "17",
+        "9",
+        "8",
+        "45"
+      ],
+      "sources": [
+        "uu24",
+        "id_lambang"
+      ],
+      "explanation": "Rantai sila kedua terdiri dari 17 mata rantai: 9 bulat dan 8 persegi."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Berapa jumlah mata rantai yang berbentuk bulat pada lambang sila kedua?",
+      "answer": "9",
+      "options": [
+        "17",
+        "9",
+        "8",
+        "5"
+      ],
+      "sources": [
+        "uu24",
+        "id_lambang"
+      ],
+      "explanation": "Mata rantai bulat berjumlah 9 dan mata rantai persegi berjumlah 8."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Berapa jumlah mata rantai yang berbentuk persegi pada lambang sila kedua?",
+      "answer": "8",
+      "options": [
+        "17",
+        "9",
+        "8",
+        "5"
+      ],
+      "sources": [
+        "uu24",
+        "id_lambang"
+      ],
+      "explanation": "Mata rantai persegi berjumlah 8 dan mata rantai bulat berjumlah 9."
+    },
+    {
+      "segments": [
+        "sd-b"
+      ],
+      "text": "Lebar bendera Indonesia adalah berapa bagian dari panjangnya?",
+      "answer": "2/3",
+      "options": [
+        "2/3",
+        "1/2",
+        "3/4",
+        "1/3"
+      ],
+      "sources": [
+        "uu24",
+        "en_flag"
+      ],
+      "explanation": "Lebar bendera Indonesia adalah 2/3 dari panjangnya."
+    },
+    {
+      "segments": [
+        "sd-b",
+        "sd-c"
+      ],
+      "text": "Tanggal berapa diperingati sebagai Hari Lahir Pancasila?",
+      "answer": "1 Juni",
+      "options": [
+        "1 Juni",
+        "17 Agustus",
+        "1 Oktober",
+        "28 Oktober"
+      ],
+      "sources": [
+        "id_pancasila",
+        "en_pancasila"
+      ],
+      "explanation": "Hari Lahir Pancasila diperingati setiap 1 Juni."
+    },
+    {
+      "segments": [
+        "sd-c"
+      ],
+      "text": "Semboyan Bhinneka Tunggal Ika diambil dari kitab apa?",
+      "answer": "Sutasoma",
+      "options": [
+        "Sutasoma",
+        "Negarakertagama",
+        "Pararaton",
+        "Arjunawiwaha"
+      ],
+      "sources": [
+        "id_bhinneka",
+        "en_emblem"
+      ],
+      "explanation": "Bhinneka Tunggal Ika berasal dari Kitab Sutasoma."
+    },
+    {
+      "segments": [
+        "sd-c"
+      ],
+      "text": "Siapa pujangga yang menulis semboyan Bhinneka Tunggal Ika?",
+      "answer": "Mpu Tantular",
+      "options": [
+        "Mpu Tantular",
+        "Mpu Prapanca",
+        "Mpu Kanwa",
+        "Mpu Sedah"
+      ],
+      "sources": [
+        "uu24",
+        "id_bhinneka"
+      ],
+      "explanation": "Semboyan ini berasal dari karya Mpu Tantular."
+    },
+    {
+      "segments": [
+        "sd-c"
+      ],
+      "text": "Siapa pencipta lagu kebangsaan Indonesia Raya?",
+      "answer": "W.R. Supratman",
+      "options": [
+        "W.R. Supratman",
+        "Ismail Marzuki",
+        "C. Simanjuntak",
+        "H. Mutahar"
+      ],
+      "sources": [
+        "id_raya",
+        "en_raya"
+      ],
+      "explanation": "Indonesia Raya diciptakan oleh Wage Rudolf Supratman."
+    },
+    {
+      "segments": [
+        "sd-c"
+      ],
+      "text": "Pasal berapa dalam UUD 1945 yang menyebutkan bendera negara Indonesia ialah Sang Merah Putih?",
+      "answer": "Pasal 35",
+      "options": [
+        "Pasal 35",
+        "Pasal 36A",
+        "Pasal 36B",
+        "Pasal 29"
+      ],
+      "sources": [
+        "uu24",
+        "id_bendera"
+      ],
+      "explanation": "Pasal 35 UUD 1945: Bendera Negara Indonesia ialah Sang Merah Putih."
+    },
+    {
+      "segments": [
+        "sd-c"
+      ],
+      "text": "Pasal berapa dalam UUD 1945 yang menyebutkan lambang negara ialah Garuda Pancasila?",
+      "answer": "Pasal 36A",
+      "options": [
+        "Pasal 35",
+        "Pasal 36A",
+        "Pasal 36B",
+        "Pasal 29"
+      ],
+      "sources": [
+        "uu24",
+        "id_lambang"
+      ],
+      "explanation": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika."
+    },
+    {
+      "segments": [
+        "sd-c"
+      ],
+      "text": "Pasal berapa dalam UUD 1945 yang menyebutkan lagu kebangsaan ialah Indonesia Raya?",
+      "answer": "Pasal 36B",
+      "options": [
+        "Pasal 35",
+        "Pasal 36A",
+        "Pasal 36B",
+        "Pasal 29"
+      ],
+      "sources": [
+        "uu24",
+        "id_raya"
+      ],
+      "explanation": "Pasal 36B UUD 1945: Lagu Kebangsaan ialah Indonesia Raya."
+    },
+    {
+      "segments": [
+        "sd-c",
+        "smp"
+      ],
+      "text": "Rumusan Pancasila tercantum dalam Pembukaan UUD 1945 alinea ke berapa?",
+      "answer": "keempat",
+      "options": [
+        "pertama",
+        "kedua",
+        "ketiga",
+        "keempat"
+      ],
+      "sources": [
+        "uud",
+        "id_pancasila"
+      ],
+      "explanation": "Rumusan Pancasila ada di alinea keempat Pembukaan UUD 1945."
+    },
+    {
+      "segments": [
+        "smp"
+      ],
+      "text": "Pada tanggal 1 Juni 1945, siapa yang berpidato dan pertama kali mengusulkan nama Pancasila?",
+      "answer": "Soekarno",
+      "options": [
+        "Soekarno",
+        "Mohammad Hatta",
+        "Mohammad Yamin",
+        "Soepomo"
+      ],
+      "sources": [
+        "id_pancasila",
+        "en_pancasila"
+      ],
+      "explanation": "Soekarno mengusulkan nama Pancasila dalam pidatonya pada 1 Juni 1945."
+    },
+    {
+      "segments": [
+        "smp"
+      ],
+      "text": "Rumusan dasar negara yang disetujui pada 22 Juni 1945 dikenal dengan nama apa?",
+      "answer": "Piagam Jakarta",
+      "options": [
+        "Piagam Jakarta",
+        "Sumpah Pemuda",
+        "Dekret Presiden",
+        "Supersemar"
+      ],
+      "sources": [
+        "id_piagam",
+        "id_pancasila"
+      ],
+      "explanation": "Rumusan 22 Juni 1945 dikenal sebagai Piagam Jakarta."
+    },
+    {
+      "segments": [
+        "smp"
+      ],
+      "text": "Panitia yang merumuskan Piagam Jakarta dikenal dengan nama apa?",
+      "answer": "Panitia Sembilan",
+      "options": [
+        "Panitia Sembilan",
+        "PPKI",
+        "BPUPKI",
+        "KNIP"
+      ],
+      "sources": [
+        "id_piagam",
+        "en_pancasila"
+      ],
+      "explanation": "Piagam Jakarta dirumuskan oleh Panitia Sembilan."
+    },
+    {
+      "segments": [
+        "smp"
+      ],
+      "text": "Lembaga apa yang mengesahkan UUD 1945 beserta rumusan Pancasila pada 18 Agustus 1945?",
+      "answer": "PPKI",
+      "options": [
+        "PPKI",
+        "BPUPKI",
+        "Panitia Sembilan",
+        "KNIP"
+      ],
+      "sources": [
+        "id_piagam",
+        "en_pancasila",
+        "uud"
+      ],
+      "explanation": "PPKI mengesahkan UUD 1945 pada 18 Agustus 1945."
+    },
+    {
+      "segments": [
+        "smp"
+      ],
+      "text": "Sidang pertama BPUPKI yang membahas dasar negara berlangsung pada tanggal berapa?",
+      "answer": "29 Mei - 1 Juni 1945",
+      "options": [
+        "29 Mei - 1 Juni 1945",
+        "10 - 17 Juli 1945",
+        "16 - 17 Agustus 1945",
+        "18 - 22 Agustus 1945"
+      ],
+      "sources": [
+        "id_piagam",
+        "id_pancasila"
+      ],
+      "explanation": "Sidang pertama BPUPKI berlangsung pada 29 Mei sampai 1 Juni 1945."
+    },
+    {
+      "segments": [
+        "smp"
+      ],
+      "text": "Pada tanggal berapa UUD 1945 beserta rumusan Pancasila disahkan?",
+      "answer": "18 Agustus 1945",
+      "options": [
+        "18 Agustus 1945",
+        "17 Agustus 1945",
+        "1 Juni 1945",
+        "22 Juni 1945"
+      ],
+      "sources": [
+        "uud",
+        "id_piagam"
+      ],
+      "explanation": "UUD 1945 ditetapkan pada 18 Agustus 1945."
+    }
+  ],
+  "behaviors": [
+    {
+      "sila": 1,
+      "text": "Berdoa sebelum belajar sesuai agama masing-masing."
+    },
+    {
+      "sila": 1,
+      "text": "Menghormati teman yang sedang beribadah."
+    },
+    {
+      "sila": 1,
+      "text": "Tidak memaksakan agama kepada orang lain."
+    },
+    {
+      "sila": 2,
+      "text": "Menolong teman yang terjatuh."
+    },
+    {
+      "sila": 2,
+      "text": "Menjenguk teman yang sedang sakit."
+    },
+    {
+      "sila": 2,
+      "text": "Tidak mengejek teman yang memiliki kekurangan."
+    },
+    {
+      "sila": 3,
+      "text": "Bangga memakai produk buatan Indonesia."
+    },
+    {
+      "sila": 3,
+      "text": "Mengikuti upacara bendera dengan tertib."
+    },
+    {
+      "sila": 3,
+      "text": "Rela berkorban demi bangsa dan negara."
+    },
+    {
+      "sila": 4,
+      "text": "Memilih ketua kelas dengan musyawarah."
+    },
+    {
+      "sila": 4,
+      "text": "Menerima hasil musyawarah dengan lapang dada."
+    },
+    {
+      "sila": 4,
+      "text": "Tidak memaksakan kehendak saat rapat kelas."
+    },
+    {
+      "sila": 5,
+      "text": "Membagi jadwal piket kelas secara adil."
+    },
+    {
+      "sila": 5,
+      "text": "Hidup hemat dan tidak boros."
+    },
+    {
+      "sila": 5,
+      "text": "Menghargai hasil karya orang lain."
+    },
+    {
+      "sila": 5,
+      "text": "Suka bekerja keras."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "gameId": "pancasila",
+  "title": "Pancasila & Simbol Negara",
+  "description": "Kenali sila Pancasila, lambangnya, dan simbol negara Indonesia.",
+  "category": "ppkn",
+  "contentKind": "curated",
+  "interaction": "MULTI_CHOICE",
+  "instruction": "Pilih jawaban yang benar.",
+  "emoji": "🦅",
+  "colorToken": "orange",
+  "segments": [
+    "sd-a",
+    "sd-b",
+    "sd-c",
+    "smp"
+  ],
+  "minClient": 2,
+  "sources": [
+    {
+      "title": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, naskah asli (Pembukaan alinea keempat)",
+      "url": "https://id.wikisource.org/wiki/Undang-Undang_Dasar_Negara_Republik_Indonesia_Tahun_1945/Naskah_asli"
+    },
+    {
+      "title": "Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan",
+      "url": "https://id.wikisource.org/wiki/Undang-Undang_Republik_Indonesia_Nomor_24_Tahun_2009"
+    },
+    {
+      "title": "Wikipedia bahasa Indonesia: Pancasila",
+      "url": "https://id.wikipedia.org/wiki/Pancasila"
+    },
+    {
+      "title": "Wikipedia: Pancasila",
+      "url": "https://en.wikipedia.org/wiki/Pancasila"
+    },
+    {
+      "title": "Wikipedia bahasa Indonesia: Lambang negara Indonesia",
+      "url": "https://id.wikipedia.org/wiki/Lambang_negara_Indonesia"
+    },
+    {
+      "title": "Wikipedia: National emblem of Indonesia",
+      "url": "https://en.wikipedia.org/wiki/National_emblem_of_Indonesia"
+    },
+    {
+      "title": "Wikipedia bahasa Indonesia: Bhinneka Tunggal Ika",
+      "url": "https://id.wikipedia.org/wiki/Bhinneka_Tunggal_Ika"
+    },
+    {
+      "title": "Wikipedia bahasa Indonesia: Piagam Jakarta",
+      "url": "https://id.wikipedia.org/wiki/Piagam_Jakarta"
+    },
+    {
+      "title": "Wikipedia bahasa Indonesia: Bendera Indonesia",
+      "url": "https://id.wikipedia.org/wiki/Bendera_Indonesia"
+    },
+    {
+      "title": "Wikipedia: Flag of Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Indonesia"
+    },
+    {
+      "title": "Wikipedia bahasa Indonesia: Indonesia Raya",
+      "url": "https://id.wikipedia.org/wiki/Indonesia_Raya"
+    },
+    {
+      "title": "Wikipedia: Indonesia Raya",
+      "url": "https://en.wikipedia.org/wiki/Indonesia_Raya"
+    }
+  ]
+}

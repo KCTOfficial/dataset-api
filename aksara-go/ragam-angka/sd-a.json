@@ -1,0 +1,1535 @@
+{
+  "schemaVersion": 1,
+  "gameId": "ragam-angka",
+  "segment": "sd-a",
+  "jenjang": "SD",
+  "interaction": "NUMPAD",
+  "questions": [
+    {
+      "id": "ragam-angka.sd-a.0002",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "٣"
+      },
+      "answer": 3,
+      "payload": {
+        "options": [
+          4,
+          2,
+          1,
+          3
+        ]
+      },
+      "explanation": "٣ dibaca 3."
+    },
+    {
+      "id": "ragam-angka.sd-a.0010",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "٠"
+      },
+      "answer": 0,
+      "payload": {
+        "options": [
+          3,
+          0,
+          1,
+          10
+        ]
+      },
+      "explanation": "٠ dibaca 0."
+    },
+    {
+      "id": "ragam-angka.sd-a.0018",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "٥"
+      },
+      "answer": 5,
+      "payload": {
+        "options": [
+          8,
+          5,
+          6,
+          4
+        ]
+      },
+      "explanation": "٥ dibaca 5."
+    },
+    {
+      "id": "ragam-angka.sd-a.0025",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "٧"
+      },
+      "answer": 7,
+      "payload": {
+        "options": [
+          6,
+          7,
+          4,
+          8
+        ]
+      },
+      "explanation": "٧ dibaca 7."
+    },
+    {
+      "id": "ragam-angka.sd-a.0033",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "٩"
+      },
+      "answer": 9,
+      "payload": {
+        "options": [
+          9,
+          8,
+          10,
+          19
+        ]
+      },
+      "explanation": "٩ dibaca 9."
+    },
+    {
+      "id": "ragam-angka.sd-a.0053",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "٨"
+      },
+      "answer": 8,
+      "payload": {
+        "options": [
+          7,
+          3,
+          8,
+          9
+        ]
+      },
+      "explanation": "٨ dibaca 8."
+    },
+    {
+      "id": "ragam-angka.sd-a.0059",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "١"
+      },
+      "answer": 1,
+      "payload": {
+        "options": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "explanation": "١ dibaca 1."
+    },
+    {
+      "id": "ragam-angka.sd-a.0076",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "٢"
+      },
+      "answer": 2,
+      "payload": {
+        "options": [
+          1,
+          3,
+          2,
+          7
+        ]
+      },
+      "explanation": "٢ dibaca 2."
+    },
+    {
+      "id": "ragam-angka.sd-a.0085",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "١٠"
+      },
+      "answer": 10,
+      "payload": {
+        "options": [
+          9,
+          11,
+          10,
+          1
+        ]
+      },
+      "explanation": "١٠ dibaca 10: ١ = 1, ٠ = 0."
+    },
+    {
+      "id": "ragam-angka.sd-a.0087",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "٦"
+      },
+      "answer": 6,
+      "payload": {
+        "options": [
+          7,
+          4,
+          5,
+          6
+        ]
+      },
+      "explanation": "٦ dibaca 6."
+    },
+    {
+      "id": "ragam-angka.sd-a.0095",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "٤"
+      },
+      "answer": 4,
+      "payload": {
+        "options": [
+          3,
+          5,
+          4,
+          9
+        ]
+      },
+      "explanation": "٤ dibaca 4."
+    },
+    {
+      "id": "ragam-angka.sd-a.0004",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "3"
+      },
+      "answer": "٣",
+      "payload": {
+        "options": [
+          "٢",
+          "٤",
+          "٣",
+          "١"
+        ]
+      },
+      "explanation": "٣ dibaca 3."
+    },
+    {
+      "id": "ragam-angka.sd-a.0012",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "0"
+      },
+      "answer": "٠",
+      "payload": {
+        "options": [
+          "١٠",
+          "٠",
+          "١",
+          "٥"
+        ]
+      },
+      "explanation": "٠ dibaca 0."
+    },
+    {
+      "id": "ragam-angka.sd-a.0020",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "7"
+      },
+      "answer": "٧",
+      "payload": {
+        "options": [
+          "٨",
+          "٧",
+          "١٢",
+          "٦"
+        ]
+      },
+      "explanation": "٧ dibaca 7."
+    },
+    {
+      "id": "ragam-angka.sd-a.0027",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "8"
+      },
+      "answer": "٨",
+      "payload": {
+        "options": [
+          "٩",
+          "٨",
+          "٧",
+          "١٣"
+        ]
+      },
+      "explanation": "٨ dibaca 8."
+    },
+    {
+      "id": "ragam-angka.sd-a.0035",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "9"
+      },
+      "answer": "٩",
+      "payload": {
+        "options": [
+          "٨",
+          "١٠",
+          "٧",
+          "٩"
+        ]
+      },
+      "explanation": "٩ dibaca 9."
+    },
+    {
+      "id": "ragam-angka.sd-a.0041",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "4"
+      },
+      "answer": "٤",
+      "payload": {
+        "options": [
+          "٤",
+          "١٤",
+          "٣",
+          "٥"
+        ]
+      },
+      "explanation": "٤ dibaca 4."
+    },
+    {
+      "id": "ragam-angka.sd-a.0047",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "10"
+      },
+      "answer": "١٠",
+      "payload": {
+        "options": [
+          "٠",
+          "١٠",
+          "١",
+          "١١"
+        ]
+      },
+      "explanation": "١٠ dibaca 10: ١ = 1, ٠ = 0."
+    },
+    {
+      "id": "ragam-angka.sd-a.0061",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "5"
+      },
+      "answer": "٥",
+      "payload": {
+        "options": [
+          "٠",
+          "٦",
+          "٥",
+          "٤"
+        ]
+      },
+      "explanation": "٥ dibaca 5."
+    },
+    {
+      "id": "ragam-angka.sd-a.0071",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "6"
+      },
+      "answer": "٦",
+      "payload": {
+        "options": [
+          "١١",
+          "٦",
+          "٧",
+          "٥"
+        ]
+      },
+      "explanation": "٦ dibaca 6."
+    },
+    {
+      "id": "ragam-angka.sd-a.0078",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "1"
+      },
+      "answer": "١",
+      "payload": {
+        "options": [
+          "١١",
+          "١",
+          "٠",
+          "٢"
+        ]
+      },
+      "explanation": "١ dibaca 1."
+    },
+    {
+      "id": "ragam-angka.sd-a.0098",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "2"
+      },
+      "answer": "٢",
+      "payload": {
+        "options": [
+          "٠",
+          "٣",
+          "١",
+          "٢"
+        ]
+      },
+      "explanation": "٢ dibaca 2."
+    },
+    {
+      "id": "ragam-angka.sd-a.0006",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "١٢"
+      },
+      "answer": 12,
+      "payload": {
+        "options": [
+          17,
+          12,
+          13,
+          11
+        ]
+      },
+      "explanation": "١٢ dibaca 12: ١ = 1, ٢ = 2."
+    },
+    {
+      "id": "ragam-angka.sd-a.0014",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "١٣"
+      },
+      "answer": 13,
+      "payload": {
+        "options": [
+          12,
+          14,
+          13,
+          11
+        ]
+      },
+      "explanation": "١٣ dibaca 13: ١ = 1, ٣ = 3."
+    },
+    {
+      "id": "ragam-angka.sd-a.0029",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "١٤"
+      },
+      "answer": 14,
+      "payload": {
+        "options": [
+          11,
+          13,
+          14,
+          15
+        ]
+      },
+      "explanation": "١٤ dibaca 14: ١ = 1, ٤ = 4."
+    },
+    {
+      "id": "ragam-angka.sd-a.0043",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "١٦"
+      },
+      "answer": 16,
+      "payload": {
+        "options": [
+          17,
+          15,
+          19,
+          16
+        ]
+      },
+      "explanation": "١٦ dibaca 16: ١ = 1, ٦ = 6."
+    },
+    {
+      "id": "ragam-angka.sd-a.0049",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "١١"
+      },
+      "answer": 11,
+      "payload": {
+        "options": [
+          11,
+          10,
+          14,
+          12
+        ]
+      },
+      "explanation": "١١ dibaca 11: ١ = 1, ١ = 1."
+    },
+    {
+      "id": "ragam-angka.sd-a.0056",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "١٥"
+      },
+      "answer": 15,
+      "payload": {
+        "options": [
+          14,
+          10,
+          16,
+          15
+        ]
+      },
+      "explanation": "١٥ dibaca 15: ١ = 1, ٥ = 5."
+    },
+    {
+      "id": "ragam-angka.sd-a.0063",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "١٩"
+      },
+      "answer": 19,
+      "payload": {
+        "options": [
+          19,
+          22,
+          20,
+          18
+        ]
+      },
+      "explanation": "١٩ dibaca 19: ١ = 1, ٩ = 9."
+    },
+    {
+      "id": "ragam-angka.sd-a.0080",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "١٨"
+      },
+      "answer": 18,
+      "payload": {
+        "options": [
+          17,
+          19,
+          13,
+          18
+        ]
+      },
+      "explanation": "١٨ dibaca 18: ١ = 1, ٨ = 8."
+    },
+    {
+      "id": "ragam-angka.sd-a.0082",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Pilih jawabannya.",
+        "text": "٢٠"
+      },
+      "answer": 20,
+      "payload": {
+        "options": [
+          20,
+          2,
+          19,
+          21
+        ]
+      },
+      "explanation": "٢٠ dibaca 20: ٢ = 2, ٠ = 0."
+    },
+    {
+      "id": "ragam-angka.sd-a.0008",
+      "difficulty": 4,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "17"
+      },
+      "answer": "١٧",
+      "payload": {
+        "options": [
+          "١٦",
+          "١٨",
+          "٧",
+          "١٧"
+        ]
+      },
+      "explanation": "١٧ dibaca 17: ١ = 1, ٧ = 7."
+    },
+    {
+      "id": "ragam-angka.sd-a.0016",
+      "difficulty": 4,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "16"
+      },
+      "answer": "١٦",
+      "payload": {
+        "options": [
+          "١٤",
+          "١٧",
+          "١٥",
+          "١٦"
+        ]
+      },
+      "explanation": "١٦ dibaca 16: ١ = 1, ٦ = 6."
+    },
+    {
+      "id": "ragam-angka.sd-a.0023",
+      "difficulty": 4,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "14"
+      },
+      "answer": "١٤",
+      "payload": {
+        "options": [
+          "١٩",
+          "١٥",
+          "١٣",
+          "١٤"
+        ]
+      },
+      "explanation": "١٤ dibaca 14: ١ = 1, ٤ = 4."
+    },
+    {
+      "id": "ragam-angka.sd-a.0031",
+      "difficulty": 4,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "12"
+      },
+      "answer": "١٢",
+      "payload": {
+        "options": [
+          "١٣",
+          "١٢",
+          "١٤",
+          "١١"
+        ]
+      },
+      "explanation": "١٢ dibaca 12: ١ = 1, ٢ = 2."
+    },
+    {
+      "id": "ragam-angka.sd-a.0038",
+      "difficulty": 4,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "19"
+      },
+      "answer": "١٩",
+      "payload": {
+        "options": [
+          "٢٠",
+          "١٨",
+          "١٩",
+          "٩"
+        ]
+      },
+      "explanation": "١٩ dibaca 19: ١ = 1, ٩ = 9."
+    },
+    {
+      "id": "ragam-angka.sd-a.0051",
+      "difficulty": 4,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "11"
+      },
+      "answer": "١١",
+      "payload": {
+        "options": [
+          "١١",
+          "١٠",
+          "١٢",
+          "٦"
+        ]
+      },
+      "explanation": "١١ dibaca 11: ١ = 1, ١ = 1."
+    },
+    {
+      "id": "ragam-angka.sd-a.0074",
+      "difficulty": 4,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "20"
+      },
+      "answer": "٢٠",
+      "payload": {
+        "options": [
+          "٢",
+          "٢٠",
+          "١٩",
+          "١٠"
+        ]
+      },
+      "explanation": "٢٠ dibaca 20: ٢ = 2, ٠ = 0."
+    },
+    {
+      "id": "ragam-angka.sd-a.0083",
+      "difficulty": 4,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "13"
+      },
+      "answer": "١٣",
+      "payload": {
+        "options": [
+          "١٢",
+          "١٣",
+          "١٤",
+          "١١"
+        ]
+      },
+      "explanation": "١٣ dibaca 13: ١ = 1, ٣ = 3."
+    },
+    {
+      "id": "ragam-angka.sd-a.0092",
+      "difficulty": 4,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "18"
+      },
+      "answer": "١٨",
+      "payload": {
+        "options": [
+          "١٩",
+          "١٧",
+          "٨",
+          "١٨"
+        ]
+      },
+      "explanation": "١٨ dibaca 18: ١ = 1, ٨ = 8."
+    },
+    {
+      "id": "ragam-angka.sd-a.0100",
+      "difficulty": 4,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "15"
+      },
+      "answer": "١٥",
+      "payload": {
+        "options": [
+          "١٦",
+          "١٧",
+          "١٥",
+          "١٤"
+        ]
+      },
+      "explanation": "١٥ dibaca 15: ١ = 1, ٥ = 5."
+    },
+    {
+      "id": "ragam-angka.sd-a.0001",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١٥ ? 16",
+        "left": "١٥",
+        "right": "16"
+      },
+      "answer": "<",
+      "explanation": "١٥ = 15, jadi ١٥ lebih kecil dari 16."
+    },
+    {
+      "id": "ragam-angka.sd-a.0003",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "9 ? ٧",
+        "left": "9",
+        "right": "٧"
+      },
+      "answer": ">",
+      "explanation": "٧ = 7, jadi 9 lebih besar dari ٧."
+    },
+    {
+      "id": "ragam-angka.sd-a.0005",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١١ ? 11",
+        "left": "١١",
+        "right": "11"
+      },
+      "answer": "=",
+      "explanation": "١١ = 11, jadi ١١ sama dengan 11."
+    },
+    {
+      "id": "ragam-angka.sd-a.0007",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٥ ? 7",
+        "left": "٥",
+        "right": "7"
+      },
+      "answer": "<",
+      "explanation": "٥ = 5, jadi ٥ lebih kecil dari 7."
+    },
+    {
+      "id": "ragam-angka.sd-a.0009",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "4 ? ٣",
+        "left": "4",
+        "right": "٣"
+      },
+      "answer": ">",
+      "explanation": "٣ = 3, jadi 4 lebih besar dari ٣."
+    },
+    {
+      "id": "ragam-angka.sd-a.0011",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١٥ ? 15",
+        "left": "١٥",
+        "right": "15"
+      },
+      "answer": "=",
+      "explanation": "١٥ = 15, jadi ١٥ sama dengan 15."
+    },
+    {
+      "id": "ragam-angka.sd-a.0013",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "17 ? ١٩",
+        "left": "17",
+        "right": "١٩"
+      },
+      "answer": "<",
+      "explanation": "١٩ = 19, jadi 17 lebih kecil dari ١٩."
+    },
+    {
+      "id": "ragam-angka.sd-a.0015",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١٨ ? 16",
+        "left": "١٨",
+        "right": "16"
+      },
+      "answer": ">",
+      "explanation": "١٨ = 18, jadi ١٨ lebih besar dari 16."
+    },
+    {
+      "id": "ragam-angka.sd-a.0017",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٣ ? 3",
+        "left": "٣",
+        "right": "3"
+      },
+      "answer": "=",
+      "explanation": "٣ = 3, jadi ٣ sama dengan 3."
+    },
+    {
+      "id": "ragam-angka.sd-a.0019",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٥ ? 6",
+        "left": "٥",
+        "right": "6"
+      },
+      "answer": "<",
+      "explanation": "٥ = 5, jadi ٥ lebih kecil dari 6."
+    },
+    {
+      "id": "ragam-angka.sd-a.0021",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٣ ? 1",
+        "left": "٣",
+        "right": "1"
+      },
+      "answer": ">",
+      "explanation": "٣ = 3, jadi ٣ lebih besar dari 1."
+    },
+    {
+      "id": "ragam-angka.sd-a.0022",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "0 ? ٠",
+        "left": "0",
+        "right": "٠"
+      },
+      "answer": "=",
+      "explanation": "٠ = 0, jadi 0 sama dengan ٠."
+    },
+    {
+      "id": "ragam-angka.sd-a.0024",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "1 ? ٢",
+        "left": "1",
+        "right": "٢"
+      },
+      "answer": "<",
+      "explanation": "٢ = 2, jadi 1 lebih kecil dari ٢."
+    },
+    {
+      "id": "ragam-angka.sd-a.0026",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "6 ? ٥",
+        "left": "6",
+        "right": "٥"
+      },
+      "answer": ">",
+      "explanation": "٥ = 5, jadi 6 lebih besar dari ٥."
+    },
+    {
+      "id": "ragam-angka.sd-a.0028",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "15 ? ١٥",
+        "left": "15",
+        "right": "١٥"
+      },
+      "answer": "=",
+      "explanation": "١٥ = 15, jadi 15 sama dengan ١٥."
+    },
+    {
+      "id": "ragam-angka.sd-a.0030",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "10 ? ١١",
+        "left": "10",
+        "right": "١١"
+      },
+      "answer": "<",
+      "explanation": "١١ = 11, jadi 10 lebih kecil dari ١١."
+    },
+    {
+      "id": "ragam-angka.sd-a.0032",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١٨ ? 17",
+        "left": "١٨",
+        "right": "17"
+      },
+      "answer": ">",
+      "explanation": "١٨ = 18, jadi ١٨ lebih besar dari 17."
+    },
+    {
+      "id": "ragam-angka.sd-a.0034",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١٦ ? 16",
+        "left": "١٦",
+        "right": "16"
+      },
+      "answer": "=",
+      "explanation": "١٦ = 16, jadi ١٦ sama dengan 16."
+    },
+    {
+      "id": "ragam-angka.sd-a.0036",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٨ ? 10",
+        "left": "٨",
+        "right": "10"
+      },
+      "answer": "<",
+      "explanation": "٨ = 8, jadi ٨ lebih kecil dari 10."
+    },
+    {
+      "id": "ragam-angka.sd-a.0037",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "17 ? ١٥",
+        "left": "17",
+        "right": "١٥"
+      },
+      "answer": ">",
+      "explanation": "١٥ = 15, jadi 17 lebih besar dari ١٥."
+    },
+    {
+      "id": "ragam-angka.sd-a.0039",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١ ? 1",
+        "left": "١",
+        "right": "1"
+      },
+      "answer": "=",
+      "explanation": "١ = 1, jadi ١ sama dengan 1."
+    },
+    {
+      "id": "ragam-angka.sd-a.0040",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "4 ? ٥",
+        "left": "4",
+        "right": "٥"
+      },
+      "answer": "<",
+      "explanation": "٥ = 5, jadi 4 lebih kecil dari ٥."
+    },
+    {
+      "id": "ragam-angka.sd-a.0042",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١٩ ? 17",
+        "left": "١٩",
+        "right": "17"
+      },
+      "answer": ">",
+      "explanation": "١٩ = 19, jadi ١٩ lebih besar dari 17."
+    },
+    {
+      "id": "ragam-angka.sd-a.0044",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٢ ? 2",
+        "left": "٢",
+        "right": "2"
+      },
+      "answer": "=",
+      "explanation": "٢ = 2, jadi ٢ sama dengan 2."
+    },
+    {
+      "id": "ragam-angka.sd-a.0045",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "16 ? ١٨",
+        "left": "16",
+        "right": "١٨"
+      },
+      "answer": "<",
+      "explanation": "١٨ = 18, jadi 16 lebih kecil dari ١٨."
+    },
+    {
+      "id": "ragam-angka.sd-a.0046",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "12 ? ١١",
+        "left": "12",
+        "right": "١١"
+      },
+      "answer": ">",
+      "explanation": "١١ = 11, jadi 12 lebih besar dari ١١."
+    },
+    {
+      "id": "ragam-angka.sd-a.0048",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٩ ? 9",
+        "left": "٩",
+        "right": "9"
+      },
+      "answer": "=",
+      "explanation": "٩ = 9, jadi ٩ sama dengan 9."
+    },
+    {
+      "id": "ragam-angka.sd-a.0050",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "15 ? ١٧",
+        "left": "15",
+        "right": "١٧"
+      },
+      "answer": "<",
+      "explanation": "١٧ = 17, jadi 15 lebih kecil dari ١٧."
+    },
+    {
+      "id": "ragam-angka.sd-a.0052",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "13 ? ١١",
+        "left": "13",
+        "right": "١١"
+      },
+      "answer": ">",
+      "explanation": "١١ = 11, jadi 13 lebih besar dari ١١."
+    },
+    {
+      "id": "ragam-angka.sd-a.0054",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "10 ? ١٠",
+        "left": "10",
+        "right": "١٠"
+      },
+      "answer": "=",
+      "explanation": "١٠ = 10, jadi 10 sama dengan ١٠."
+    },
+    {
+      "id": "ragam-angka.sd-a.0055",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١١ ? 13",
+        "left": "١١",
+        "right": "13"
+      },
+      "answer": "<",
+      "explanation": "١١ = 11, jadi ١١ lebih kecil dari 13."
+    },
+    {
+      "id": "ragam-angka.sd-a.0057",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١٦ ? 15",
+        "left": "١٦",
+        "right": "15"
+      },
+      "answer": ">",
+      "explanation": "١٦ = 16, jadi ١٦ lebih besar dari 15."
+    },
+    {
+      "id": "ragam-angka.sd-a.0058",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "3 ? ٣",
+        "left": "3",
+        "right": "٣"
+      },
+      "answer": "=",
+      "explanation": "٣ = 3, jadi 3 sama dengan ٣."
+    },
+    {
+      "id": "ragam-angka.sd-a.0060",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٦ ? 8",
+        "left": "٦",
+        "right": "8"
+      },
+      "answer": "<",
+      "explanation": "٦ = 6, jadi ٦ lebih kecil dari 8."
+    },
+    {
+      "id": "ragam-angka.sd-a.0062",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٦ ? 5",
+        "left": "٦",
+        "right": "5"
+      },
+      "answer": ">",
+      "explanation": "٦ = 6, jadi ٦ lebih besar dari 5."
+    },
+    {
+      "id": "ragam-angka.sd-a.0064",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "5 ? ٥",
+        "left": "5",
+        "right": "٥"
+      },
+      "answer": "=",
+      "explanation": "٥ = 5, jadi 5 sama dengan ٥."
+    },
+    {
+      "id": "ragam-angka.sd-a.0065",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "2 ? ٣",
+        "left": "2",
+        "right": "٣"
+      },
+      "answer": "<",
+      "explanation": "٣ = 3, jadi 2 lebih kecil dari ٣."
+    },
+    {
+      "id": "ragam-angka.sd-a.0066",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٩ ? 7",
+        "left": "٩",
+        "right": "7"
+      },
+      "answer": ">",
+      "explanation": "٩ = 9, jadi ٩ lebih besar dari 7."
+    },
+    {
+      "id": "ragam-angka.sd-a.0067",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١٨ ? 18",
+        "left": "١٨",
+        "right": "18"
+      },
+      "answer": "=",
+      "explanation": "١٨ = 18, jadi ١٨ sama dengan 18."
+    },
+    {
+      "id": "ragam-angka.sd-a.0068",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١ ? 3",
+        "left": "١",
+        "right": "3"
+      },
+      "answer": "<",
+      "explanation": "١ = 1, jadi ١ lebih kecil dari 3."
+    },
+    {
+      "id": "ragam-angka.sd-a.0069",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "1 ? ٠",
+        "left": "1",
+        "right": "٠"
+      },
+      "answer": ">",
+      "explanation": "٠ = 0, jadi 1 lebih besar dari ٠."
+    },
+    {
+      "id": "ragam-angka.sd-a.0070",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "١٠ ? 10",
+        "left": "١٠",
+        "right": "10"
+      },
+      "answer": "=",
+      "explanation": "١٠ = 10, jadi ١٠ sama dengan 10."
+    },
+    {
+      "id": "ragam-angka.sd-a.0072",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "9 ? ١٠",
+        "left": "9",
+        "right": "١٠"
+      },
+      "answer": "<",
+      "explanation": "١٠ = 10, jadi 9 lebih kecil dari ١٠."
+    },
+    {
+      "id": "ragam-angka.sd-a.0073",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٧ ? 6",
+        "left": "٧",
+        "right": "6"
+      },
+      "answer": ">",
+      "explanation": "٧ = 7, jadi ٧ lebih besar dari 6."
+    },
+    {
+      "id": "ragam-angka.sd-a.0075",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٥ ? 5",
+        "left": "٥",
+        "right": "5"
+      },
+      "answer": "=",
+      "explanation": "٥ = 5, jadi ٥ sama dengan 5."
+    },
+    {
+      "id": "ragam-angka.sd-a.0077",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٤ ? 5",
+        "left": "٤",
+        "right": "5"
+      },
+      "answer": "<",
+      "explanation": "٤ = 4, jadi ٤ lebih kecil dari 5."
+    },
+    {
+      "id": "ragam-angka.sd-a.0079",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٣ ? 2",
+        "left": "٣",
+        "right": "2"
+      },
+      "answer": ">",
+      "explanation": "٣ = 3, jadi ٣ lebih besar dari 2."
+    },
+    {
+      "id": "ragam-angka.sd-a.0081",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "17 ? ١٧",
+        "left": "17",
+        "right": "١٧"
+      },
+      "answer": "=",
+      "explanation": "١٧ = 17, jadi 17 sama dengan ١٧."
+    },
+    {
+      "id": "ragam-angka.sd-a.0084",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٢ ? 3",
+        "left": "٢",
+        "right": "3"
+      },
+      "answer": "<",
+      "explanation": "٢ = 2, jadi ٢ lebih kecil dari 3."
+    },
+    {
+      "id": "ragam-angka.sd-a.0086",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "8 ? ٩",
+        "left": "8",
+        "right": "٩"
+      },
+      "answer": "<",
+      "explanation": "٩ = 9, jadi 8 lebih kecil dari ٩."
+    },
+    {
+      "id": "ragam-angka.sd-a.0088",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "20 ? ١٨",
+        "left": "20",
+        "right": "١٨"
+      },
+      "answer": ">",
+      "explanation": "١٨ = 18, jadi 20 lebih besar dari ١٨."
+    },
+    {
+      "id": "ragam-angka.sd-a.0089",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "10 ? ٨",
+        "left": "10",
+        "right": "٨"
+      },
+      "answer": ">",
+      "explanation": "٨ = 8, jadi 10 lebih besar dari ٨."
+    },
+    {
+      "id": "ragam-angka.sd-a.0090",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٣ ? 5",
+        "left": "٣",
+        "right": "5"
+      },
+      "answer": "<",
+      "explanation": "٣ = 3, jadi ٣ lebih kecil dari 5."
+    },
+    {
+      "id": "ragam-angka.sd-a.0091",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "15 ? ١٦",
+        "left": "15",
+        "right": "١٦"
+      },
+      "answer": "<",
+      "explanation": "١٦ = 16, jadi 15 lebih kecil dari ١٦."
+    },
+    {
+      "id": "ragam-angka.sd-a.0093",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "2 ? ٤",
+        "left": "2",
+        "right": "٤"
+      },
+      "answer": "<",
+      "explanation": "٤ = 4, jadi 2 lebih kecil dari ٤."
+    },
+    {
+      "id": "ragam-angka.sd-a.0094",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٤ ? 4",
+        "left": "٤",
+        "right": "4"
+      },
+      "answer": "=",
+      "explanation": "٤ = 4, jadi ٤ sama dengan 4."
+    },
+    {
+      "id": "ragam-angka.sd-a.0096",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "12 ? ١٢",
+        "left": "12",
+        "right": "١٢"
+      },
+      "answer": "=",
+      "explanation": "١٢ = 12, jadi 12 sama dengan ١٢."
+    },
+    {
+      "id": "ragam-angka.sd-a.0097",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "٢٠ ? 18",
+        "left": "٢٠",
+        "right": "18"
+      },
+      "answer": ">",
+      "explanation": "٢٠ = 20, jadi ٢٠ lebih besar dari 18."
+    },
+    {
+      "id": "ragam-angka.sd-a.0099",
+      "difficulty": 5,
+      "interaction": "COMPARE",
+      "prompt": {
+        "instruction": "Bandingkan kedua angka. Pilih tanda yang tepat: <, >, atau =.",
+        "text": "6 ? ٦",
+        "left": "6",
+        "right": "٦"
+      },
+      "answer": "=",
+      "explanation": "٦ = 6, jadi 6 sama dengan ٦."
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "1.3.0",
+  "games": [
+    {
+      "gameId": "aksara-nusantara",
+      "meta": "aksara-nusantara/meta.json",
+      "metaSha256": "a46dcb98d6fc3d40a8c30e0e600a81365849dc1fe42c25c54edf9e25247f1498",
+      "files": [
+        {
+          "path": "aksara-nusantara/sd-b.json",
+          "gameId": "aksara-nusantara",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 80,
+          "sha256": "54b0c4d983a08e6425157a97abb953ec23347b6443b4dc3a569641e0b2be61fe",
+          "status": "draft"
+        },
+        {
+          "path": "aksara-nusantara/sd-c.json",
+          "gameId": "aksara-nusantara",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 100,
+          "sha256": "f9015980b29567c489b332271a83ff34331c37a2bd031ff71914ba834e554e26",
+          "status": "draft"
+        },
+        {
+          "path": "aksara-nusantara/smp.json",
+          "gameId": "aksara-nusantara",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 40,
+          "sha256": "ef9bcfa4be8c280cdac9cea1a7486830ffe063e30dfff1396b7357aa2be4de56",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "angka-romawi",
+      "meta": "angka-romawi/meta.json",
+      "metaSha256": "cd7282fc7197133ccbaf0bd31575b24ee094e3e20cb9743d70161c121d558441",
+      "files": [
+        {
+          "path": "angka-romawi/sd-b.json",
+          "gameId": "angka-romawi",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 100,
+          "sha256": "e7bede4ad5dcab14cb0f8cd27b422003bdb3fbaf243a83f4875082f9ede2261c",
+          "status": "reviewed"
+        },
+        {
+          "path": "angka-romawi/sd-c.json",
+          "gameId": "angka-romawi",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "a4bb4f3154779d7ab7d2b54aa8f2b3fb32aac4168e9e276681fc439a120554b1",
+          "status": "reviewed"
+        },
+        {
+          "path": "angka-romawi/smp.json",
+          "gameId": "angka-romawi",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 120,
+          "sha256": "43c3b7e6f2c4a6e6079b01cb0d003f6f9f5581f6d7a03d4a42a4d85de1ad391e",
+          "status": "reviewed"
+        }
+      ]
+    },
+    {
+      "gameId": "banding-angka",
+      "meta": "banding-angka/meta.json",
+      "metaSha256": "e49a525d874c0e5425a9f86efa0c7169a6f495f5a174ef0de89f36db8cbea6f5",
+      "files": [
+        {
+          "path": "banding-angka/sd-a.json",
+          "gameId": "banding-angka",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "8499bb6312b121125ec03fe46bf7eda5fc10366418bb2f4b1fd64115ab4620c3",
+          "status": "reviewed"
+        },
+        {
+          "path": "banding-angka/sd-b.json",
+          "gameId": "banding-angka",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "12541e5fa9ea04533cb82dfc49e85a4ea797e3e4ffe269ff2f7772577fc14b03",
+          "status": "reviewed"
+        },
+        {
+          "path": "banding-angka/sd-c.json",
+          "gameId": "banding-angka",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "b03c7f4daf6a28fd38a965a3b25b86a76090f5abb422a8278890222eeb707018",
+          "status": "reviewed"
+        },
+        {
+          "path": "banding-angka/smp.json",
+          "gameId": "banding-angka",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 120,
+          "sha256": "648390b97cfcde91706ce1b1be90b026997dde84654d65404eb47a38b1fec81b",
+          "status": "reviewed"
+        },
+        {
+          "path": "banding-angka/sma.json",
+          "gameId": "banding-angka",
+          "segment": "sma",
+          "jenjang": "SMA",
+          "questionCount": 120,
+          "sha256": "287f322ee2cfa260713c33f0576357af87b4a7c072b8e9fbed9cea46529845df",
+          "status": "reviewed"
+        }
+      ]
+    },
+    {
+      "gameId": "cari-x",
+      "meta": "cari-x/meta.json",
+      "metaSha256": "de21296a574ce5d744e2fd04c82dc3305caa278f09ee96318bb4e3f05a6004e4",
+      "files": [
+        {
+          "path": "cari-x/sd-b.json",
+          "gameId": "cari-x",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "7808fd92129a1d92984b930412f57e0cae28a0bc300d6e6137477ef002ff1629",
+          "status": "reviewed"
+        },
+        {
+          "path": "cari-x/sd-c.json",
+          "gameId": "cari-x",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "6d948d0a3d0ab696465895d6ada13f757a53a14d7cc70f53be6fc18cde98ee0b",
+          "status": "reviewed"
+        },
+        {
+          "path": "cari-x/smp.json",
+          "gameId": "cari-x",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 120,
+          "sha256": "3bd7af4aea3f9bd10fd254fceece3222540e935f0c2bafdedc1f8178f27fc55a",
+          "status": "reviewed"
+        },
+        {
+          "path": "cari-x/sma.json",
+          "gameId": "cari-x",
+          "segment": "sma",
+          "jenjang": "SMA",
+          "questionCount": 120,
+          "sha256": "853da9ce6104834e90fe67ce02fcfd8f0a971daf5fa47b56f33821b20dc1d25f",
+          "status": "reviewed"
+        }
+      ]
+    },
+    {
+      "gameId": "deret-angka",
+      "meta": "deret-angka/meta.json",
+      "metaSha256": "615c644d78d52f5fcd524b7ad823371a477190a57a1802bf21b0c334c0ff2121",
+      "files": [
+        {
+          "path": "deret-angka/sd-a.json",
+          "gameId": "deret-angka",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "14a6267bd65fca141da5376e42a9482a901459866143a53929f62a5b0c0433c4",
+          "status": "reviewed"
+        },
+        {
+          "path": "deret-angka/sd-b.json",
+          "gameId": "deret-angka",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "0ad723785f48b785a84081dfdd30c3682c96b75b08f6f45e39b3be76e17f68dc",
+          "status": "reviewed"
+        },
+        {
+          "path": "deret-angka/sd-c.json",
+          "gameId": "deret-angka",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "985472369e72970d5fc7e349a767193d834df0e32e8dceae41bf619bbfa1c2cd",
+          "status": "reviewed"
+        },
+        {
+          "path": "deret-angka/smp.json",
+          "gameId": "deret-angka",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 120,
+          "sha256": "0f399da1d47faeeb9fecec6f0561067d4a45c428ffd84ce60271cc1d71b596bc",
+          "status": "reviewed"
+        },
+        {
+          "path": "deret-angka/sma.json",
+          "gameId": "deret-angka",
+          "segment": "sma",
+          "jenjang": "SMA",
+          "questionCount": 120,
+          "sha256": "127450f1c097cfb6e5a2caccb6f2d8871e214adbbf6aec209ede8eac5156576a",
+          "status": "reviewed"
+        }
+      ]
+    },
+    {
+      "gameId": "dunia-hewan",
+      "meta": "dunia-hewan/meta.json",
+      "metaSha256": "036b5f46e77ddf3d5b446df938c8c1ec631d2d0a5752d9f278db0ce3ced1087c",
+      "files": [
+        {
+          "path": "dunia-hewan/sd-a.json",
+          "gameId": "dunia-hewan",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 30,
+          "sha256": "ba72a6c2d4a937e68bc385c30262087d573e49aff53037b38236b7fbe6959225",
+          "status": "draft"
+        },
+        {
+          "path": "dunia-hewan/sd-b.json",
+          "gameId": "dunia-hewan",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 30,
+          "sha256": "429a1d72136c6b948b967163e39342bf5134b1ac19addbd5715ced02dc046a0c",
+          "status": "draft"
+        },
+        {
+          "path": "dunia-hewan/sd-c.json",
+          "gameId": "dunia-hewan",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 30,
+          "sha256": "e099121786f1170910d31ce0bb6caeb1509022c73f451719b9cc35bf330788ce",
+          "status": "draft"
+        },
+        {
+          "path": "dunia-hewan/smp.json",
+          "gameId": "dunia-hewan",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 30,
+          "sha256": "1c0b5a2118c6bf360673e640e0394704dbaece167c33642dda654a7a479f5b2b",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "hitung-cepat",
+      "meta": "hitung-cepat/meta.json",
+      "metaSha256": "51b269551dc3837f0975483f0109f1ac0b1753d95276ab654ab23786b8980901",
+      "files": [
+        {
+          "path": "hitung-cepat/sd-a.json",
+          "gameId": "hitung-cepat",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "ec6a70b7588b13fc0bd3a5b54ec6bd42925fe7b9f638cd2a2b59d2d621625fe5",
+          "status": "reviewed"
+        },
+        {
+          "path": "hitung-cepat/sd-b.json",
+          "gameId": "hitung-cepat",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "6824d58823568ed3e475cf2fececf9ab4449ec0636ecf93bf1dddd31a511d503",
+          "status": "reviewed"
+        },
+        {
+          "path": "hitung-cepat/sd-c.json",
+          "gameId": "hitung-cepat",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "0e2bd8c7eb314b405b33cb992bd550d3da5e71ef728952b703c88b1bbf7924e7",
+          "status": "reviewed"
+        },
+        {
+          "path": "hitung-cepat/smp.json",
+          "gameId": "hitung-cepat",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 120,
+          "sha256": "ddf49bd3ef3cf6c8adc71c5f1c286dd7c0b14742255bbf7838e6f01edcb81d1c",
+          "status": "reviewed"
+        },
+        {
+          "path": "hitung-cepat/sma.json",
+          "gameId": "hitung-cepat",
+          "segment": "sma",
+          "jenjang": "SMA",
+          "questionCount": 120,
+          "sha256": "f7c6dcd8769c86d30e83d19e8a5a8a8897a59ce2e71341d5343fc5d7415753e0",
+          "status": "reviewed"
+        }
+      ]
+    },
+    {
+      "gameId": "imbuhan",
+      "meta": "imbuhan/meta.json",
+      "metaSha256": "47dae50ddf16e0a15eed1dbf5f88cbd9af4c7460d3434cec29f31157751699d1",
+      "files": [
+        {
+          "path": "imbuhan/sd-b.json",
+          "gameId": "imbuhan",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 40,
+          "sha256": "330a5b0552c067d77af65d7be8e2fcf4c8291146e8854df77e14ca76129208b0",
+          "status": "draft"
+        },
+        {
+          "path": "imbuhan/sd-c.json",
+          "gameId": "imbuhan",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 38,
+          "sha256": "a6bacc79afb8ee33c6fc046a7783fce0a17ecdc2fdf37322961e74711307b859",
+          "status": "draft"
+        },
+        {
+          "path": "imbuhan/smp.json",
+          "gameId": "imbuhan",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 40,
+          "sha256": "b40b7e5bf95ea8a813d8f23501eb5b82635265e76344df83d7b8471b1a075745",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "kata-baku",
+      "meta": "kata-baku/meta.json",
+      "metaSha256": "f2b34ce72274579f0f8a87cd856e96e3390fad72f639608f7dc9a38500b5b5a1",
+      "files": [
+        {
+          "path": "kata-baku/sd-c.json",
+          "gameId": "kata-baku",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 38,
+          "sha256": "e8940b9778ba7693fd670fa930b7baa829b9c9ad7f3b9c152459a81d6a66c8df",
+          "status": "draft"
+        },
+        {
+          "path": "kata-baku/smp.json",
+          "gameId": "kata-baku",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 37,
+          "sha256": "92ea95c3e36b0b58f556706651c39c82a168d012bef27f0341f4dbd836348453",
+          "status": "draft"
+        },
+        {
+          "path": "kata-baku/sma.json",
+          "gameId": "kata-baku",
+          "segment": "sma",
+          "jenjang": "SMA",
+          "questionCount": 39,
+          "sha256": "8d010466ead7633eaa333716d292b60185ec460b591bca1f807c37f6dba7b049",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "kata-ke-angka",
+      "meta": "kata-ke-angka/meta.json",
+      "metaSha256": "126371862dcb4344dfd7cbf94e9c21c1d8f6d9d9618dfad62d74d62902e2a653",
+      "files": [
+        {
+          "path": "kata-ke-angka/sd-a.json",
+          "gameId": "kata-ke-angka",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 100,
+          "sha256": "3a369d71e432cd01284e387e352265920a441921dde2d73401deed0536f71b0b",
+          "status": "reviewed"
+        },
+        {
+          "path": "kata-ke-angka/sd-b.json",
+          "gameId": "kata-ke-angka",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "72f21d2b1479990746ccd70b1bd4ba945269c9dd2b795619d12ea0e649e3c8ce",
+          "status": "reviewed"
+        },
+        {
+          "path": "kata-ke-angka/sd-c.json",
+          "gameId": "kata-ke-angka",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "b973e03d7c4983cd135764d1bade12c97cc9057f6b70c992d394fd5b7f2c2e54",
+          "status": "reviewed"
+        },
+        {
+          "path": "kata-ke-angka/smp.json",
+          "gameId": "kata-ke-angka",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 120,
+          "sha256": "1c2d2c26ad848160d2baf3c71bb33d89b5d911777bb6059a36d52e1405eac31c",
+          "status": "reviewed"
+        }
+      ]
+    },
+    {
+      "gameId": "lengkapi-kata",
+      "meta": "lengkapi-kata/meta.json",
+      "metaSha256": "8e7fc2f5009f4a3636258422d4e8a6bd6f8500dab292f3ab1b17d114db206fc0",
+      "files": [
+        {
+          "path": "lengkapi-kata/sd-a.json",
+          "gameId": "lengkapi-kata",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 30,
+          "sha256": "9c4028bc8efb9b7800ae81959c1b94941046e7726e2e6a10acc4c57b2229fc8e",
+          "status": "draft"
+        },
+        {
+          "path": "lengkapi-kata/sd-b.json",
+          "gameId": "lengkapi-kata",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 29,
+          "sha256": "5d0338b997d4fb16d13e98e48423835b9826c48387a78871df64d4637ca9f145",
+          "status": "draft"
+        },
+        {
+          "path": "lengkapi-kata/sd-c.json",
+          "gameId": "lengkapi-kata",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 29,
+          "sha256": "ce0fdd8f7aa7eefe814e2340c06074baeb0e2e54e6f8ca5940d8d49ccb954eb8",
+          "status": "draft"
+        },
+        {
+          "path": "lengkapi-kata/smp.json",
+          "gameId": "lengkapi-kata",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 29,
+          "sha256": "87851b97b58bf4c901f2f8c99f3a95c76048dd0f25b28b3e786031b29ed27f4f",
+          "status": "draft"
+        },
+        {
+          "path": "lengkapi-kata/sma.json",
+          "gameId": "lengkapi-kata",
+          "segment": "sma",
+          "jenjang": "SMA",
+          "questionCount": 29,
+          "sha256": "26e7f08e10528fd099486cd6cd4da3db3b133be4a372fe6c457c24fce68692be",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "pancasila",
+      "meta": "pancasila/meta.json",
+      "metaSha256": "a7b681a51f00bb2e70867d87effc805b6dc3c7e01fdc8dc5552c4499802beaa3",
+      "files": [
+        {
+          "path": "pancasila/sd-a.json",
+          "gameId": "pancasila",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 20,
+          "sha256": "eb55be326668a9a955154889fb350989d979c19ae05c6332a1afd4127ac2f904",
+          "status": "draft"
+        },
+        {
+          "path": "pancasila/sd-b.json",
+          "gameId": "pancasila",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 28,
+          "sha256": "8697aec3429effd6bb8df581c6f820c2177e6b77e83e9dc6fd67195b984cf08a",
+          "status": "draft"
+        },
+        {
+          "path": "pancasila/sd-c.json",
+          "gameId": "pancasila",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 29,
+          "sha256": "308559bf460a2371f58f1bff791b40e7842cc165292eeb4de423f005e6fab1a0",
+          "status": "draft"
+        },
+        {
+          "path": "pancasila/smp.json",
+          "gameId": "pancasila",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 23,
+          "sha256": "483ea07cf403815ca5a75479685c6fbf5d716e50a77d1ec2bf99068b1c140695",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "peribahasa",
+      "meta": "peribahasa/meta.json",
+      "metaSha256": "ccdc41e069f609462451ecffce840cd6136b95a1edb90a6d9657aabe821d0fe4",
+      "files": [
+        {
+          "path": "peribahasa/sd-c.json",
+          "gameId": "peribahasa",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 33,
+          "sha256": "10f9ea6b8304c2647838296cc8f7cfba23e8c9950ae4e08b0b7662fefc7b7e84",
+          "status": "draft"
+        },
+        {
+          "path": "peribahasa/smp.json",
+          "gameId": "peribahasa",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 36,
+          "sha256": "d3a2bf5c8b0787dece468156399dd692ac794db2bd132b6199ce0c4686fdcf05",
+          "status": "draft"
+        },
+        {
+          "path": "peribahasa/sma.json",
+          "gameId": "peribahasa",
+          "segment": "sma",
+          "jenjang": "SMA",
+          "questionCount": 40,
+          "sha256": "c0d5483ce6bd93183f6ea974dc0c8195a2c1e483bfb2f1d2eb48153ce8193dfc",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "ragam-angka",
+      "meta": "ragam-angka/meta.json",
+      "metaSha256": "83b8cd096f9a6d06329127617cd8f1700503543048536af21054a4278d4d093a",
+      "files": [
+        {
+          "path": "ragam-angka/sd-a.json",
+          "gameId": "ragam-angka",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 100,
+          "sha256": "8a9dbb436a818f307d7e7ede320d81a63cd56ecb48897d80f8ca3bc696cd0397",
+          "status": "reviewed"
+        },
+        {
+          "path": "ragam-angka/sd-b.json",
+          "gameId": "ragam-angka",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "35138633e3908ffa15c35eb6fc712803ffaba446f06d1ae95ec259359e36e47e",
+          "status": "reviewed"
+        },
+        {
+          "path": "ragam-angka/sd-c.json",
+          "gameId": "ragam-angka",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "47febd3e34641ea858f39c63835704a47fd079ecab6eab8591c1eb5fed1e8fed",
+          "status": "reviewed"
+        },
+        {
+          "path": "ragam-angka/smp.json",
+          "gameId": "ragam-angka",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 120,
+          "sha256": "42f89d761d9af6e04fc569e44657ebc66b666c5711dcb8149938c88dcba1ab3b",
+          "status": "reviewed"
+        }
+      ]
+    },
+    {
+      "gameId": "rambu-keselamatan",
+      "meta": "rambu-keselamatan/meta.json",
+      "metaSha256": "e72f57f541323829c78f4c1e8fe84d92689fba930aeb8c1ce8686b6b420d157e",
+      "files": [
+        {
+          "path": "rambu-keselamatan/sd-a.json",
+          "gameId": "rambu-keselamatan",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 29,
+          "sha256": "d74286711c297e2201ffee90f43a9454ea06a05d5cddf0719341e009ce04a6a6",
+          "status": "draft"
+        },
+        {
+          "path": "rambu-keselamatan/sd-b.json",
+          "gameId": "rambu-keselamatan",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 35,
+          "sha256": "315b9ddcf6b7ff88e09ea8aaa58f0faa2650d71d1f328993b59138aac4e4b047",
+          "status": "draft"
+        },
+        {
+          "path": "rambu-keselamatan/sd-c.json",
+          "gameId": "rambu-keselamatan",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 36,
+          "sha256": "500a9f10365eab000d9a2e301d18c7b2fc901539c47032dbc583aa2644d65a9f",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "sinonim-antonim",
+      "meta": "sinonim-antonim/meta.json",
+      "metaSha256": "d92df06de54f6eb5f37d72a23e4bcf2a1d5ce209f58f027290b737cb1acbd13f",
+      "files": [
+        {
+          "path": "sinonim-antonim/sd-b.json",
+          "gameId": "sinonim-antonim",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 28,
+          "sha256": "2c83094c2a08ef89f7eab8505a04c16db5a7d02c0c89e55bb95952eb5bc471a4",
+          "status": "draft"
+        },
+        {
+          "path": "sinonim-antonim/sd-c.json",
+          "gameId": "sinonim-antonim",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 30,
+          "sha256": "3c27cfd85604ea75ac34ba47bf0c535c49319829ad8081ff3c4e8249f8241f7e",
+          "status": "draft"
+        },
+        {
+          "path": "sinonim-antonim/smp.json",
+          "gameId": "sinonim-antonim",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 30,
+          "sha256": "bf89c6592ae678d6034f99a9a777d83686c93d8cd080b3752fb0a6c185eb8c89",
+          "status": "draft"
+        },
+        {
+          "path": "sinonim-antonim/sma.json",
+          "gameId": "sinonim-antonim",
+          "segment": "sma",
+          "jenjang": "SMA",
+          "questionCount": 28,
+          "sha256": "0ef26db631ceeb07be422e535bd314dfba1fdadd689cfcaa71270d6dd68e98f1",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "susun-huruf",
+      "meta": "susun-huruf/meta.json",
+      "metaSha256": "30ad58a8646d96bffc7a92bbcc8018dd92c18e164f81f776e2db94ad6c7496fa",
+      "files": [
+        {
+          "path": "susun-huruf/sd-a.json",
+          "gameId": "susun-huruf",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 40,
+          "sha256": "0f05815b9802872ca64eeb3f7457d092b487a7789d1ca461996703ed0464a71d",
+          "status": "draft"
+        },
+        {
+          "path": "susun-huruf/sd-b.json",
+          "gameId": "susun-huruf",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 40,
+          "sha256": "d7390070e4d5ff183f69148911bc5c8158e97b41c8682c05af52266b65102c4c",
+          "status": "draft"
+        },
+        {
+          "path": "susun-huruf/sd-c.json",
+          "gameId": "susun-huruf",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 40,
+          "sha256": "622b75ad936a145e0191cdc135725c51f37214f967d00bf6643846e263d8de33",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "susun-kalimat",
+      "meta": "susun-kalimat/meta.json",
+      "metaSha256": "2c1e50b62afca4b83d5ecaf56a931f8098a017f8328bba6abe649ef58cb38909",
+      "files": [
+        {
+          "path": "susun-kalimat/sd-a.json",
+          "gameId": "susun-kalimat",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 38,
+          "sha256": "9551c8830930178cde8cc04a174d1094ae5717275c30241d6bba2c57030cfb00",
+          "status": "draft"
+        },
+        {
+          "path": "susun-kalimat/sd-b.json",
+          "gameId": "susun-kalimat",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 38,
+          "sha256": "d7e6977eff22e2e039273663a4c5fce46dd7048df3338feace69075c58738ef1",
+          "status": "draft"
+        },
+        {
+          "path": "susun-kalimat/sd-c.json",
+          "gameId": "susun-kalimat",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 39,
+          "sha256": "bf94e7f365392945a4d647e09c5f5242f779a349d1f0b7dde5196e4d23a61bf8",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "gameId": "tebak-angka",
+      "meta": "tebak-angka/meta.json",
+      "metaSha256": "79ccf18c365fd04b783613201b4f3d3370b1dea382fc8411c10f244bc37e62f2",
+      "files": [
+        {
+          "path": "tebak-angka/sd-a.json",
+          "gameId": "tebak-angka",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 100,
+          "sha256": "0ba4cca43a43ad41773bab3497920e9c8b97af3f6b527ce5176945ec74dddd6b",
+          "status": "reviewed"
+        },
+        {
+          "path": "tebak-angka/sd-b.json",
+          "gameId": "tebak-angka",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "59e8c9ad7fc7fb4a642ce705e689cd1dc8876ef23a28a379e50c262ee04c7eff",
+          "status": "reviewed"
+        },
+        {
+          "path": "tebak-angka/sd-c.json",
+          "gameId": "tebak-angka",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 120,
+          "sha256": "602ff66bba2e055539e61a27f8120f12fd419ff5541fedd09fbd6ed3472b6f40",
+          "status": "reviewed"
+        },
+        {
+          "path": "tebak-angka/smp.json",
+          "gameId": "tebak-angka",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 120,
+          "sha256": "af2571061082514f735d97b7ffaabc147fdfffb3554cafeedf2874f1ae4737c6",
+          "status": "reviewed"
+        },
+        {
+          "path": "tebak-angka/sma.json",
+          "gameId": "tebak-angka",
+          "segment": "sma",
+          "jenjang": "SMA",
+          "questionCount": 120,
+          "sha256": "81cce9aaa00ac10b9327aadd32ea2cc38b7eeeac6c1f49dd975c19973861a96e",
+          "status": "reviewed"
+        }
+      ]
+    },
+    {
+      "gameId": "tebak-bendera",
+      "meta": "tebak-bendera/meta.json",
+      "metaSha256": "28590f763d2fcdb09d92902ff30f83c8950a99792e8e3e064de1fe836bcba0e9",
+      "files": [
+        {
+          "path": "tebak-bendera/sd-a.json",
+          "gameId": "tebak-bendera",
+          "segment": "sd-a",
+          "jenjang": "SD",
+          "questionCount": 30,
+          "sha256": "2269521525575f682e196fa1d5adbd36d1ee69d596a34ba9a1bea55a8018da9f",
+          "status": "draft"
+        },
+        {
+          "path": "tebak-bendera/sd-b.json",
+          "gameId": "tebak-bendera",
+          "segment": "sd-b",
+          "jenjang": "SD",
+          "questionCount": 35,
+          "sha256": "fabd62f3b0cba9ead1bf90da2a7fa6546f948bb3c31e2e80c4640fb17ae00a42",
+          "status": "draft"
+        },
+        {
+          "path": "tebak-bendera/sd-c.json",
+          "gameId": "tebak-bendera",
+          "segment": "sd-c",
+          "jenjang": "SD",
+          "questionCount": 35,
+          "sha256": "b1d5c0d3b723cf112ff73acfb05af0145f1c16d7b3542c8f330abb40603253e5",
+          "status": "draft"
+        },
+        {
+          "path": "tebak-bendera/smp.json",
+          "gameId": "tebak-bendera",
+          "segment": "smp",
+          "jenjang": "SMP",
+          "questionCount": 40,
+          "sha256": "1443d8bec32a15f6d8f0be57a5dc789cc4eb9d5add9329c1a0d765b064fbf8a9",
+          "status": "draft"
+        },
+        {
+          "path": "tebak-bendera/sma.json",
+          "gameId": "tebak-bendera",
+          "segment": "sma",
+          "jenjang": "SMA",
+          "questionCount": 40,
+          "sha256": "3b443327da85ec770d2a561a4a550bd3b828431e3d80157dcb440a76947a8876",
+          "status": "draft"
+        }
+      ]
+    }
+  ]
+}

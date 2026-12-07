@@ -73,12 +73,16 @@ def _run(game, segment, wanted):
     return accepted
 
 
-def meta_for(game_id, existing=None):
+def meta_for(game_id, existing=None, sources=None):
     spec = catalog.CATALOG[game_id]
     meta = {"gameId": game_id}
     for key in ("title", "description", "category", "contentKind", "interaction", "instruction",
                 "emoji", "colorToken", "segments"):
         meta[key] = spec[key]
+    if spec["minClient"] != 1:
+        meta["minClient"] = spec["minClient"]
+    if sources:
+        meta["sources"] = [dict(source) for source in sources]
     if existing and "review" in existing:
         meta["review"] = existing["review"]
     return jsonio.canonical_meta(meta)
@@ -125,7 +129,7 @@ def generate_game(root, game_id, segments=None, target=None):
     game = REGISTRY[game_id]
     meta_path = os.path.join(root, game_id, "meta.json")
     existing_meta = jsonio.read(meta_path) if os.path.exists(meta_path) else None
-    write_if_changed(meta_path, meta_for(game_id, existing_meta))
+    write_if_changed(meta_path, meta_for(game_id, existing_meta, getattr(game, "SOURCES", None)))
     results = {}
     for segment in segments or list(game.TARGETS):
         if segment not in game.TARGETS:

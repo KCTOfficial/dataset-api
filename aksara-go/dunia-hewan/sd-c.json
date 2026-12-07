@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "gameId": "dunia-hewan",
+  "segment": "sd-c",
+  "jenjang": "SD",
+  "interaction": "MULTI_CHOICE",
+  "questions": [
+    {
+      "id": "dunia-hewan.sd-c.0001",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Kambing",
+        "emoji": "🐐"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Kambing termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0004",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Siput",
+        "emoji": "🐌"
+      },
+      "answer": "invertebrata (tidak bertulang belakang)",
+      "payload": {
+        "options": [
+          "vertebrata (bertulang belakang)",
+          "invertebrata (tidak bertulang belakang)"
+        ]
+      },
+      "explanation": "Siput termasuk hewan invertebrata (tidak bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0007",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Gajah",
+        "emoji": "🐘"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Gajah termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0012",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Koala",
+        "emoji": "🐨"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "vertebrata (bertulang belakang)",
+          "invertebrata (tidak bertulang belakang)"
+        ]
+      },
+      "explanation": "Koala termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0015",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Kelinci",
+        "emoji": "🐇"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Kelinci termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0016",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Penguin",
+        "emoji": "🐧"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "vertebrata (bertulang belakang)",
+          "invertebrata (tidak bertulang belakang)"
+        ]
+      },
+      "explanation": "Penguin termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0019",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Kuda",
+        "emoji": "🐎"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Kuda termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0021",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Ular",
+        "emoji": "🐍"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "vertebrata (bertulang belakang)",
+          "invertebrata (tidak bertulang belakang)"
+        ]
+      },
+      "explanation": "Ular termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0027",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Kadal",
+        "emoji": "🦎"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Kadal termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0028",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Lebah",
+        "emoji": "🐝"
+      },
+      "answer": "invertebrata (tidak bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Lebah termasuk hewan invertebrata (tidak bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0002",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Badak",
+        "emoji": "🦏"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Badak termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0005",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Elang",
+        "emoji": "🦅"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "vertebrata (bertulang belakang)",
+          "invertebrata (tidak bertulang belakang)"
+        ]
+      },
+      "explanation": "Elang termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0008",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Cenderawasih"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Cenderawasih termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0010",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Anoa"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Anoa termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0013",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Semut",
+        "emoji": "🐜"
+      },
+      "answer": "invertebrata (tidak bertulang belakang)",
+      "payload": {
+        "options": [
+          "vertebrata (bertulang belakang)",
+          "invertebrata (tidak bertulang belakang)"
+        ]
+      },
+      "explanation": "Semut termasuk hewan invertebrata (tidak bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0017",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Ayam",
+        "emoji": "🐓"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Ayam termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0020",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Singa",
+        "emoji": "🦁"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Singa termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0022",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Jangkrik"
+      },
+      "answer": "invertebrata (tidak bertulang belakang)",
+      "payload": {
+        "options": [
+          "vertebrata (bertulang belakang)",
+          "invertebrata (tidak bertulang belakang)"
+        ]
+      },
+      "explanation": "Jangkrik termasuk hewan invertebrata (tidak bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0024",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Harimau",
+        "emoji": "🐅"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "vertebrata (bertulang belakang)",
+          "invertebrata (tidak bertulang belakang)"
+        ]
+      },
+      "explanation": "Harimau termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0026",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Gurita",
+        "emoji": "🐙"
+      },
+      "answer": "invertebrata (tidak bertulang belakang)",
+      "payload": {
+        "options": [
+          "vertebrata (bertulang belakang)",
+          "invertebrata (tidak bertulang belakang)"
+        ]
+      },
+      "explanation": "Gurita termasuk hewan invertebrata (tidak bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0029",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Nyamuk"
+      },
+      "answer": "invertebrata (tidak bertulang belakang)",
+      "payload": {
+        "options": [
+          "vertebrata (bertulang belakang)",
+          "invertebrata (tidak bertulang belakang)"
+        ]
+      },
+      "explanation": "Nyamuk termasuk hewan invertebrata (tidak bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0030",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk vertebrata atau invertebrata?",
+        "text": "Kelelawar",
+        "emoji": "🦇"
+      },
+      "answer": "vertebrata (bertulang belakang)",
+      "payload": {
+        "options": [
+          "invertebrata (tidak bertulang belakang)",
+          "vertebrata (bertulang belakang)"
+        ]
+      },
+      "explanation": "Kelelawar termasuk hewan vertebrata (bertulang belakang)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0003",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan khas Indonesia ini termasuk fauna daerah mana?",
+        "text": "Babirusa"
+      },
+      "answer": "Peralihan (Indonesia bagian tengah)",
+      "payload": {
+        "options": [
+          "Peralihan (Indonesia bagian tengah)",
+          "Australis (Indonesia bagian timur)",
+          "Asiatis (Indonesia bagian barat)"
+        ]
+      },
+      "explanation": "Babirusa termasuk fauna Peralihan (Indonesia bagian tengah)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0006",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan khas Indonesia ini termasuk fauna daerah mana?",
+        "text": "Kasuari"
+      },
+      "answer": "Australis (Indonesia bagian timur)",
+      "payload": {
+        "options": [
+          "Peralihan (Indonesia bagian tengah)",
+          "Asiatis (Indonesia bagian barat)",
+          "Australis (Indonesia bagian timur)"
+        ]
+      },
+      "explanation": "Kasuari termasuk fauna Australis (Indonesia bagian timur)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0009",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan khas Indonesia ini termasuk fauna daerah mana?",
+        "text": "Badak jawa"
+      },
+      "answer": "Asiatis (Indonesia bagian barat)",
+      "payload": {
+        "options": [
+          "Asiatis (Indonesia bagian barat)",
+          "Australis (Indonesia bagian timur)",
+          "Peralihan (Indonesia bagian tengah)"
+        ]
+      },
+      "explanation": "Badak jawa termasuk fauna Asiatis (Indonesia bagian barat)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0011",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan khas Indonesia ini termasuk fauna daerah mana?",
+        "text": "Komodo"
+      },
+      "answer": "Peralihan (Indonesia bagian tengah)",
+      "payload": {
+        "options": [
+          "Peralihan (Indonesia bagian tengah)",
+          "Asiatis (Indonesia bagian barat)",
+          "Australis (Indonesia bagian timur)"
+        ]
+      },
+      "explanation": "Komodo termasuk fauna Peralihan (Indonesia bagian tengah)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0014",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan khas Indonesia ini termasuk fauna daerah mana?",
+        "text": "Jalak bali"
+      },
+      "answer": "Asiatis (Indonesia bagian barat)",
+      "payload": {
+        "options": [
+          "Australis (Indonesia bagian timur)",
+          "Asiatis (Indonesia bagian barat)",
+          "Peralihan (Indonesia bagian tengah)"
+        ]
+      },
+      "explanation": "Jalak bali termasuk fauna Asiatis (Indonesia bagian barat)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0018",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan khas Indonesia ini termasuk fauna daerah mana?",
+        "text": "Tarsius"
+      },
+      "answer": "Peralihan (Indonesia bagian tengah)",
+      "payload": {
+        "options": [
+          "Asiatis (Indonesia bagian barat)",
+          "Australis (Indonesia bagian timur)",
+          "Peralihan (Indonesia bagian tengah)"
+        ]
+      },
+      "explanation": "Tarsius termasuk fauna Peralihan (Indonesia bagian tengah)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0023",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan khas Indonesia ini termasuk fauna daerah mana?",
+        "text": "Anoa"
+      },
+      "answer": "Peralihan (Indonesia bagian tengah)",
+      "payload": {
+        "options": [
+          "Asiatis (Indonesia bagian barat)",
+          "Australis (Indonesia bagian timur)",
+          "Peralihan (Indonesia bagian tengah)"
+        ]
+      },
+      "explanation": "Anoa termasuk fauna Peralihan (Indonesia bagian tengah)."
+    },
+    {
+      "id": "dunia-hewan.sd-c.0025",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan khas Indonesia ini termasuk fauna daerah mana?",
+        "text": "Harimau sumatra"
+      },
+      "answer": "Asiatis (Indonesia bagian barat)",
+      "payload": {
+        "options": [
+          "Peralihan (Indonesia bagian tengah)",
+          "Australis (Indonesia bagian timur)",
+          "Asiatis (Indonesia bagian barat)"
+        ]
+      },
+      "explanation": "Harimau sumatra termasuk fauna Asiatis (Indonesia bagian barat)."
+    }
+  ]
+}

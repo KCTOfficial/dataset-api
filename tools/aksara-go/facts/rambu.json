@@ -1,0 +1,324 @@
+{
+  "note": "Every fact appears in both cited articles. Signs are matched across the Indonesian and English articles by their official sign file and code.",
+  "sources": {
+    "id_rambu": {
+      "title": "Wikipedia bahasa Indonesia: Rambu lalu lintas di Indonesia (berdasarkan Permenhub PM 13 Tahun 2014)",
+      "url": "https://id.wikipedia.org/wiki/Rambu_lalu_lintas_di_Indonesia"
+    },
+    "en_rambu": {
+      "title": "Wikipedia: Road signs in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Road_signs_in_Indonesia"
+    },
+    "id_lampu": {
+      "title": "Wikipedia bahasa Indonesia: Lampu lalu lintas",
+      "url": "https://id.wikipedia.org/wiki/Lampu_lalu_lintas"
+    },
+    "en_lampu": {
+      "title": "Wikipedia: Traffic light",
+      "url": "https://en.wikipedia.org/wiki/Traffic_light"
+    },
+    "id_darurat": {
+      "title": "Wikipedia bahasa Indonesia: Nomor telepon darurat",
+      "url": "https://id.wikipedia.org/wiki/Nomor_telepon_darurat"
+    },
+    "en_darurat": {
+      "title": "Wikipedia: List of emergency telephone numbers",
+      "url": "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers"
+    },
+    "id_zebra": {
+      "title": "Wikipedia bahasa Indonesia: Penyeberangan pejalan",
+      "url": "https://id.wikipedia.org/wiki/Penyeberangan_pejalan"
+    },
+    "en_zebra": {
+      "title": "Wikipedia: Zebra crossing",
+      "url": "https://en.wikipedia.org/wiki/Zebra_crossing"
+    }
+  },
+  "groups": {
+    "peringatan": {
+      "label": "rambu peringatan",
+      "base": "kuning",
+      "look": "warna dasar kuning dengan lambang hitam",
+      "purpose": "memberi peringatan bahwa ada kemungkinan bahaya di jalan"
+    },
+    "larangan": {
+      "label": "rambu larangan",
+      "base": "putih",
+      "look": "warna dasar putih dengan garis tepi merah",
+      "purpose": "menyatakan perbuatan yang dilarang bagi pengguna jalan"
+    },
+    "perintah": {
+      "label": "rambu perintah",
+      "base": "biru",
+      "look": "warna dasar biru dengan lambang putih",
+      "purpose": "menyatakan perintah yang wajib dilakukan pengguna jalan"
+    },
+    "petunjuk": {
+      "label": "rambu petunjuk",
+      "base": "hijau",
+      "look": "warna dasar hijau berisi nama tempat dan arah (petunjuk jurusan)",
+      "purpose": "memandu pengguna jalan dan memberi informasi"
+    }
+  },
+  "groupSources": [
+    "id_rambu",
+    "en_rambu"
+  ],
+  "lights": [
+    {
+      "color": "merah",
+      "meaning": "berhenti"
+    },
+    {
+      "color": "kuning",
+      "meaning": "hati-hati"
+    },
+    {
+      "color": "hijau",
+      "meaning": "boleh jalan"
+    }
+  ],
+  "lightSources": [
+    "id_lampu",
+    "en_lampu"
+  ],
+  "emergency": [
+    {
+      "number": "112",
+      "service": "layanan darurat terpadu (semua keadaan darurat)"
+    },
+    {
+      "number": "110",
+      "service": "polisi"
+    },
+    {
+      "number": "113",
+      "service": "pemadam kebakaran"
+    },
+    {
+      "number": "115",
+      "service": "pencarian dan pertolongan (SAR)"
+    },
+    {
+      "number": "118",
+      "service": "ambulans"
+    }
+  ],
+  "emergencyNote": "Ambulans juga bisa dihubungi di 119, jadi 119 tidak pernah dipakai sebagai pilihan.",
+  "emergencySources": [
+    "id_darurat",
+    "en_darurat"
+  ],
+  "zebra": {
+    "text": "Di mana sebaiknya pejalan kaki menyeberang jalan?",
+    "answer": "di zebra cross (penyeberangan pejalan kaki)",
+    "options": [
+      "di zebra cross (penyeberangan pejalan kaki)",
+      "di tikungan jalan",
+      "di antara mobil yang parkir",
+      "di jalan tol"
+    ],
+    "sources": [
+      "id_zebra",
+      "en_zebra"
+    ],
+    "explanation": "Menyeberanglah di zebra cross. Di sana pejalan kaki didahulukan."
+  },
+  "lightCount": {
+    "text": "Lampu lalu lintas memiliki berapa warna lampu?",
+    "answer": "3",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "sources": [
+      "id_lampu",
+      "en_lampu"
+    ],
+    "explanation": "Lampu lalu lintas memiliki tiga warna: merah, kuning, dan hijau."
+  },
+  "signs": [
+    {
+      "code": "larangan 3a",
+      "group": "larangan",
+      "name": "Larangan berhenti",
+      "level": "easy",
+      "idLabel": "Larangan berhenti",
+      "enLabel": "No stopping",
+      "file": "Indonesia road sign (Prohibitory) 3a.svg"
+    },
+    {
+      "code": "larangan 3b",
+      "group": "larangan",
+      "name": "Larangan parkir",
+      "level": "easy",
+      "idLabel": "Larangan parkir",
+      "enLabel": "No parking",
+      "file": "Indonesia road sign (Prohibitory) 3b.svg"
+    },
+    {
+      "code": "larangan 4b",
+      "group": "larangan",
+      "name": "Larangan belok kiri",
+      "level": "easy",
+      "idLabel": "Larangan belok kiri",
+      "enLabel": "No left turn",
+      "file": "ID Rambu larangan 4b.svg"
+    },
+    {
+      "code": "larangan 4c",
+      "group": "larangan",
+      "name": "Larangan belok kanan",
+      "level": "easy",
+      "idLabel": "Larangan belok kanan",
+      "enLabel": "No right turn",
+      "file": "ID Rambu larangan 4c.svg"
+    },
+    {
+      "code": "larangan 4e",
+      "group": "larangan",
+      "name": "Larangan memutar balik",
+      "level": "easy",
+      "idLabel": "Larangan memutar balik",
+      "enLabel": "No U-turn",
+      "file": "ID Rambu larangan 4e.svg"
+    },
+    {
+      "code": "larangan 5",
+      "group": "larangan",
+      "name": "Larangan membunyikan isyarat suara",
+      "level": "easy",
+      "idLabel": "Larangan membunyikan isyarat suara",
+      "enLabel": "No honking",
+      "file": "ID Rambu larangan 5.svg"
+    },
+    {
+      "code": "larangan 2c1",
+      "group": "larangan",
+      "name": "Larangan masuk bagi pejalan kaki",
+      "level": "easy",
+      "idLabel": "Larangan masuk bagi pejalan kaki",
+      "enLabel": "No pedestrians",
+      "file": "ID Rambu larangan 2c1.svg"
+    },
+    {
+      "code": "larangan 2c3",
+      "group": "larangan",
+      "name": "Larangan masuk bagi sepeda",
+      "level": "easy",
+      "idLabel": "Larangan masuk bagi sepeda",
+      "enLabel": "No bicycles",
+      "file": "ID Rambu larangan 2c3.svg"
+    },
+    {
+      "code": "perintah 6a1",
+      "group": "perintah",
+      "name": "Perintah menggunakan jalur atau lajur lalu lintas khusus sepeda motor",
+      "level": "easy",
+      "idLabel": "Perintah menggunakan jalur atau lajur lalu lintas khusus sepeda motor",
+      "enLabel": "Motorcycles lane",
+      "file": "ID Rambu perintah 6a1.svg"
+    },
+    {
+      "code": "perintah 6a2",
+      "group": "perintah",
+      "name": "Perintah menggunakan jalur atau lajur lalu lintas khusus mobil bus",
+      "level": "easy",
+      "idLabel": "Perintah menggunakan jalur atau lajur lalu lintas khusus mobil bus",
+      "enLabel": "Bus-only lane",
+      "file": "ID Rambu perintah 6a2.svg"
+    },
+    {
+      "code": "larangan 4d",
+      "group": "larangan",
+      "name": "Larangan menyalip kendaraan lain",
+      "level": "hard",
+      "idLabel": "Larangan menyalip kendaraan lain",
+      "enLabel": "No overtaking",
+      "file": "ID Rambu larangan 4d.svg"
+    },
+    {
+      "code": "larangan 4h",
+      "group": "larangan",
+      "name": "Larangan menjalankan kendaraan dengan kecepatan lebih dari yang tertulis",
+      "level": "hard",
+      "idLabel": "Larangan menjalankan kendaraan dengan kecepatan lebih dari yang tertulis",
+      "enLabel": "Maximum speed limit in kilometers per hour (km/h)",
+      "file": "ID Rambu larangan 4h (50).svg"
+    },
+    {
+      "code": "larangan 2b1",
+      "group": "larangan",
+      "name": "Larangan masuk bagi sepeda motor",
+      "level": "hard",
+      "idLabel": "Larangan masuk bagi sepeda motor",
+      "enLabel": "No motorcycles and mopeds",
+      "file": "ID Rambu larangan 2b1.svg"
+    },
+    {
+      "code": "larangan 4f",
+      "group": "larangan",
+      "name": "Larangan memutar balik dan belok kanan",
+      "level": "hard",
+      "idLabel": "Larangan memutar balik dan belok kanan",
+      "enLabel": "No right turn or U-turn",
+      "file": "Indonesia road sign (Prohibitory) 4f.svg"
+    },
+    {
+      "code": "larangan 4g",
+      "group": "larangan",
+      "name": "Larangan mendekati kendaraan di depan dengan jarak tertentu",
+      "level": "hard",
+      "idLabel": "Larangan mendekati kendaraan di depan dengan jarak tertentu",
+      "enLabel": "Minimum distance between cars",
+      "file": "ID Rambu larangan 4g.svg"
+    },
+    {
+      "code": "perintah 4",
+      "group": "perintah",
+      "name": "Kecepatan minimum yang diperintahkan",
+      "level": "hard",
+      "idLabel": "Kecepatan minimum yang diperintahkan, dalam contoh ini 60 km/jam",
+      "enLabel": "Minimum speed limit in kilometres per hour (km/h)",
+      "file": "Rambu perintah 4(20).svg"
+    },
+    {
+      "code": "perintah 3a",
+      "group": "perintah",
+      "name": "Perintah memasuki jalur atau lajur yang ditunjuk",
+      "level": "hard",
+      "idLabel": "Perintah memasuki jalur atau lajur yang ditunjuk",
+      "enLabel": "Keep left",
+      "file": "ID Rambu perintah 3a.svg"
+    },
+    {
+      "code": "perintah 2a",
+      "group": "perintah",
+      "name": "Perintah memilih lurus atau belok kiri",
+      "level": "hard",
+      "idLabel": "Perintah memilih lurus atau belok kiri",
+      "enLabel": "Straight ahead or left turn primited",
+      "file": "ID Rambu perintah  2a.svg"
+    },
+    {
+      "code": "perintah 6a3",
+      "group": "perintah",
+      "name": "Perintah menggunakan jalur atau lajur lalu lintas khusus mobil barang",
+      "level": "hard",
+      "idLabel": "Perintah menggunakan jalur atau lajur lalu lintas khusus mobil barang",
+      "enLabel": "Truck-only lane",
+      "file": "ID Rambu perintah 6a3.svg"
+    },
+    {
+      "code": "perintah 6b7",
+      "group": "perintah",
+      "name": "Perintah menggunakan jalur atau lajur lalu lintas khusus kendaraan tidak bermotor",
+      "level": "hard",
+      "idLabel": "Perintah menggunakan jalur atau lajur lalu lintas khusus kendaraan tidak bermotor",
+      "enLabel": "Non-motorized vehicles only",
+      "file": "ID Rambu perintah 6b7.svg"
+    }
+  ]
+}
