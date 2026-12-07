@@ -17,9 +17,13 @@ PLAN = {
 SOURCES = [dict(source) for source in P.SOURCES.values()]
 
 
-def _options(rng, answer, pool):
+# Sila texts are long sentences: 3 options keep a question on one screen without scrolling.
+SILA_TEXT_OPTIONS = 3
+
+
+def _options(rng, answer, pool, count=4):
     others = [o for o in pool if o != answer]
-    options = rng.sample(others, min(3, len(others))) + [answer]
+    options = rng.sample(others, min(count - 1, len(others))) + [answer]
     rng.shuffle(options)
     return options
 
@@ -32,7 +36,8 @@ def _sila_question(rng, kind, sila, difficulty):
     answer = sila[target]
     return {"difficulty": difficulty,
             "prompt": {"instruction": P.INSTRUCTIONS[kind], "text": show[source]},
-            "answer": answer, "payload": {"options": _options(rng, answer, pools[target])},
+            "answer": answer,
+            "payload": {"options": _options(rng, answer, pools[target], SILA_TEXT_OPTIONS if target == "text" else 4)},
             "explanation": f"{P.capitalize(sila['ordinal'])}, {sila['text']}, dilambangkan dengan {sila['symbol']}."}
 
 

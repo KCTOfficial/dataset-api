@@ -105,10 +105,9 @@
       "answer": "Ketuhanan Yang Maha Esa",
       "payload": {
         "options": [
-          "Keadilan sosial bagi seluruh rakyat Indonesia",
-          "Ketuhanan Yang Maha Esa",
           "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
-          "Persatuan Indonesia"
+          "Ketuhanan Yang Maha Esa",
+          "Keadilan sosial bagi seluruh rakyat Indonesia"
         ]
       },
       "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, dilambangkan dengan bintang."
@@ -123,9 +122,8 @@
       "answer": "Kemanusiaan yang adil dan beradab",
       "payload": {
         "options": [
-          "Persatuan Indonesia",
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
           "Kemanusiaan yang adil dan beradab",
-          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
           "Ketuhanan Yang Maha Esa"
         ]
       },
@@ -141,10 +139,9 @@
       "answer": "Persatuan Indonesia",
       "payload": {
         "options": [
-          "Persatuan Indonesia",
-          "Kemanusiaan yang adil dan beradab",
+          "Ketuhanan Yang Maha Esa",
           "Keadilan sosial bagi seluruh rakyat Indonesia",
-          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+          "Persatuan Indonesia"
         ]
       },
       "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
@@ -159,10 +156,9 @@
       "answer": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
       "payload": {
         "options": [
-          "Persatuan Indonesia",
           "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
           "Keadilan sosial bagi seluruh rakyat Indonesia",
-          "Ketuhanan Yang Maha Esa"
+          "Persatuan Indonesia"
         ]
       },
       "explanation": "Sila keempat, Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, dilambangkan dengan kepala banteng."
@@ -177,10 +173,9 @@
       "answer": "Keadilan sosial bagi seluruh rakyat Indonesia",
       "payload": {
         "options": [
-          "Persatuan Indonesia",
           "Ketuhanan Yang Maha Esa",
           "Keadilan sosial bagi seluruh rakyat Indonesia",
-          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+          "Kemanusiaan yang adil dan beradab"
         ]
       },
       "explanation": "Sila kelima, Keadilan sosial bagi seluruh rakyat Indonesia, dilambangkan dengan padi dan kapas."
@@ -195,10 +190,9 @@
       "answer": "Ketuhanan Yang Maha Esa",
       "payload": {
         "options": [
-          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "Ketuhanan Yang Maha Esa",
           "Persatuan Indonesia",
-          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
-          "Ketuhanan Yang Maha Esa"
+          "Kemanusiaan yang adil dan beradab"
         ]
       },
       "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, dilambangkan dengan bintang."
@@ -213,10 +207,9 @@
       "answer": "Kemanusiaan yang adil dan beradab",
       "payload": {
         "options": [
-          "Persatuan Indonesia",
           "Kemanusiaan yang adil dan beradab",
           "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
-          "Keadilan sosial bagi seluruh rakyat Indonesia"
+          "Ketuhanan Yang Maha Esa"
         ]
       },
       "explanation": "Sila kedua, Kemanusiaan yang adil dan beradab, dilambangkan dengan rantai."
@@ -231,10 +224,9 @@
       "answer": "Persatuan Indonesia",
       "payload": {
         "options": [
-          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
           "Kemanusiaan yang adil dan beradab",
           "Persatuan Indonesia",
-          "Ketuhanan Yang Maha Esa"
+          "Keadilan sosial bagi seluruh rakyat Indonesia"
         ]
       },
       "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
@@ -249,10 +241,9 @@
       "answer": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
       "payload": {
         "options": [
-          "Persatuan Indonesia",
-          "Ketuhanan Yang Maha Esa",
           "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
-          "Keadilan sosial bagi seluruh rakyat Indonesia"
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "Persatuan Indonesia"
         ]
       },
       "explanation": "Sila keempat, Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, dilambangkan dengan kepala banteng."
@@ -267,10 +258,9 @@
       "answer": "Keadilan sosial bagi seluruh rakyat Indonesia",
       "payload": {
         "options": [
-          "Persatuan Indonesia",
           "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
           "Keadilan sosial bagi seluruh rakyat Indonesia",
-          "Kemanusiaan yang adil dan beradab"
+          "Persatuan Indonesia"
         ]
       },
       "explanation": "Sila kelima, Keadilan sosial bagi seluruh rakyat Indonesia, dilambangkan dengan padi dan kapas."
@@ -286,9 +276,9 @@
       "payload": {
         "options": [
           "bersatu kita teguh",
-          "maju terus pantang mundur",
           "berbeda-beda tetapi tetap satu",
-          "gotong royong"
+          "gotong royong",
+          "maju terus pantang mundur"
         ]
       },
       "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu."
@@ -303,10 +293,10 @@
       "answer": "keempat",
       "payload": {
         "options": [
-          "pertama",
-          "ketiga",
           "kedua",
-          "keempat"
+          "ketiga",
+          "keempat",
+          "pertama"
         ]
       },
       "explanation": "Rumusan Pancasila ada di alinea keempat Pembukaan UUD 1945."
@@ -321,9 +311,9 @@
       "answer": "Soekarno",
       "payload": {
         "options": [
-          "Soekarno",
           "Soepomo",
           "Mohammad Hatta",
+          "Soekarno",
           "Mohammad Yamin"
         ]
       },
@@ -339,10 +329,10 @@
       "answer": "Piagam Jakarta",
       "payload": {
         "options": [
-          "Sumpah Pemuda",
-          "Dekret Presiden",
+          "Supersemar",
           "Piagam Jakarta",
-          "Supersemar"
+          "Dekret Presiden",
+          "Sumpah Pemuda"
         ]
       },
       "explanation": "Rumusan 22 Juni 1945 dikenal sebagai Piagam Jakarta."
@@ -357,8 +347,8 @@
       "answer": "Panitia Sembilan",
       "payload": {
         "options": [
-          "KNIP",
           "Panitia Sembilan",
+          "KNIP",
           "PPKI",
           "BPUPKI"
         ]
@@ -375,10 +365,10 @@
       "answer": "PPKI",
       "payload": {
         "options": [
-          "BPUPKI",
-          "Panitia Sembilan",
           "KNIP",
-          "PPKI"
+          "PPKI",
+          "BPUPKI",
+          "Panitia Sembilan"
         ]
       },
       "explanation": "PPKI mengesahkan UUD 1945 pada 18 Agustus 1945."
@@ -393,10 +383,10 @@
       "answer": "29 Mei - 1 Juni 1945",
       "payload": {
         "options": [
-          "18 - 22 Agustus 1945",
-          "16 - 17 Agustus 1945",
           "10 - 17 Juli 1945",
-          "29 Mei - 1 Juni 1945"
+          "16 - 17 Agustus 1945",
+          "29 Mei - 1 Juni 1945",
+          "18 - 22 Agustus 1945"
         ]
       },
       "explanation": "Sidang pertama BPUPKI berlangsung pada 29 Mei sampai 1 Juni 1945."
@@ -411,10 +401,10 @@
       "answer": "18 Agustus 1945",
       "payload": {
         "options": [
-          "1 Juni 1945",
           "18 Agustus 1945",
-          "22 Juni 1945",
-          "17 Agustus 1945"
+          "1 Juni 1945",
+          "17 Agustus 1945",
+          "22 Juni 1945"
         ]
       },
       "explanation": "UUD 1945 ditetapkan pada 18 Agustus 1945."

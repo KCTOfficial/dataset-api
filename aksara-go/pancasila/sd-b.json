@@ -16,7 +16,6 @@
       "payload": {
         "options": [
           "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
-          "Persatuan Indonesia",
           "Keadilan sosial bagi seluruh rakyat Indonesia",
           "Ketuhanan Yang Maha Esa"
         ]
@@ -35,7 +34,6 @@
         "options": [
           "Kemanusiaan yang adil dan beradab",
           "Keadilan sosial bagi seluruh rakyat Indonesia",
-          "Ketuhanan Yang Maha Esa",
           "Persatuan Indonesia"
         ]
       },
@@ -51,10 +49,9 @@
       "answer": "Persatuan Indonesia",
       "payload": {
         "options": [
-          "Kemanusiaan yang adil dan beradab",
           "Ketuhanan Yang Maha Esa",
-          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
-          "Persatuan Indonesia"
+          "Persatuan Indonesia",
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
         ]
       },
       "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
@@ -69,10 +66,9 @@
       "answer": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
       "payload": {
         "options": [
+          "Ketuhanan Yang Maha Esa",
           "Persatuan Indonesia",
-          "Keadilan sosial bagi seluruh rakyat Indonesia",
-          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
-          "Ketuhanan Yang Maha Esa"
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
         ]
       },
       "explanation": "Sila keempat, Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, dilambangkan dengan kepala banteng."
@@ -87,7 +83,6 @@
       "answer": "Keadilan sosial bagi seluruh rakyat Indonesia",
       "payload": {
         "options": [
-          "Persatuan Indonesia",
           "Keadilan sosial bagi seluruh rakyat Indonesia",
           "Kemanusiaan yang adil dan beradab",
           "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
@@ -105,9 +100,9 @@
       "answer": "sila pertama",
       "payload": {
         "options": [
+          "sila kedua",
           "sila pertama",
           "sila keempat",
-          "sila kedua",
           "sila ketiga"
         ]
       },
@@ -123,10 +118,10 @@
       "answer": "sila kedua",
       "payload": {
         "options": [
-          "sila keempat",
+          "sila kelima",
           "sila ketiga",
           "sila kedua",
-          "sila pertama"
+          "sila keempat"
         ]
       },
       "explanation": "Sila kedua, Kemanusiaan yang adil dan beradab, dilambangkan dengan rantai."
@@ -141,10 +136,10 @@
       "answer": "sila ketiga",
       "payload": {
         "options": [
-          "sila keempat",
-          "sila ketiga",
+          "sila kelima",
+          "sila kedua",
           "sila pertama",
-          "sila kelima"
+          "sila ketiga"
         ]
       },
       "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
@@ -160,8 +155,8 @@
       "payload": {
         "options": [
           "sila ketiga",
-          "sila kelima",
           "sila keempat",
+          "sila kedua",
           "sila pertama"
         ]
       },
@@ -177,9 +172,9 @@
       "answer": "sila kelima",
       "payload": {
         "options": [
-          "sila pertama",
           "sila keempat",
           "sila ketiga",
+          "sila kedua",
           "sila kelima"
         ]
       },
@@ -195,10 +190,9 @@
       "answer": "Ketuhanan Yang Maha Esa",
       "payload": {
         "options": [
-          "Keadilan sosial bagi seluruh rakyat Indonesia",
           "Ketuhanan Yang Maha Esa",
-          "Kemanusiaan yang adil dan beradab",
-          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "Kemanusiaan yang adil dan beradab"
         ]
       },
       "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, dilambangkan dengan bintang."
@@ -214,9 +208,8 @@
       "payload": {
         "options": [
           "Kemanusiaan yang adil dan beradab",
-          "Persatuan Indonesia",
           "Ketuhanan Yang Maha Esa",
-          "Keadilan sosial bagi seluruh rakyat Indonesia"
+          "Persatuan Indonesia"
         ]
       },
       "explanation": "Sila kedua, Kemanusiaan yang adil dan beradab, dilambangkan dengan rantai."
@@ -231,10 +224,9 @@
       "answer": "Persatuan Indonesia",
       "payload": {
         "options": [
-          "Persatuan Indonesia",
           "Ketuhanan Yang Maha Esa",
-          "Keadilan sosial bagi seluruh rakyat Indonesia",
-          "Kemanusiaan yang adil dan beradab"
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "Persatuan Indonesia"
         ]
       },
       "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
@@ -249,10 +241,9 @@
       "answer": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
       "payload": {
         "options": [
-          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
           "Keadilan sosial bagi seluruh rakyat Indonesia",
-          "Ketuhanan Yang Maha Esa",
-          "Persatuan Indonesia"
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "Kemanusiaan yang adil dan beradab"
         ]
       },
       "explanation": "Sila keempat, Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, dilambangkan dengan kepala banteng."
@@ -267,10 +258,9 @@
       "answer": "Keadilan sosial bagi seluruh rakyat Indonesia",
       "payload": {
         "options": [
-          "Persatuan Indonesia",
-          "Keadilan sosial bagi seluruh rakyat Indonesia",
           "Kemanusiaan yang adil dan beradab",
-          "Ketuhanan Yang Maha Esa"
+          "Ketuhanan Yang Maha Esa",
+          "Keadilan sosial bagi seluruh rakyat Indonesia"
         ]
       },
       "explanation": "Sila kelima, Keadilan sosial bagi seluruh rakyat Indonesia, dilambangkan dengan padi dan kapas."
@@ -285,10 +275,10 @@
       "answer": "17",
       "payload": {
         "options": [
+          "19",
           "45",
           "17",
-          "8",
-          "19"
+          "8"
         ]
       },
       "explanation": "Sayap Garuda berbulu 17, ekor 8, pangkal ekor 19, dan leher 45."
@@ -303,10 +293,10 @@
       "answer": "8",
       "payload": {
         "options": [
+          "45",
           "17",
           "8",
-          "19",
-          "45"
+          "19"
         ]
       },
       "explanation": "Ekor Garuda berbulu 8, melambangkan bulan Agustus."
@@ -321,10 +311,10 @@
       "answer": "19",
       "payload": {
         "options": [
+          "19",
           "17",
           "8",
-          "45",
-          "19"
+          "45"
         ]
       },
       "explanation": "Pangkal ekor Garuda berbulu 19."
@@ -339,10 +329,10 @@
       "answer": "45",
       "payload": {
         "options": [
-          "8",
+          "45",
           "19",
           "17",
-          "45"
+          "8"
         ]
       },
       "explanation": "Leher Garuda berbulu 45."
@@ -375,10 +365,10 @@
       "answer": "keberanian",
       "payload": {
         "options": [
-          "kesucian",
-          "kesuburan",
           "kedamaian",
-          "keberanian"
+          "keberanian",
+          "kesucian",
+          "kesuburan"
         ]
       },
       "explanation": "Merah melambangkan keberanian, putih melambangkan kesucian."
@@ -393,9 +383,9 @@
       "answer": "kesucian",
       "payload": {
         "options": [
-          "kesuburan",
-          "kesucian",
           "kemakmuran",
+          "kesucian",
+          "kesuburan",
           "keberanian"
         ]
       },
@@ -411,10 +401,10 @@
       "answer": "berbeda-beda tetapi tetap satu",
       "payload": {
         "options": [
-          "maju terus pantang mundur",
+          "bersatu kita teguh",
           "gotong royong",
-          "berbeda-beda tetapi tetap satu",
-          "bersatu kita teguh"
+          "maju terus pantang mundur",
+          "berbeda-beda tetapi tetap satu"
         ]
       },
       "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu."
@@ -429,10 +419,10 @@
       "answer": "17",
       "payload": {
         "options": [
-          "8",
-          "9",
+          "45",
           "17",
-          "45"
+          "9",
+          "8"
         ]
       },
       "explanation": "Rantai sila kedua terdiri dari 17 mata rantai: 9 bulat dan 8 persegi."
@@ -449,8 +439,8 @@
         "options": [
           "17",
           "9",
-          "5",
-          "8"
+          "8",
+          "5"
         ]
       },
       "explanation": "Mata rantai bulat berjumlah 9 dan mata rantai persegi berjumlah 8."
@@ -465,10 +455,10 @@
       "answer": "8",
       "payload": {
         "options": [
-          "8",
-          "9",
           "17",
-          "5"
+          "9",
+          "5",
+          "8"
         ]
       },
       "explanation": "Mata rantai persegi berjumlah 8 dan mata rantai bulat berjumlah 9."
@@ -483,10 +473,10 @@
       "answer": "2/3",
       "payload": {
         "options": [
+          "1/2",
           "3/4",
           "2/3",
-          "1/3",
-          "1/2"
+          "1/3"
         ]
       },
       "explanation": "Lebar bendera Indonesia adalah 2/3 dari panjangnya."
@@ -502,9 +492,9 @@
       "payload": {
         "options": [
           "17 Agustus",
-          "28 Oktober",
           "1 Oktober",
-          "1 Juni"
+          "1 Juni",
+          "28 Oktober"
         ]
       },
       "explanation": "Hari Lahir Pancasila diperingati setiap 1 Juni."

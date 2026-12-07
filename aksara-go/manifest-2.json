@@ -486,7 +486,7 @@
           "segment": "sd-a",
           "jenjang": "SD",
           "questionCount": 20,
-          "sha256": "eb55be326668a9a955154889fb350989d979c19ae05c6332a1afd4127ac2f904",
+          "sha256": "01c876f03463c705198bbdcfba5ac8f33957f7ca979c78ba092af9c70fb10550",
           "status": "draft"
         },
         {
@@ -495,7 +495,7 @@
           "segment": "sd-b",
           "jenjang": "SD",
           "questionCount": 28,
-          "sha256": "8697aec3429effd6bb8df581c6f820c2177e6b77e83e9dc6fd67195b984cf08a",
+          "sha256": "63b8e59dde0db393561332d11f7ba66023c29e23e1369c409b72553e016da283",
           "status": "draft"
         },
         {
@@ -513,7 +513,7 @@
           "segment": "smp",
           "jenjang": "SMP",
           "questionCount": 23,
-          "sha256": "483ea07cf403815ca5a75479685c6fbf5d716e50a77d1ec2bf99068b1c140695",
+          "sha256": "ec303fa42fb2b43eaad7520cb2fb0acd7d497003877ee43e999d49dbb8f7e82f",
           "status": "draft"
         }
       ]
