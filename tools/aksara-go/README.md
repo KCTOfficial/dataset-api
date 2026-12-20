@@ -9,9 +9,11 @@ Run every command from the `dataset-api` repository root, with `python -I` (isol
 | Path | Purpose |
 |---|---|
 | `validate.py` | Validates the whole dataset (format, content rules, recomputed answers, manifest). Exits non-zero on any violation. |
-| `build_manifest.py` | Rebuilds `aksara-go/manifest.json` from the files on disk and each game's `meta.json` review records. |
+| `build_manifest.py` | Rebuilds `aksara-go/manifest.json` and one `manifest-N.json` per higher client level (from each game's `minClient`), from the files on disk and each game's `meta.json` review records. Deletes manifests for levels no game needs. |
 | `generate.py` | Generates or extends procedural game files, append-only. |
 | `golden_test.py` | Hand-verified known answers (terbilang, arithmetic, Roman numerals, Javanese script, ...). `validate.py` runs these first. |
+| `fact_check_report.py` | Writes `facts/FACT-CHECK.md`: every fact-table row with its sources, plus what was excluded and why, for the teacher review. A test fails if the report is stale. |
+| `facts/` | Reviewed fact tables the curated Jelajah Ilmu games are built from (`countries.json`, `flag_lookalikes.json`, `animals.json`, `pancasila.json`, `rambu.json`). The validator re-derives every answer from them. |
 | `lib/` | Shared code: deterministic JSON I/O, ids, catalog, and the computation libraries used by both generators and the validator. |
 | `generators/` | One module per procedural game. |
 | `tests/` | Unit and fixture tests: `python -I -m unittest discover -s tools/aksara-go/tests -t tools/aksara-go` |
@@ -41,6 +43,12 @@ then rebuild the manifest. The file becomes `reviewed`, and it returns to `draft
 ```json
 "review": {"smp": {"sha256": "<sha256 of kata-baku/smp.json>", "date": "2026-11-01", "role": "guru Bahasa Indonesia"}}
 ```
+
+## Client levels and new fields
+
+- `minClient` in the catalog (`lib/catalog.py`) and in `meta.json` says which app version can render a game. `manifest.json` (level 1) lists only `minClient` 1 games. `manifest-2.json` lists everything up to level 2. The validator checks every manifest against the catalog and requires one shared `datasetVersion`.
+- Games with `minClient` 2 or higher must give every question a `prompt.instruction` (at most 80 characters). Curated ones must list their references in `meta.json` `sources` (`title` plus an https `url` or a `citation`). A generator module can expose `SOURCES`, and `generate.py` copies it into `meta.json`.
+- The validator rejects Persian digits (U+06F0-U+06F9) and bidirectional control characters anywhere in the dataset.
 
 ## Generating procedural content
 

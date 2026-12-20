@@ -1,0 +1,18 @@
+{
+  "gameId": "ragam-angka",
+  "title": "Ragam Angka",
+  "description": "Kenali angka Arab dan angka Romawi, lalu ubah dari satu bentuk ke bentuk lain.",
+  "category": "numerasi",
+  "contentKind": "procedural",
+  "interaction": "NUMPAD",
+  "instruction": "Ubah angka ini ke bentuk yang diminta.",
+  "emoji": "٣",
+  "colorToken": "pink",
+  "segments": [
+    "sd-a",
+    "sd-b",
+    "sd-c",
+    "smp"
+  ],
+  "minClient": 2
+}

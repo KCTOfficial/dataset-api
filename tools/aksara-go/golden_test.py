@@ -13,7 +13,7 @@ from fractions import Fraction
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from lib import compare, equation, expr, javanese, roman, sequence, terbilang  # noqa: E402
+from lib import arabic_digits, compare, equation, expr, javanese, roman, sequence, terbilang  # noqa: E402
 
 
 class GoldenTerbilang(unittest.TestCase):
@@ -83,6 +83,32 @@ class GoldenRoman(unittest.TestCase):
     def test_non_standard_rejected(self):
         for bad in ["IIII", "VV", "IC", "XM", "MMMM", "", "iv"]:
             self.assertIsNone(roman.from_roman(bad), bad)
+
+
+class GoldenArabicDigits(unittest.TestCase):
+    # Hand-checked against the Unicode code chart "Arabic" (U+0660 ARABIC-INDIC DIGIT ZERO ... U+0669 NINE).
+    CASES = {0: "٠", 1: "١", 5: "٥", 9: "٩", 10: "١٠", 12: "١٢",
+             20: "٢٠", 305: "٣٠٥", 450: "٤٥٠",
+             1000: "١٠٠٠"}
+
+    def test_cases(self):
+        for n, text in self.CASES.items():
+            self.assertEqual(arabic_digits.to_arabic(n), text, n)
+            self.assertEqual(arabic_digits.from_arabic(text), n, n)
+        self.assertEqual(arabic_digits.to_arabic(305), "٣٠٥")
+
+    def test_round_trip(self):
+        for n in range(0, 1001):
+            self.assertEqual(arabic_digits.from_arabic(arabic_digits.to_arabic(n)), n)
+
+    def test_rejects_non_canonical_and_persian(self):
+        self.assertIsNone(arabic_digits.from_arabic("٠٥"))  # leading zero
+        self.assertIsNone(arabic_digits.from_arabic("۴"))  # Persian four
+        self.assertIsNone(arabic_digits.from_arabic("12"))
+        self.assertIsNone(arabic_digits.from_arabic(""))
+        for n in (-1, True, 1.5):
+            with self.assertRaises(ValueError):
+                arabic_digits.to_arabic(n)
 
 
 class GoldenSequenceCompareEquation(unittest.TestCase):

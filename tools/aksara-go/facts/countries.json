@@ -1,0 +1,1977 @@
+[
+  {
+    "code": "AD",
+    "name": "Andorra",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Andorra"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "AE",
+    "name": "Uni Emirat Arab",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Uni Emirat Arab"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "AF",
+    "name": "Afganistan",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Afganistan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "AG",
+    "name": "Antigua dan Barbuda",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Antigua dan Barbuda"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "AL",
+    "name": "Albania",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Albania"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "AM",
+    "name": "Armenia",
+    "continent": null,
+    "tier": 3,
+    "sourceNames": [
+      "Armenia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Angola"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "continent": "Amerika Selatan",
+    "tier": 1,
+    "sourceNames": [
+      "Argentina"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Austria"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "continent": "Australia dan Oseania",
+    "tier": 1,
+    "sourceNames": [
+      "Australia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaijan",
+    "continent": null,
+    "tier": 3,
+    "sourceNames": [
+      "Azerbaijan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BA",
+    "name": "Bosnia dan Herzegovina",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Bosnia Herzegovina",
+      "Bosnia dan Herzegovina"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BB",
+    "name": "Barbados",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Barbados"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Bangladesh"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BE",
+    "name": "Belgia",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Belgia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Burkina Faso"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Bulgaria"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BH",
+    "name": "Bahrain",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Bahrain"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Burundi"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BJ",
+    "name": "Benin",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Benin"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BN",
+    "name": "Brunei Darussalam",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Brunei",
+      "Brunei Darussalam"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BO",
+    "name": "Bolivia",
+    "continent": "Amerika Selatan",
+    "tier": 3,
+    "sourceNames": [
+      "Bolivia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BR",
+    "name": "Brasil",
+    "continent": "Amerika Selatan",
+    "tier": 1,
+    "sourceNames": [
+      "Brasil"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BS",
+    "name": "Bahama",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Bahama",
+      "Bahamas"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BT",
+    "name": "Bhutan",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Bhutan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Botswana"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BY",
+    "name": "Belarus",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Belarus"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Belize"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CA",
+    "name": "Kanada",
+    "continent": "Amerika Utara",
+    "tier": 1,
+    "sourceNames": [
+      "Kanada"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CD",
+    "name": "Republik Demokratik Kongo",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Republik Demokratik Kongo"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CF",
+    "name": "Republik Afrika Tengah",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Afrika Tengah",
+      "Republik Afrika Tengah"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CG",
+    "name": "Republik Kongo",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Kongo",
+      "Republik Kongo"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CH",
+    "name": "Swiss",
+    "continent": "Eropa",
+    "tier": 1,
+    "sourceNames": [
+      "Swiss"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CI",
+    "name": "Pantai Gading",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Pantai Gading"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CL",
+    "name": "Chili",
+    "continent": "Amerika Selatan",
+    "tier": 2,
+    "sourceNames": [
+      "Chili"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CM",
+    "name": "Kamerun",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Kamerun"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CN",
+    "name": "Tiongkok",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "RRC",
+      "Tiongkok"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CO",
+    "name": "Kolombia",
+    "continent": "Amerika Selatan",
+    "tier": 2,
+    "sourceNames": [
+      "Kolombia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CR",
+    "name": "Kosta Rika",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Kosta Rika"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CU",
+    "name": "Kuba",
+    "continent": "Amerika Utara",
+    "tier": 2,
+    "sourceNames": [
+      "Kuba"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CV",
+    "name": "Tanjung Verde",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Tanjung Verde"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CY",
+    "name": "Siprus",
+    "continent": null,
+    "tier": 3,
+    "sourceNames": [
+      "Siprus"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "CZ",
+    "name": "Ceko",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Ceko"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "DE",
+    "name": "Jerman",
+    "continent": "Eropa",
+    "tier": 1,
+    "sourceNames": [
+      "Jerman"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "DJ",
+    "name": "Jibuti",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Djibouti",
+      "Jibuti"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Denmark"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "DM",
+    "name": "Dominika",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Dominika"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "DO",
+    "name": "Republik Dominika",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Republik Dominika"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "DZ",
+    "name": "Aljazair",
+    "continent": "Afrika",
+    "tier": 2,
+    "sourceNames": [
+      "Aljazair"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "EC",
+    "name": "Ekuador",
+    "continent": "Amerika Selatan",
+    "tier": 3,
+    "sourceNames": [
+      "Ekuador"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Estonia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "EG",
+    "name": "Mesir",
+    "continent": null,
+    "tier": 1,
+    "sourceNames": [
+      "Mesir"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "ER",
+    "name": "Eritrea",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Eritrea"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "ES",
+    "name": "Spanyol",
+    "continent": "Eropa",
+    "tier": 1,
+    "sourceNames": [
+      "Spanyol"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "ET",
+    "name": "Etiopia",
+    "continent": "Afrika",
+    "tier": 2,
+    "sourceNames": [
+      "Ethiopia",
+      "Etiopia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "FI",
+    "name": "Finlandia",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Finlandia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji",
+    "continent": "Australia dan Oseania",
+    "tier": 2,
+    "sourceNames": [
+      "Fiji"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "FM",
+    "name": "Mikronesia",
+    "continent": "Australia dan Oseania",
+    "tier": 3,
+    "sourceNames": [
+      "Federasi Mikronesia",
+      "Mikronesia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "FR",
+    "name": "Prancis",
+    "continent": "Eropa",
+    "tier": 1,
+    "sourceNames": [
+      "Prancis"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Gabon"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GB",
+    "name": "Britania Raya",
+    "continent": "Eropa",
+    "tier": 1,
+    "sourceNames": [
+      "Britania Raya"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GD",
+    "name": "Grenada",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Grenada"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "continent": null,
+    "tier": 3,
+    "sourceNames": [
+      "Georgia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "continent": "Afrika",
+    "tier": 2,
+    "sourceNames": [
+      "Ghana"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GM",
+    "name": "Gambia",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Gambia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GN",
+    "name": "Guinea",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Guinea"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GQ",
+    "name": "Guinea Khatulistiwa",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Guinea Khatulistiwa"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GR",
+    "name": "Yunani",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Yunani"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Guatemala"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GW",
+    "name": "Guinea-Bissau",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Guinea Bissau",
+      "Guinea-Bissau"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "continent": "Amerika Selatan",
+    "tier": 3,
+    "sourceNames": [
+      "Guyana"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Honduras"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "HR",
+    "name": "Kroasia",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Kroasia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "HT",
+    "name": "Haiti",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Haiti"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "HU",
+    "name": "Hungaria",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Hungaria"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Indonesia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "IE",
+    "name": "Irlandia",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Irlandia",
+      "Republik Irlandia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "IL",
+    "name": "Israel",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Israel"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "India"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "IQ",
+    "name": "Irak",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Irak"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Iran"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "IS",
+    "name": "Islandia",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Islandia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "IT",
+    "name": "Italia",
+    "continent": "Eropa",
+    "tier": 1,
+    "sourceNames": [
+      "Italia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "JM",
+    "name": "Jamaika",
+    "continent": "Amerika Utara",
+    "tier": 2,
+    "sourceNames": [
+      "Jamaika"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "JO",
+    "name": "Yordania",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Yordania"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "JP",
+    "name": "Jepang",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Jepang"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "continent": "Afrika",
+    "tier": 2,
+    "sourceNames": [
+      "Kenya"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "KG",
+    "name": "Kirgizstan",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Kirgizstan",
+      "Kirgiztan",
+      "Kyrgyzstan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "KH",
+    "name": "Kamboja",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Kamboja"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "continent": "Australia dan Oseania",
+    "tier": 3,
+    "sourceNames": [
+      "Kiribati"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "KM",
+    "name": "Komoro",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Komoro"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "KN",
+    "name": "Saint Kitts dan Nevis",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Saint Kitts and Nevis",
+      "Saint Kitts dan Nevis"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "KP",
+    "name": "Korea Utara",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Korea Utara"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "KR",
+    "name": "Korea Selatan",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Korea Selatan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "KW",
+    "name": "Kuwait",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Kuwait"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "continent": null,
+    "tier": 3,
+    "sourceNames": [
+      "Kazakhstan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Laos"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LB",
+    "name": "Lebanon",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Lebanon"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LC",
+    "name": "Saint Lucia",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Saint Lucia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Liechtenstein"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Sri Lanka"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LR",
+    "name": "Liberia",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Liberia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Lesotho"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LT",
+    "name": "Lituania",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Lituania"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LU",
+    "name": "Luksemburg",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Luksemburg"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Latvia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "LY",
+    "name": "Libya",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Libya"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MA",
+    "name": "Maroko",
+    "continent": "Afrika",
+    "tier": 2,
+    "sourceNames": [
+      "Maroko"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MC",
+    "name": "Monako",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Monako"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MD",
+    "name": "Moldova",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Moldova",
+      "Republik Moldova"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "ME",
+    "name": "Montenegro",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Montenegro"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MG",
+    "name": "Madagaskar",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Madagaskar"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MH",
+    "name": "Kepulauan Marshall",
+    "continent": "Australia dan Oseania",
+    "tier": 3,
+    "sourceNames": [
+      "Kepulauan Marshall"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MK",
+    "name": "Makedonia Utara",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Makedonia",
+      "Makedonia Utara",
+      "Republik Makedonia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Mali"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Myanmar"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MN",
+    "name": "Mongolia",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Mongolia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MR",
+    "name": "Mauritania",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Mauritania"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Malta"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MU",
+    "name": "Mauritius",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Mauritius"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MV",
+    "name": "Maladewa",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Maladewa"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Malawi"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MX",
+    "name": "Meksiko",
+    "continent": "Amerika Utara",
+    "tier": 1,
+    "sourceNames": [
+      "Meksiko",
+      "Mexico"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Malaysia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambik",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Mozambik"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "NA",
+    "name": "Namibia",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Namibia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "NE",
+    "name": "Niger",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Niger"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "continent": "Afrika",
+    "tier": 2,
+    "sourceNames": [
+      "Nigeria"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "NI",
+    "name": "Nikaragua",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Nikaragua"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "NL",
+    "name": "Belanda",
+    "continent": "Eropa",
+    "tier": 1,
+    "sourceNames": [
+      "Belanda",
+      "Kerajaan Belanda"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "NO",
+    "name": "Norwegia",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Norwegia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "NP",
+    "name": "Nepal",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Nepal"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "continent": "Australia dan Oseania",
+    "tier": 3,
+    "sourceNames": [
+      "Nauru"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "NZ",
+    "name": "Selandia Baru",
+    "continent": "Australia dan Oseania",
+    "tier": 1,
+    "sourceNames": [
+      "Selandia Baru"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Oman"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Panama"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "continent": "Amerika Selatan",
+    "tier": 2,
+    "sourceNames": [
+      "Peru"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "PG",
+    "name": "Papua Nugini",
+    "continent": "Australia dan Oseania",
+    "tier": 2,
+    "sourceNames": [
+      "Papua Nugini"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "PH",
+    "name": "Filipina",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Filipina"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Pakistan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "PL",
+    "name": "Polandia",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Polandia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "PS",
+    "name": "Palestina",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Palestina"
+    ],
+    "un": "observer"
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Portugal"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "PW",
+    "name": "Palau",
+    "continent": "Australia dan Oseania",
+    "tier": 3,
+    "sourceNames": [
+      "Palau"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "continent": "Amerika Selatan",
+    "tier": 3,
+    "sourceNames": [
+      "Paraguay"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "QA",
+    "name": "Qatar",
+    "continent": "Asia",
+    "tier": 2,
+    "sourceNames": [
+      "Qatar"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "RO",
+    "name": "Rumania",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Romania",
+      "Rumania"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "RS",
+    "name": "Serbia",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Serbia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "RU",
+    "name": "Rusia",
+    "continent": null,
+    "tier": 1,
+    "sourceNames": [
+      "Federasi Rusia",
+      "Rusia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "RW",
+    "name": "Rwanda",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Rwanda"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SA",
+    "name": "Arab Saudi",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Arab Saudi"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SB",
+    "name": "Kepulauan Solomon",
+    "continent": "Australia dan Oseania",
+    "tier": 3,
+    "sourceNames": [
+      "Kepulauan Solomon"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Seychelles"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SD",
+    "name": "Sudan",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Sudan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SE",
+    "name": "Swedia",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Swedia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SG",
+    "name": "Singapura",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Singapura"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Slovenia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SK",
+    "name": "Slowakia",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "Slowakia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Sierra Leone"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SM",
+    "name": "San Marino",
+    "continent": "Eropa",
+    "tier": 3,
+    "sourceNames": [
+      "San Marino"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SN",
+    "name": "Senegal",
+    "continent": "Afrika",
+    "tier": 2,
+    "sourceNames": [
+      "Senegal"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SO",
+    "name": "Somalia",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Somalia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SR",
+    "name": "Suriname",
+    "continent": "Amerika Selatan",
+    "tier": 3,
+    "sourceNames": [
+      "Suriname"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SS",
+    "name": "Sudan Selatan",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Sudan Selatan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "ST",
+    "name": "Sao Tome dan Principe",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Sao Tome dan Principe"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SV",
+    "name": "El Salvador",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "El Salvador"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SY",
+    "name": "Suriah",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Republik Arab Suriah",
+      "Suriah"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "SZ",
+    "name": "Eswatini",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Eswatini"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TD",
+    "name": "Chad",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Chad"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Togo"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Thailand"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TJ",
+    "name": "Tajikistan",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Tajikistan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TL",
+    "name": "Timor Leste",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Timor Leste",
+      "Timor-Leste"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TM",
+    "name": "Turkmenistan",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Turkmenistan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TN",
+    "name": "Tunisia",
+    "continent": "Afrika",
+    "tier": 2,
+    "sourceNames": [
+      "Tunisia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "continent": "Australia dan Oseania",
+    "tier": 3,
+    "sourceNames": [
+      "Tonga"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TR",
+    "name": "Turki",
+    "continent": null,
+    "tier": 1,
+    "sourceNames": [
+      "Turki"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TT",
+    "name": "Trinidad dan Tobago",
+    "continent": null,
+    "tier": 3,
+    "sourceNames": [
+      "Trinidad dan Tobago"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "continent": "Australia dan Oseania",
+    "tier": 3,
+    "sourceNames": [
+      "Tuvalu"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "TZ",
+    "name": "Tanzania",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Republik Bersatu Tanzania",
+      "Tanzania"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "UA",
+    "name": "Ukraina",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Ukraina"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Uganda"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "US",
+    "name": "Amerika Serikat",
+    "continent": "Amerika Utara",
+    "tier": 1,
+    "sourceNames": [
+      "Amerika Serikat"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "continent": "Amerika Selatan",
+    "tier": 2,
+    "sourceNames": [
+      "Uruguay"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "UZ",
+    "name": "Uzbekistan",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Uzbekistan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "VA",
+    "name": "Vatikan",
+    "continent": "Eropa",
+    "tier": 2,
+    "sourceNames": [
+      "Vatikan"
+    ],
+    "un": "observer"
+  },
+  {
+    "code": "VC",
+    "name": "Saint Vincent dan Grenadines",
+    "continent": "Amerika Utara",
+    "tier": 3,
+    "sourceNames": [
+      "Saint Vincent and the Grenadines",
+      "Saint Vincent dan Grenadines"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "continent": "Amerika Selatan",
+    "tier": 2,
+    "sourceNames": [
+      "Venezuela"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "continent": "Asia",
+    "tier": 1,
+    "sourceNames": [
+      "Vietnam"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "continent": "Australia dan Oseania",
+    "tier": 3,
+    "sourceNames": [
+      "Vanuatu"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "continent": "Australia dan Oseania",
+    "tier": 3,
+    "sourceNames": [
+      "Samoa"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "YE",
+    "name": "Yaman",
+    "continent": "Asia",
+    "tier": 3,
+    "sourceNames": [
+      "Yaman"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "ZA",
+    "name": "Afrika Selatan",
+    "continent": "Afrika",
+    "tier": 1,
+    "sourceNames": [
+      "Afrika Selatan"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "ZM",
+    "name": "Zambia",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Zambia"
+    ],
+    "un": "member"
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabwe",
+    "continent": "Afrika",
+    "tier": 3,
+    "sourceNames": [
+      "Zimbabwe"
+    ],
+    "un": "member"
+  }
+]

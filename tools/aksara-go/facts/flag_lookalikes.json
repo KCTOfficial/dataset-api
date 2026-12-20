@@ -1,0 +1,26 @@
+{
+  "note": "Groups of flags that look alike (same colors and layout, mirrored, or only an emblem apart). Two members of one group never appear in the same question. Over-grouping is harmless: it only narrows the distractor pool.",
+  "groups": [
+    ["ID", "MC", "PL", "SG"],
+    ["TD", "RO", "AD", "MD"],
+    ["IE", "CI", "IT"],
+    ["NL", "LU", "PY", "HR"],
+    ["AU", "NZ"],
+    ["SI", "SK", "RU", "RS"],
+    ["CO", "EC", "VE"],
+    ["ML", "SN", "GN", "CM"],
+    ["NO", "IS", "DK", "SE", "FI"],
+    ["AR", "HN", "NI", "SV", "UY"],
+    ["QA", "BH"],
+    ["AT", "LV"],
+    ["YE", "EG", "SY", "IQ"],
+    ["JO", "PS", "SD", "KW", "AE"],
+    ["GH", "BO", "LT", "ET"],
+    ["US", "LR", "MY"],
+    ["DE", "BE"],
+    ["HU", "BG", "IR", "TJ", "IT"],
+    ["JP", "BD", "PW"],
+    ["CN", "VN"],
+    ["NE", "IN"]
+  ]
+}

@@ -8,6 +8,36 @@ ALLOWED_QUESTION_KEYS = set(jsonio.QUESTION_KEYS)
 ALLOWED_PROMPT_KEYS = set(jsonio.PROMPT_KEYS)
 
 
+INSTRUCTION_MAX = 80
+PERSIAN_DIGITS = {chr(c) for c in range(0x06F0, 0x06FA)}
+BIDI_CONTROLS = {chr(c) for c in (0x061C, 0x200E, 0x200F, *range(0x202A, 0x202F), *range(0x2066, 0x206A))}
+
+
+def strings_in(value):
+    """Every string inside a JSON value (keys excluded)."""
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for v in value.values():
+            yield from strings_in(v)
+    elif isinstance(value, list):
+        for v in value:
+            yield from strings_in(v)
+
+
+def forbidden_char_errors(value):
+    """Persian digits (use U+0660-U+0669) and bidi control characters are never allowed."""
+    errors = []
+    text = "".join(strings_in(value))
+    persian = sorted({f"U+{ord(c):04X}" for c in text if c in PERSIAN_DIGITS})
+    bidi = sorted({f"U+{ord(c):04X}" for c in text if c in BIDI_CONTROLS})
+    if persian:
+        errors.append(f"Persian digits {persian} are not allowed; use Arabic digits U+0660-U+0669")
+    if bidi:
+        errors.append(f"bidirectional control characters {bidi} are not allowed")
+    return errors
+
+
 def is_int(v):
     return isinstance(v, int) and not isinstance(v, bool)
 
@@ -46,7 +76,7 @@ def check_file_envelope(data, game_id, segment):
     return errors
 
 
-def check_question_envelope(q, game_id, segment, file_interaction):
+def check_question_envelope(q, game_id, segment, file_interaction, require_instruction=False):
     """Envelope errors for one question (messages only)."""
     if not isinstance(q, dict):
         return ["question must be a JSON object"]
@@ -65,8 +95,20 @@ def check_question_envelope(q, game_id, segment, file_interaction):
     prompt = q.get("prompt")
     if not isinstance(prompt, dict) or not is_text(prompt.get("text")):
         errors.append("prompt must be an object with a non-empty 'text'")
-    elif set(prompt) - ALLOWED_PROMPT_KEYS:
-        errors.append(f"unknown prompt keys {sorted(set(prompt) - ALLOWED_PROMPT_KEYS)}")
+    else:
+        if set(prompt) - ALLOWED_PROMPT_KEYS:
+            errors.append(f"unknown prompt keys {sorted(set(prompt) - ALLOWED_PROMPT_KEYS)}")
+        instruction = prompt.get("instruction")
+        if instruction is None:
+            if require_instruction:
+                errors.append("prompt.instruction is required for this game")
+        elif not is_text(instruction):
+            errors.append("prompt.instruction must be a non-empty string")
+        elif len(instruction) > INSTRUCTION_MAX:
+            errors.append(f"prompt.instruction must be at most {INSTRUCTION_MAX} characters, has {len(instruction)}")
+        if "emoji" in prompt and not is_text(prompt["emoji"]):
+            errors.append("prompt.emoji must be a non-empty string")
+    errors += forbidden_char_errors(q)
     if "answer" not in q:
         errors.append("missing answer")
     elif not (is_int(q["answer"]) or is_text(q["answer"])):

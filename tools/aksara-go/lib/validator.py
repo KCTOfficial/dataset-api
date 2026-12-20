@@ -10,7 +10,8 @@ import re
 
 from lib import catalog, games, jsonio, manifest, rules
 
-ROOT_FILES = {"manifest.json", "README.md"}
+ROOT_FILES = {"README.md"}
+SOURCE_KEYS = {"title", "url", "citation"}
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 REVIEW_KEYS = {"sha256", "date", "role"}
 
@@ -82,6 +83,13 @@ def _check_meta(meta, game_id, files_present, report, rel, check_catalog):
             report.add(rel, None, f"meta.segments lists {missing} but those files are missing")
         if unlisted:
             report.add(rel, None, f"segment files {unlisted} exist but are not listed in meta.segments")
+    if "minClient" in meta:
+        value = meta["minClient"]
+        if not rules.is_int(value) or value < 1:
+            report.add(rel, None, f"meta.minClient must be an integer >= 1, got {value!r}")
+    _check_sources(meta, report, rel)
+    for message in rules.forbidden_char_errors(meta):
+        report.add(rel, None, message)
     review = meta.get("review")
     if review is not None:
         if meta.get("contentKind") != "curated":
@@ -110,7 +118,36 @@ def _check_meta(meta, game_id, files_present, report, rel, check_catalog):
         for key in ("category", "contentKind", "interaction", "segments"):
             if meta.get(key) != spec[key]:
                 report.add(rel, None, f"meta.{key} {meta.get(key)!r} differs from the catalog ({spec[key]!r})")
+        if manifest.min_client(meta) != spec["minClient"]:
+            report.add(rel, None, f"meta.minClient {meta.get('minClient', 1)!r} differs from the catalog "
+                                  f"({spec['minClient']!r})")
     return meta
+
+
+def _check_sources(meta, report, rel):
+    sources = meta.get("sources")
+    needs = meta.get("contentKind") == "curated" and manifest.min_client(meta) >= 2
+    if sources is None:
+        if needs:
+            report.add(rel, None, "meta.sources is required for curated games with minClient >= 2")
+        return
+    if not isinstance(sources, list) or not sources:
+        report.add(rel, None, "meta.sources must be a non-empty array")
+        return
+    for i, entry in enumerate(sources):
+        where = f"meta.sources[{i}]"
+        if not isinstance(entry, dict) or set(entry) - SOURCE_KEYS:
+            report.add(rel, None, f"{where} must be an object with title and url or citation")
+            continue
+        if not rules.is_text(entry.get("title")):
+            report.add(rel, None, f"{where}.title must be a non-empty string")
+        has_url, has_citation = "url" in entry, "citation" in entry
+        if has_url == has_citation:
+            report.add(rel, None, f"{where} needs exactly one of url or citation")
+        elif has_url and not (isinstance(entry["url"], str) and re.match(r"^https://[^\s]+$", entry["url"])):
+            report.add(rel, None, f"{where}.url must be an https URL")
+        elif has_citation and not rules.is_text(entry["citation"]):
+            report.add(rel, None, f"{where}.citation must be a non-empty string")
 
 
 def _normalized_key(q):
@@ -118,7 +155,7 @@ def _normalized_key(q):
     return " ".join(str(text).casefold().split()), json.dumps(q.get("answer"), ensure_ascii=False)
 
 
-def _check_questions(data, game_id, segment, rel, report):
+def _check_questions(data, game_id, segment, rel, report, require_instruction=False):
     file_interaction = data.get("interaction")
     questions = data.get("questions") if isinstance(data.get("questions"), list) else []
     check = games.QUESTION_CHECKS.get(game_id)
@@ -126,7 +163,7 @@ def _check_questions(data, game_id, segment, rel, report):
     difficulties = []
     for q in questions:
         qid = q.get("id") if isinstance(q, dict) else None
-        errors = rules.check_question_envelope(q, game_id, segment, file_interaction)
+        errors = rules.check_question_envelope(q, game_id, segment, file_interaction, require_instruction)
         if not errors and check:
             errors = check(q, segment)
         for message in errors:
@@ -172,21 +209,39 @@ def _check_counts(root_counts, metas, report):
                                f"has {count} questions; curated files need at least {catalog.CURATED_MIN_PER_FILE}")
 
 
-def _check_manifest(root, invalid_paths, report):
-    rel = "manifest.json"
+def _check_manifests(root, invalid_paths, report, check_catalog):
+    versions = {}
+    for level in range(1, manifest.max_level(root) + 1):
+        actual = _check_manifest(root, invalid_paths, report, level)
+        if isinstance(actual, dict):
+            versions[level] = actual.get("datasetVersion")
+            listed = {g.get("gameId") for g in actual.get("games", []) if isinstance(g, dict)}
+            if check_catalog:
+                rel = manifest.manifest_name(level)
+                for game_id in sorted(catalog.games_for_client(level) - listed):
+                    report.add(rel, None, f"catalog game {game_id} (minClient <= {level}) is not listed")
+                for game_id in sorted(listed - catalog.games_for_client(level)):
+                    report.add(rel, None, f"lists {game_id}, which needs a client level above {level}")
+    if len(set(versions.values())) > 1:
+        report.add("manifest.json", None, f"all manifests must share one datasetVersion, found "
+                                          f"{dict(sorted(versions.items()))}")
+
+
+def _check_manifest(root, invalid_paths, report, level=1):
+    rel = manifest.manifest_name(level)
     path = os.path.join(root, rel)
     if not os.path.exists(path):
-        report.add(rel, None, "manifest.json is missing (run build_manifest.py)")
-        return
+        report.add(rel, None, f"{rel} is missing (run build_manifest.py)")
+        return None
     actual = _load(path, rel, report, lambda obj: obj)
     if actual is None:
-        return
+        return None
     version = actual.get("datasetVersion") if isinstance(actual, dict) else None
     if not isinstance(version, str) or not manifest.SEMVER.match(version):
         report.add(rel, None, "datasetVersion must be a semantic version like 1.0.0")
-    expected = manifest.build(root, invalid_paths, version=version)
+    expected = manifest.build(root, invalid_paths, version=version, level=level)
     if actual == expected:
-        return
+        return actual
     actual_files = {f.get("path"): f for g in actual.get("games", []) for f in g.get("files", [])
                     if isinstance(f, dict)} if isinstance(actual, dict) else {}
     expected_files = {f["path"]: f for g in expected["games"] for f in g["files"]}
@@ -202,6 +257,7 @@ def _check_manifest(root, invalid_paths, report):
                                       f"the file ({expected_files[p][key]}); rebuild the manifest")
     if not any(m[0] == rel for m in report.violations):
         report.add(rel, None, "manifest differs from the files on disk; rebuild the manifest")
+    return actual
 
 
 def validate(root, check_catalog=True, check_manifest=True, check_counts=True):
@@ -209,8 +265,12 @@ def validate(root, check_catalog=True, check_manifest=True, check_counts=True):
     if not os.path.isdir(root):
         report.add(root, None, "dataset root does not exist")
         return report
+    top = manifest.max_level(root)
     for name in sorted(os.listdir(root)):
-        if os.path.isfile(os.path.join(root, name)) and name not in ROOT_FILES:
+        if not os.path.isfile(os.path.join(root, name)) or name in ROOT_FILES:
+            continue
+        match = manifest.MANIFEST_NAME.match(name)
+        if not match or (match.group(1) and int(match.group(1)) > top):
             report.add(name, None, "unexpected file at the dataset root")
     game_ids = manifest.game_folders(root)
     metas = {}
@@ -241,7 +301,8 @@ def validate(root, check_catalog=True, check_manifest=True, check_counts=True):
                 report.add(rel, qid, message)
             if meta.get("interaction") and data.get("interaction") != meta.get("interaction"):
                 report.add(rel, None, f"file interaction {data.get('interaction')!r} differs from meta.json")
-            questions = _check_questions(data, game_id, segment, rel, report)
+            questions = _check_questions(data, game_id, segment, rel, report,
+                                         require_instruction=manifest.min_client(meta) >= 2)
             report.counts[game_id][segment] = len(questions)
             for q in questions:
                 if not isinstance(q, dict) or not isinstance(q.get("id"), str):
@@ -265,5 +326,5 @@ def validate(root, check_catalog=True, check_manifest=True, check_counts=True):
         report.add(path, qid, message)
     if check_manifest:
         invalid = {path for path, _, _ in report.violations}
-        _check_manifest(root, invalid, report)
+        _check_manifests(root, invalid, report, check_catalog)
     return report

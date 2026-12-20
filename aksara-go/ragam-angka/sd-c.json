@@ -1,0 +1,1996 @@
+{
+  "schemaVersion": 1,
+  "gameId": "ragam-angka",
+  "segment": "sd-c",
+  "jenjang": "SD",
+  "interaction": "NUMPAD",
+  "questions": [
+    {
+      "id": "ragam-angka.sd-c.0001",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٤٩٧"
+      },
+      "answer": 497,
+      "explanation": "٤٩٧ dibaca 497: ٤ = 4, ٩ = 9, ٧ = 7."
+    },
+    {
+      "id": "ragam-angka.sd-c.0006",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٢٧٥"
+      },
+      "answer": 275,
+      "explanation": "٢٧٥ dibaca 275: ٢ = 2, ٧ = 7, ٥ = 5."
+    },
+    {
+      "id": "ragam-angka.sd-c.0011",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٢١٢"
+      },
+      "answer": 212,
+      "explanation": "٢١٢ dibaca 212: ٢ = 2, ١ = 1, ٢ = 2."
+    },
+    {
+      "id": "ragam-angka.sd-c.0016",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "١٩٩"
+      },
+      "answer": 199,
+      "explanation": "١٩٩ dibaca 199: ١ = 1, ٩ = 9, ٩ = 9."
+    },
+    {
+      "id": "ragam-angka.sd-c.0021",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٤٤"
+      },
+      "answer": 44,
+      "explanation": "٤٤ dibaca 44: ٤ = 4, ٤ = 4."
+    },
+    {
+      "id": "ragam-angka.sd-c.0026",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٦٧٨"
+      },
+      "answer": 678,
+      "explanation": "٦٧٨ dibaca 678: ٦ = 6, ٧ = 7, ٨ = 8."
+    },
+    {
+      "id": "ragam-angka.sd-c.0031",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٩٠١"
+      },
+      "answer": 901,
+      "explanation": "٩٠١ dibaca 901: ٩ = 9, ٠ = 0, ١ = 1."
+    },
+    {
+      "id": "ragam-angka.sd-c.0036",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٤٦٦"
+      },
+      "answer": 466,
+      "explanation": "٤٦٦ dibaca 466: ٤ = 4, ٦ = 6, ٦ = 6."
+    },
+    {
+      "id": "ragam-angka.sd-c.0041",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٢٦٠"
+      },
+      "answer": 260,
+      "explanation": "٢٦٠ dibaca 260: ٢ = 2, ٦ = 6, ٠ = 0."
+    },
+    {
+      "id": "ragam-angka.sd-c.0046",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٩٢٨"
+      },
+      "answer": 928,
+      "explanation": "٩٢٨ dibaca 928: ٩ = 9, ٢ = 2, ٨ = 8."
+    },
+    {
+      "id": "ragam-angka.sd-c.0051",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٥٩"
+      },
+      "answer": 59,
+      "explanation": "٥٩ dibaca 59: ٥ = 5, ٩ = 9."
+    },
+    {
+      "id": "ragam-angka.sd-c.0056",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٧٧٦"
+      },
+      "answer": 776,
+      "explanation": "٧٧٦ dibaca 776: ٧ = 7, ٧ = 7, ٦ = 6."
+    },
+    {
+      "id": "ragam-angka.sd-c.0061",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "١٢٩"
+      },
+      "answer": 129,
+      "explanation": "١٢٩ dibaca 129: ١ = 1, ٢ = 2, ٩ = 9."
+    },
+    {
+      "id": "ragam-angka.sd-c.0065",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٣٠"
+      },
+      "answer": 30,
+      "explanation": "٣٠ dibaca 30: ٣ = 3, ٠ = 0."
+    },
+    {
+      "id": "ragam-angka.sd-c.0070",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "١٥"
+      },
+      "answer": 15,
+      "explanation": "١٥ dibaca 15: ١ = 1, ٥ = 5."
+    },
+    {
+      "id": "ragam-angka.sd-c.0075",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٦٠٤"
+      },
+      "answer": 604,
+      "explanation": "٦٠٤ dibaca 604: ٦ = 6, ٠ = 0, ٤ = 4."
+    },
+    {
+      "id": "ragam-angka.sd-c.0080",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٢٤٦"
+      },
+      "answer": 246,
+      "explanation": "٢٤٦ dibaca 246: ٢ = 2, ٤ = 4, ٦ = 6."
+    },
+    {
+      "id": "ragam-angka.sd-c.0085",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٦٠٥"
+      },
+      "answer": 605,
+      "explanation": "٦٠٥ dibaca 605: ٦ = 6, ٠ = 0, ٥ = 5."
+    },
+    {
+      "id": "ragam-angka.sd-c.0090",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٦٥١"
+      },
+      "answer": 651,
+      "explanation": "٦٥١ dibaca 651: ٦ = 6, ٥ = 5, ١ = 1."
+    },
+    {
+      "id": "ragam-angka.sd-c.0095",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٥١٨"
+      },
+      "answer": 518,
+      "explanation": "٥١٨ dibaca 518: ٥ = 5, ١ = 1, ٨ = 8."
+    },
+    {
+      "id": "ragam-angka.sd-c.0100",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٤٨٧"
+      },
+      "answer": 487,
+      "explanation": "٤٨٧ dibaca 487: ٤ = 4, ٨ = 8, ٧ = 7."
+    },
+    {
+      "id": "ragam-angka.sd-c.0104",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "١٠"
+      },
+      "answer": 10,
+      "explanation": "١٠ dibaca 10: ١ = 1, ٠ = 0."
+    },
+    {
+      "id": "ragam-angka.sd-c.0109",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "١٥٥"
+      },
+      "answer": 155,
+      "explanation": "١٥٥ dibaca 155: ١ = 1, ٥ = 5, ٥ = 5."
+    },
+    {
+      "id": "ragam-angka.sd-c.0114",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٤٢٦"
+      },
+      "answer": 426,
+      "explanation": "٤٢٦ dibaca 426: ٤ = 4, ٢ = 2, ٦ = 6."
+    },
+    {
+      "id": "ragam-angka.sd-c.0119",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Angka Arab ini sama dengan angka berapa? Ketik angkanya.",
+        "text": "٣٣٨"
+      },
+      "answer": 338,
+      "explanation": "٣٣٨ dibaca 338: ٣ = 3, ٣ = 3, ٨ = 8."
+    },
+    {
+      "id": "ragam-angka.sd-c.0002",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "11"
+      },
+      "answer": "١١",
+      "payload": {
+        "options": [
+          "١٢",
+          "١١",
+          "٩",
+          "١٠"
+        ]
+      },
+      "explanation": "١١ dibaca 11: ١ = 1, ١ = 1."
+    },
+    {
+      "id": "ragam-angka.sd-c.0007",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "428"
+      },
+      "answer": "٤٢٨",
+      "payload": {
+        "options": [
+          "٨٢٤",
+          "٢٤٨",
+          "٤٢٦",
+          "٤٢٨"
+        ]
+      },
+      "explanation": "٤٢٨ dibaca 428: ٤ = 4, ٢ = 2, ٨ = 8."
+    },
+    {
+      "id": "ragam-angka.sd-c.0012",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "807"
+      },
+      "answer": "٨٠٧",
+      "payload": {
+        "options": [
+          "٨٧",
+          "٨٧٠",
+          "٨٠٧",
+          "٧٠٨"
+        ]
+      },
+      "explanation": "٨٠٧ dibaca 807: ٨ = 8, ٠ = 0, ٧ = 7."
+    },
+    {
+      "id": "ragam-angka.sd-c.0017",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "277"
+      },
+      "answer": "٢٧٧",
+      "payload": {
+        "options": [
+          "٢٧٧",
+          "٧٢٧",
+          "٧٧٢",
+          "٣٧٧"
+        ]
+      },
+      "explanation": "٢٧٧ dibaca 277: ٢ = 2, ٧ = 7, ٧ = 7."
+    },
+    {
+      "id": "ragam-angka.sd-c.0022",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "982"
+      },
+      "answer": "٩٨٢",
+      "payload": {
+        "options": [
+          "٨٩٢",
+          "٩٨٢",
+          "٢٨٩",
+          "٩٩٢"
+        ]
+      },
+      "explanation": "٩٨٢ dibaca 982: ٩ = 9, ٨ = 8, ٢ = 2."
+    },
+    {
+      "id": "ragam-angka.sd-c.0027",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "114"
+      },
+      "answer": "١١٤",
+      "payload": {
+        "options": [
+          "١٤١",
+          "١١٤",
+          "١٤",
+          "٤١١"
+        ]
+      },
+      "explanation": "١١٤ dibaca 114: ١ = 1, ١ = 1, ٤ = 4."
+    },
+    {
+      "id": "ragam-angka.sd-c.0032",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "254"
+      },
+      "answer": "٢٥٤",
+      "payload": {
+        "options": [
+          "٢٥٤",
+          "٥٢٤",
+          "٤٥٢",
+          "٢٥٩"
+        ]
+      },
+      "explanation": "٢٥٤ dibaca 254: ٢ = 2, ٥ = 5, ٤ = 4."
+    },
+    {
+      "id": "ragam-angka.sd-c.0037",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "716"
+      },
+      "answer": "٧١٦",
+      "payload": {
+        "options": [
+          "١٧٦",
+          "٧٢١",
+          "٦١٧",
+          "٧١٦"
+        ]
+      },
+      "explanation": "٧١٦ dibaca 716: ٧ = 7, ١ = 1, ٦ = 6."
+    },
+    {
+      "id": "ragam-angka.sd-c.0042",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "491"
+      },
+      "answer": "٤٩١",
+      "payload": {
+        "options": [
+          "٣٩١",
+          "١٩٤",
+          "٤٩١",
+          "٩٤١"
+        ]
+      },
+      "explanation": "٤٩١ dibaca 491: ٤ = 4, ٩ = 9, ١ = 1."
+    },
+    {
+      "id": "ragam-angka.sd-c.0047",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "602"
+      },
+      "answer": "٦٠٢",
+      "payload": {
+        "options": [
+          "٦٢",
+          "٢٠٦",
+          "٧٠٢",
+          "٦٠٢"
+        ]
+      },
+      "explanation": "٦٠٢ dibaca 602: ٦ = 6, ٠ = 0, ٢ = 2."
+    },
+    {
+      "id": "ragam-angka.sd-c.0052",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "59"
+      },
+      "answer": "٥٩",
+      "payload": {
+        "options": [
+          "٩٥",
+          "٥٩",
+          "٦٠",
+          "٦٤"
+        ]
+      },
+      "explanation": "٥٩ dibaca 59: ٥ = 5, ٩ = 9."
+    },
+    {
+      "id": "ragam-angka.sd-c.0057",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "137"
+      },
+      "answer": "١٣٧",
+      "payload": {
+        "options": [
+          "١٣٨",
+          "٣١٧",
+          "٧٣١",
+          "١٣٧"
+        ]
+      },
+      "explanation": "١٣٧ dibaca 137: ١ = 1, ٣ = 3, ٧ = 7."
+    },
+    {
+      "id": "ragam-angka.sd-c.0062",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "81"
+      },
+      "answer": "٨١",
+      "payload": {
+        "options": [
+          "١٨",
+          "٧١",
+          "٧٦",
+          "٨١"
+        ]
+      },
+      "explanation": "٨١ dibaca 81: ٨ = 8, ١ = 1."
+    },
+    {
+      "id": "ragam-angka.sd-c.0066",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "803"
+      },
+      "answer": "٨٠٣",
+      "payload": {
+        "options": [
+          "٣٠٨",
+          "٨١٣",
+          "٨٠٣",
+          "٨٣"
+        ]
+      },
+      "explanation": "٨٠٣ dibaca 803: ٨ = 8, ٠ = 0, ٣ = 3."
+    },
+    {
+      "id": "ragam-angka.sd-c.0071",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "626"
+      },
+      "answer": "٦٢٦",
+      "payload": {
+        "options": [
+          "٦٢٦",
+          "٦٣٦",
+          "٦٦٢",
+          "٢٦٦"
+        ]
+      },
+      "explanation": "٦٢٦ dibaca 626: ٦ = 6, ٢ = 2, ٦ = 6."
+    },
+    {
+      "id": "ragam-angka.sd-c.0076",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "4"
+      },
+      "answer": "٤",
+      "payload": {
+        "options": [
+          "٥",
+          "٢",
+          "٤",
+          "٣"
+        ]
+      },
+      "explanation": "٤ dibaca 4."
+    },
+    {
+      "id": "ragam-angka.sd-c.0081",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "596"
+      },
+      "answer": "٥٩٦",
+      "payload": {
+        "options": [
+          "٤٩٦",
+          "٥٩٦",
+          "٩٥٦",
+          "٦٩٥"
+        ]
+      },
+      "explanation": "٥٩٦ dibaca 596: ٥ = 5, ٩ = 9, ٦ = 6."
+    },
+    {
+      "id": "ragam-angka.sd-c.0086",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "3"
+      },
+      "answer": "٣",
+      "payload": {
+        "options": [
+          "١",
+          "٣",
+          "٤",
+          "٢"
+        ]
+      },
+      "explanation": "٣ dibaca 3."
+    },
+    {
+      "id": "ragam-angka.sd-c.0091",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "400"
+      },
+      "answer": "٤٠٠",
+      "payload": {
+        "options": [
+          "٣٩٨",
+          "٤٠",
+          "٤٠٠",
+          "٤"
+        ]
+      },
+      "explanation": "٤٠٠ dibaca 400: ٤ = 4, ٠ = 0, ٠ = 0."
+    },
+    {
+      "id": "ragam-angka.sd-c.0096",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "353"
+      },
+      "answer": "٣٥٣",
+      "payload": {
+        "options": [
+          "٣٣٥",
+          "٥٣٣",
+          "٣٥٣",
+          "٣٤٣"
+        ]
+      },
+      "explanation": "٣٥٣ dibaca 353: ٣ = 3, ٥ = 5, ٣ = 3."
+    },
+    {
+      "id": "ragam-angka.sd-c.0101",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "838"
+      },
+      "answer": "٨٣٨",
+      "payload": {
+        "options": [
+          "٨٨٣",
+          "٨٤٣",
+          "٣٨٨",
+          "٨٣٨"
+        ]
+      },
+      "explanation": "٨٣٨ dibaca 838: ٨ = 8, ٣ = 3, ٨ = 8."
+    },
+    {
+      "id": "ragam-angka.sd-c.0105",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "302"
+      },
+      "answer": "٣٠٢",
+      "payload": {
+        "options": [
+          "٢٠٣",
+          "٣٢٠",
+          "٣٢",
+          "٣٠٢"
+        ]
+      },
+      "explanation": "٣٠٢ dibaca 302: ٣ = 3, ٠ = 0, ٢ = 2."
+    },
+    {
+      "id": "ragam-angka.sd-c.0110",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "458"
+      },
+      "answer": "٤٥٨",
+      "payload": {
+        "options": [
+          "٨٥٤",
+          "٤٥٨",
+          "٤٥٣",
+          "٥٤٨"
+        ]
+      },
+      "explanation": "٤٥٨ dibaca 458: ٤ = 4, ٥ = 5, ٨ = 8."
+    },
+    {
+      "id": "ragam-angka.sd-c.0115",
+      "difficulty": 2,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka ini.",
+        "text": "341"
+      },
+      "answer": "٣٤١",
+      "payload": {
+        "options": [
+          "٤٣١",
+          "١٤٣",
+          "٣٤١",
+          "٤٤١"
+        ]
+      },
+      "explanation": "٣٤١ dibaca 341: ٣ = 3, ٤ = 4, ١ = 1."
+    },
+    {
+      "id": "ragam-angka.sd-c.0003",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCCLXV"
+      },
+      "answer": "٨٦٥",
+      "payload": {
+        "options": [
+          "٨٦٣",
+          "٥٦٨",
+          "٦٨٥",
+          "٨٦٥"
+        ]
+      },
+      "explanation": "DCCCLXV = 865 = ٨٦٥."
+    },
+    {
+      "id": "ragam-angka.sd-c.0008",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CMXXIV"
+      },
+      "answer": "٩٢٤",
+      "payload": {
+        "options": [
+          "٢٩٤",
+          "٩٢٤",
+          "٩١٤",
+          "٤٢٩"
+        ]
+      },
+      "explanation": "CMXXIV = 924 = ٩٢٤."
+    },
+    {
+      "id": "ragam-angka.sd-c.0013",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DLXXIX"
+      },
+      "answer": "٥٧٩",
+      "payload": {
+        "options": [
+          "٥٧٩",
+          "٥٨٤",
+          "٩٧٥",
+          "٧٥٩"
+        ]
+      },
+      "explanation": "DLXXIX = 579 = ٥٧٩."
+    },
+    {
+      "id": "ragam-angka.sd-c.0018",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCXXIII"
+      },
+      "answer": "٦٢٣",
+      "payload": {
+        "options": [
+          "٢٦٣",
+          "٦٢٣",
+          "٦٢٤",
+          "٣٢٦"
+        ]
+      },
+      "explanation": "DCXXIII = 623 = ٦٢٣."
+    },
+    {
+      "id": "ragam-angka.sd-c.0023",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CCXCVIII"
+      },
+      "answer": "٢٩٨",
+      "payload": {
+        "options": [
+          "٩٢٨",
+          "٢٩٨",
+          "٨٩٢",
+          "٢٨٩"
+        ]
+      },
+      "explanation": "CCXCVIII = 298 = ٢٩٨."
+    },
+    {
+      "id": "ragam-angka.sd-c.0028",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "III"
+      },
+      "answer": "٣",
+      "payload": {
+        "options": [
+          "٣",
+          "٤",
+          "٢",
+          "٥"
+        ]
+      },
+      "explanation": "III = 3 = ٣."
+    },
+    {
+      "id": "ragam-angka.sd-c.0033",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CCCXLI"
+      },
+      "answer": "٣٤١",
+      "payload": {
+        "options": [
+          "٣٤١",
+          "١٤٣",
+          "٤٣١",
+          "٢٤١"
+        ]
+      },
+      "explanation": "CCCXLI = 341 = ٣٤١."
+    },
+    {
+      "id": "ragam-angka.sd-c.0038",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CMLI"
+      },
+      "answer": "٩٥١",
+      "payload": {
+        "options": [
+          "٩٥٣",
+          "٥٩١",
+          "٩٥١",
+          "١٥٩"
+        ]
+      },
+      "explanation": "CMLI = 951 = ٩٥١."
+    },
+    {
+      "id": "ragam-angka.sd-c.0043",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "XXXVI"
+      },
+      "answer": "٣٦",
+      "payload": {
+        "options": [
+          "٢٦",
+          "٦٣",
+          "٤١",
+          "٣٦"
+        ]
+      },
+      "explanation": "XXXVI = 36 = ٣٦."
+    },
+    {
+      "id": "ragam-angka.sd-c.0048",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DLIV"
+      },
+      "answer": "٥٥٤",
+      "payload": {
+        "options": [
+          "٥٥٥",
+          "٥٥٤",
+          "٤٥٥",
+          "٥٤٥"
+        ]
+      },
+      "explanation": "DLIV = 554 = ٥٥٤."
+    },
+    {
+      "id": "ragam-angka.sd-c.0053",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCXXXVII"
+      },
+      "answer": "٧٣٧",
+      "payload": {
+        "options": [
+          "٧٧٣",
+          "٣٧٧",
+          "٧٣٦",
+          "٧٣٧"
+        ]
+      },
+      "explanation": "DCCXXXVII = 737 = ٧٣٧."
+    },
+    {
+      "id": "ragam-angka.sd-c.0058",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCCLXVII"
+      },
+      "answer": "٨٦٧",
+      "payload": {
+        "options": [
+          "٧٦٨",
+          "٨٧٢",
+          "٨٦٧",
+          "٦٨٧"
+        ]
+      },
+      "explanation": "DCCCLXVII = 867 = ٨٦٧."
+    },
+    {
+      "id": "ragam-angka.sd-c.0063",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CDXLIX"
+      },
+      "answer": "٤٤٩",
+      "payload": {
+        "options": [
+          "٤٩٤",
+          "٩٤٤",
+          "٤٥٤",
+          "٤٤٩"
+        ]
+      },
+      "explanation": "CDXLIX = 449 = ٤٤٩."
+    },
+    {
+      "id": "ragam-angka.sd-c.0067",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DLXXXII"
+      },
+      "answer": "٥٨٢",
+      "payload": {
+        "options": [
+          "٢٨٥",
+          "٥٨٠",
+          "٥٨٢",
+          "٨٥٢"
+        ]
+      },
+      "explanation": "DLXXXII = 582 = ٥٨٢."
+    },
+    {
+      "id": "ragam-angka.sd-c.0072",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCXLVI"
+      },
+      "answer": "٧٤٦",
+      "payload": {
+        "options": [
+          "٦٤٧",
+          "٤٧٦",
+          "٧٤٦",
+          "٧٤٤"
+        ]
+      },
+      "explanation": "DCCXLVI = 746 = ٧٤٦."
+    },
+    {
+      "id": "ragam-angka.sd-c.0077",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCCLXXIII"
+      },
+      "answer": "٨٧٣",
+      "payload": {
+        "options": [
+          "٣٧٨",
+          "٨٧٢",
+          "٧٨٣",
+          "٨٧٣"
+        ]
+      },
+      "explanation": "DCCCLXXIII = 873 = ٨٧٣."
+    },
+    {
+      "id": "ragam-angka.sd-c.0082",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCXX"
+      },
+      "answer": "٧٢٠",
+      "payload": {
+        "options": [
+          "٧٢٠",
+          "٢٧٠",
+          "٢٧",
+          "٧٣٠"
+        ]
+      },
+      "explanation": "DCCXX = 720 = ٧٢٠."
+    },
+    {
+      "id": "ragam-angka.sd-c.0087",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CDXXIX"
+      },
+      "answer": "٤٢٩",
+      "payload": {
+        "options": [
+          "٢٤٩",
+          "٤٢٩",
+          "٤١٩",
+          "٩٢٤"
+        ]
+      },
+      "explanation": "CDXXIX = 429 = ٤٢٩."
+    },
+    {
+      "id": "ragam-angka.sd-c.0092",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CMLVIII"
+      },
+      "answer": "٩٥٨",
+      "payload": {
+        "options": [
+          "٥٩٨",
+          "٨٥٩",
+          "٩٥٨",
+          "٨٥٨"
+        ]
+      },
+      "explanation": "CMLVIII = 958 = ٩٥٨."
+    },
+    {
+      "id": "ragam-angka.sd-c.0097",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CCCXXXIX"
+      },
+      "answer": "٣٣٩",
+      "payload": {
+        "options": [
+          "٣٣٩",
+          "٩٣٣",
+          "٣٩٣",
+          "٣٤٩"
+        ]
+      },
+      "explanation": "CCCXXXIX = 339 = ٣٣٩."
+    },
+    {
+      "id": "ragam-angka.sd-c.0102",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCCXCVI"
+      },
+      "answer": "٨٩٦",
+      "payload": {
+        "options": [
+          "٨٩٦",
+          "٩٨٦",
+          "٦٩٨",
+          "٨٩١"
+        ]
+      },
+      "explanation": "DCCCXCVI = 896 = ٨٩٦."
+    },
+    {
+      "id": "ragam-angka.sd-c.0106",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DXCIII"
+      },
+      "answer": "٥٩٣",
+      "payload": {
+        "options": [
+          "٥٩١",
+          "٩٥٣",
+          "٣٩٥",
+          "٥٩٣"
+        ]
+      },
+      "explanation": "DXCIII = 593 = ٥٩٣."
+    },
+    {
+      "id": "ragam-angka.sd-c.0111",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CCCXCVIII"
+      },
+      "answer": "٣٩٨",
+      "payload": {
+        "options": [
+          "٤٠٣",
+          "٩٣٨",
+          "٣٩٨",
+          "٨٩٣"
+        ]
+      },
+      "explanation": "CCCXCVIII = 398 = ٣٩٨."
+    },
+    {
+      "id": "ragam-angka.sd-c.0116",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CMLXXVII"
+      },
+      "answer": "٩٧٧",
+      "payload": {
+        "options": [
+          "٧٧٩",
+          "٩٨٢",
+          "٩٧٧",
+          "٧٩٧"
+        ]
+      },
+      "explanation": "CMLXXVII = 977 = ٩٧٧."
+    },
+    {
+      "id": "ragam-angka.sd-c.0120",
+      "difficulty": 3,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CCCLXIII"
+      },
+      "answer": "٣٦٣",
+      "payload": {
+        "options": [
+          "٣٥٣",
+          "٣٣٦",
+          "٦٣٣",
+          "٣٦٣"
+        ]
+      },
+      "explanation": "CCCLXIII = 363 = ٣٦٣."
+    },
+    {
+      "id": "ragam-angka.sd-c.0004",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٨٥٩"
+      },
+      "answer": "DCCCLIX",
+      "payload": {
+        "distractors": [
+          "M",
+          "V"
+        ]
+      },
+      "explanation": "DCCCLIX = 859 = ٨٥٩."
+    },
+    {
+      "id": "ragam-angka.sd-c.0009",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٦٩٦"
+      },
+      "answer": "DCXCVI",
+      "payload": {
+        "distractors": [
+          "M",
+          "L"
+        ]
+      },
+      "explanation": "DCXCVI = 696 = ٦٩٦."
+    },
+    {
+      "id": "ragam-angka.sd-c.0014",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٨٣٠"
+      },
+      "answer": "DCCCXXX",
+      "payload": {
+        "distractors": [
+          "V",
+          "L"
+        ]
+      },
+      "explanation": "DCCCXXX = 830 = ٨٣٠."
+    },
+    {
+      "id": "ragam-angka.sd-c.0019",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٤٤"
+      },
+      "answer": "XLIV",
+      "payload": {
+        "distractors": [
+          "D",
+          "M"
+        ]
+      },
+      "explanation": "XLIV = 44 = ٤٤."
+    },
+    {
+      "id": "ragam-angka.sd-c.0024",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "١٩١"
+      },
+      "answer": "CXCI",
+      "payload": {
+        "distractors": [
+          "D",
+          "L"
+        ]
+      },
+      "explanation": "CXCI = 191 = ١٩١."
+    },
+    {
+      "id": "ragam-angka.sd-c.0029",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٩٧٢"
+      },
+      "answer": "CMLXXII",
+      "payload": {
+        "distractors": [
+          "V",
+          "D"
+        ]
+      },
+      "explanation": "CMLXXII = 972 = ٩٧٢."
+    },
+    {
+      "id": "ragam-angka.sd-c.0034",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٢١٨"
+      },
+      "answer": "CCXVIII",
+      "payload": {
+        "distractors": [
+          "L",
+          "M"
+        ]
+      },
+      "explanation": "CCXVIII = 218 = ٢١٨."
+    },
+    {
+      "id": "ragam-angka.sd-c.0039",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٣٢٢"
+      },
+      "answer": "CCCXXII",
+      "payload": {
+        "distractors": [
+          "V",
+          "M"
+        ]
+      },
+      "explanation": "CCCXXII = 322 = ٣٢٢."
+    },
+    {
+      "id": "ragam-angka.sd-c.0044",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٥٠"
+      },
+      "answer": "L",
+      "payload": {
+        "distractors": [
+          "M",
+          "V"
+        ]
+      },
+      "explanation": "L = 50 = ٥٠."
+    },
+    {
+      "id": "ragam-angka.sd-c.0049",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٢٥٧"
+      },
+      "answer": "CCLVII",
+      "payload": {
+        "distractors": [
+          "D",
+          "M"
+        ]
+      },
+      "explanation": "CCLVII = 257 = ٢٥٧."
+    },
+    {
+      "id": "ragam-angka.sd-c.0054",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٤١٧"
+      },
+      "answer": "CDXVII",
+      "payload": {
+        "distractors": [
+          "M",
+          "L"
+        ]
+      },
+      "explanation": "CDXVII = 417 = ٤١٧."
+    },
+    {
+      "id": "ragam-angka.sd-c.0059",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٩٣٩"
+      },
+      "answer": "CMXXXIX",
+      "payload": {
+        "distractors": [
+          "L",
+          "V"
+        ]
+      },
+      "explanation": "CMXXXIX = 939 = ٩٣٩."
+    },
+    {
+      "id": "ragam-angka.sd-c.0064",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "١٧٣"
+      },
+      "answer": "CLXXIII",
+      "payload": {
+        "distractors": [
+          "M",
+          "D"
+        ]
+      },
+      "explanation": "CLXXIII = 173 = ١٧٣."
+    },
+    {
+      "id": "ragam-angka.sd-c.0068",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٥١١"
+      },
+      "answer": "DXI",
+      "payload": {
+        "distractors": [
+          "L",
+          "V"
+        ]
+      },
+      "explanation": "DXI = 511 = ٥١١."
+    },
+    {
+      "id": "ragam-angka.sd-c.0073",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٣٦٤"
+      },
+      "answer": "CCCLXIV",
+      "payload": {
+        "distractors": [
+          "D",
+          "M"
+        ]
+      },
+      "explanation": "CCCLXIV = 364 = ٣٦٤."
+    },
+    {
+      "id": "ragam-angka.sd-c.0078",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٤٧٩"
+      },
+      "answer": "CDLXXIX",
+      "payload": {
+        "distractors": [
+          "V",
+          "M"
+        ]
+      },
+      "explanation": "CDLXXIX = 479 = ٤٧٩."
+    },
+    {
+      "id": "ragam-angka.sd-c.0083",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٨٢"
+      },
+      "answer": "LXXXII",
+      "payload": {
+        "distractors": [
+          "D",
+          "C"
+        ]
+      },
+      "explanation": "LXXXII = 82 = ٨٢."
+    },
+    {
+      "id": "ragam-angka.sd-c.0088",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٤٣٣"
+      },
+      "answer": "CDXXXIII",
+      "payload": {
+        "distractors": [
+          "M",
+          "V"
+        ]
+      },
+      "explanation": "CDXXXIII = 433 = ٤٣٣."
+    },
+    {
+      "id": "ragam-angka.sd-c.0093",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٢٦"
+      },
+      "answer": "XXVI",
+      "payload": {
+        "distractors": [
+          "M",
+          "L"
+        ]
+      },
+      "explanation": "XXVI = 26 = ٢٦."
+    },
+    {
+      "id": "ragam-angka.sd-c.0098",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٦١٣"
+      },
+      "answer": "DCXIII",
+      "payload": {
+        "distractors": [
+          "V",
+          "M"
+        ]
+      },
+      "explanation": "DCXIII = 613 = ٦١٣."
+    },
+    {
+      "id": "ragam-angka.sd-c.0107",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٥٢٤"
+      },
+      "answer": "DXXIV",
+      "payload": {
+        "distractors": [
+          "L",
+          "C"
+        ]
+      },
+      "explanation": "DXXIV = 524 = ٥٢٤."
+    },
+    {
+      "id": "ragam-angka.sd-c.0112",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٤٧٢"
+      },
+      "answer": "CDLXXII",
+      "payload": {
+        "distractors": [
+          "M",
+          "V"
+        ]
+      },
+      "explanation": "CDLXXII = 472 = ٤٧٢."
+    },
+    {
+      "id": "ragam-angka.sd-c.0117",
+      "difficulty": 4,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٧٣٦"
+      },
+      "answer": "DCCXXXVI",
+      "payload": {
+        "distractors": [
+          "M",
+          "L"
+        ]
+      },
+      "explanation": "DCCXXXVI = 736 = ٧٣٦."
+    },
+    {
+      "id": "ragam-angka.sd-c.0005",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CDXVII"
+      },
+      "answer": "٤١٧",
+      "payload": {
+        "options": [
+          "١٤٧",
+          "٤٢٢",
+          "٧١٤",
+          "٤١٧"
+        ]
+      },
+      "explanation": "CDXVII = 417 = ٤١٧."
+    },
+    {
+      "id": "ragam-angka.sd-c.0010",
+      "difficulty": 5,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٨٩٢"
+      },
+      "answer": "DCCCXCII",
+      "payload": {
+        "distractors": [
+          "L",
+          "M"
+        ]
+      },
+      "explanation": "DCCCXCII = 892 = ٨٩٢."
+    },
+    {
+      "id": "ragam-angka.sd-c.0015",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCXLIII"
+      },
+      "answer": "٧٤٣",
+      "payload": {
+        "options": [
+          "٣٤٧",
+          "٤٧٣",
+          "٧٥٣",
+          "٧٤٣"
+        ]
+      },
+      "explanation": "DCCXLIII = 743 = ٧٤٣."
+    },
+    {
+      "id": "ragam-angka.sd-c.0020",
+      "difficulty": 5,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٨٤٩"
+      },
+      "answer": "DCCCXLIX",
+      "payload": {
+        "distractors": [
+          "M",
+          "V"
+        ]
+      },
+      "explanation": "DCCCXLIX = 849 = ٨٤٩."
+    },
+    {
+      "id": "ragam-angka.sd-c.0025",
+      "difficulty": 5,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٦٧٧"
+      },
+      "answer": "DCLXXVII",
+      "payload": {
+        "distractors": [
+          "M"
+        ]
+      },
+      "explanation": "DCLXXVII = 677 = ٦٧٧."
+    },
+    {
+      "id": "ragam-angka.sd-c.0030",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CMXLVIII"
+      },
+      "answer": "٩٤٨",
+      "payload": {
+        "options": [
+          "٨٤٨",
+          "٤٩٨",
+          "٨٤٩",
+          "٩٤٨"
+        ]
+      },
+      "explanation": "CMXLVIII = 948 = ٩٤٨."
+    },
+    {
+      "id": "ragam-angka.sd-c.0035",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CMLIII"
+      },
+      "answer": "٩٥٣",
+      "payload": {
+        "options": [
+          "٩٥٣",
+          "٥٩٣",
+          "٩٥٥",
+          "٣٥٩"
+        ]
+      },
+      "explanation": "CMLIII = 953 = ٩٥٣."
+    },
+    {
+      "id": "ragam-angka.sd-c.0040",
+      "difficulty": 5,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٥٥٢"
+      },
+      "answer": "DLII",
+      "payload": {
+        "distractors": [
+          "X",
+          "C"
+        ]
+      },
+      "explanation": "DLII = 552 = ٥٥٢."
+    },
+    {
+      "id": "ragam-angka.sd-c.0045",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCII"
+      },
+      "answer": "٦٠٢",
+      "payload": {
+        "options": [
+          "٦٢",
+          "٦٠٢",
+          "٦٠١",
+          "٢٠٦"
+        ]
+      },
+      "explanation": "DCII = 602 = ٦٠٢."
+    },
+    {
+      "id": "ragam-angka.sd-c.0050",
+      "difficulty": 5,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٩٨٧"
+      },
+      "answer": "CMLXXXVII",
+      "payload": {
+        "distractors": [
+          "D"
+        ]
+      },
+      "explanation": "CMLXXXVII = 987 = ٩٨٧."
+    },
+    {
+      "id": "ragam-angka.sd-c.0055",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CMLXII"
+      },
+      "answer": "٩٦٢",
+      "payload": {
+        "options": [
+          "٩٦١",
+          "٢٦٩",
+          "٦٩٢",
+          "٩٦٢"
+        ]
+      },
+      "explanation": "CMLXII = 962 = ٩٦٢."
+    },
+    {
+      "id": "ragam-angka.sd-c.0060",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCIX"
+      },
+      "answer": "٧٠٩",
+      "payload": {
+        "options": [
+          "٧٩",
+          "٨٠٩",
+          "٩٠٧",
+          "٧٠٩"
+        ]
+      },
+      "explanation": "DCCIX = 709 = ٧٠٩."
+    },
+    {
+      "id": "ragam-angka.sd-c.0069",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCCVII"
+      },
+      "answer": "٨٠٧",
+      "payload": {
+        "options": [
+          "٨٧",
+          "٧٠٧",
+          "٧٠٨",
+          "٨٠٧"
+        ]
+      },
+      "explanation": "DCCCVII = 807 = ٨٠٧."
+    },
+    {
+      "id": "ragam-angka.sd-c.0074",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCCIV"
+      },
+      "answer": "٨٠٤",
+      "payload": {
+        "options": [
+          "٤٠٨",
+          "٨٠٤",
+          "٧٩٩",
+          "٨٤"
+        ]
+      },
+      "explanation": "DCCCIV = 804 = ٨٠٤."
+    },
+    {
+      "id": "ragam-angka.sd-c.0079",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCCLXXXVIII"
+      },
+      "answer": "٧٨٨",
+      "payload": {
+        "options": [
+          "٧٧٨",
+          "٨٧٨",
+          "٧٨٨",
+          "٨٨٧"
+        ]
+      },
+      "explanation": "DCCLXXXVIII = 788 = ٧٨٨."
+    },
+    {
+      "id": "ragam-angka.sd-c.0084",
+      "difficulty": 5,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٥٧٥"
+      },
+      "answer": "DLXXV",
+      "payload": {
+        "distractors": [
+          "I",
+          "M"
+        ]
+      },
+      "explanation": "DLXXV = 575 = ٥٧٥."
+    },
+    {
+      "id": "ragam-angka.sd-c.0089",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CDLIV"
+      },
+      "answer": "٤٥٤",
+      "payload": {
+        "options": [
+          "٤٥٤",
+          "٤٥٢",
+          "٤٤٥",
+          "٥٤٤"
+        ]
+      },
+      "explanation": "CDLIV = 454 = ٤٥٤."
+    },
+    {
+      "id": "ragam-angka.sd-c.0094",
+      "difficulty": 5,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٧٣٠"
+      },
+      "answer": "DCCXXX",
+      "payload": {
+        "distractors": [
+          "M",
+          "I"
+        ]
+      },
+      "explanation": "DCCXXX = 730 = ٧٣٠."
+    },
+    {
+      "id": "ragam-angka.sd-c.0099",
+      "difficulty": 5,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٨٦٠"
+      },
+      "answer": "DCCCLX",
+      "payload": {
+        "distractors": [
+          "M",
+          "I"
+        ]
+      },
+      "explanation": "DCCCLX = 860 = ٨٦٠."
+    },
+    {
+      "id": "ragam-angka.sd-c.0103",
+      "difficulty": 5,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٨٥٥"
+      },
+      "answer": "DCCCLV",
+      "payload": {
+        "distractors": [
+          "M",
+          "I"
+        ]
+      },
+      "explanation": "DCCCLV = 855 = ٨٥٥."
+    },
+    {
+      "id": "ragam-angka.sd-c.0108",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "CMLX"
+      },
+      "answer": "٩٦٠",
+      "payload": {
+        "options": [
+          "٦٩",
+          "٩٥٥",
+          "٦٩٠",
+          "٩٦٠"
+        ]
+      },
+      "explanation": "CMLX = 960 = ٩٦٠."
+    },
+    {
+      "id": "ragam-angka.sd-c.0113",
+      "difficulty": 5,
+      "interaction": "MULTI_CHOICE",
+      "prompt": {
+        "instruction": "Pilih angka Arab yang sama dengan angka Romawi ini.",
+        "text": "DCXCVIII"
+      },
+      "answer": "٦٩٨",
+      "payload": {
+        "options": [
+          "٨٩٦",
+          "٦٩٦",
+          "٩٦٨",
+          "٦٩٨"
+        ]
+      },
+      "explanation": "DCXCVIII = 698 = ٦٩٨."
+    },
+    {
+      "id": "ragam-angka.sd-c.0118",
+      "difficulty": 5,
+      "interaction": "TILE_BANK",
+      "prompt": {
+        "instruction": "Tulis angka Arab ini dalam angka Romawi.",
+        "text": "٤٣٨"
+      },
+      "answer": "CDXXXVIII",
+      "payload": {
+        "distractors": [
+          "L",
+          "M"
+        ]
+      },
+      "explanation": "CDXXXVIII = 438 = ٤٣٨."
+    }
+  ]
+}

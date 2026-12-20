@@ -1,0 +1,32 @@
+{
+  "gameId": "dunia-hewan",
+  "title": "Dunia Hewan",
+  "description": "Kenali makanan, tempat hidup, dan ciri-ciri hewan.",
+  "category": "ipa",
+  "contentKind": "curated",
+  "interaction": "MULTI_CHOICE",
+  "instruction": "Pilih jawaban yang benar.",
+  "emoji": "🐘",
+  "colorToken": "green",
+  "segments": [
+    "sd-a",
+    "sd-b",
+    "sd-c",
+    "smp"
+  ],
+  "minClient": 2,
+  "sources": [
+    {
+      "title": "Wikipedia bahasa Indonesia: artikel tiap hewan (lihat facts/animals.json)",
+      "url": "https://id.wikipedia.org/"
+    },
+    {
+      "title": "Wikipedia bahasa Inggris: artikel tiap hewan (lihat facts/animals.json)",
+      "url": "https://en.wikipedia.org/"
+    },
+    {
+      "title": "Wikipedia bahasa Indonesia: Garis Wallace dan persebaran fauna Indonesia",
+      "url": "https://id.wikipedia.org/wiki/Garis_Wallace"
+    }
+  ]
+}

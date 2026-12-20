@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 1,
+  "gameId": "dunia-hewan",
+  "segment": "sd-a",
+  "jenjang": "SD",
+  "interaction": "MULTI_CHOICE",
+  "questions": [
+    {
+      "id": "dunia-hewan.sd-a.0001",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Gajah",
+        "emoji": "🐘"
+      },
+      "answer": "darat",
+      "payload": {
+        "options": [
+          "darat",
+          "darat dan air",
+          "air"
+        ]
+      },
+      "explanation": "Gajah hidup di darat."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0004",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Buaya",
+        "emoji": "🐊"
+      },
+      "answer": "darat dan air",
+      "payload": {
+        "options": [
+          "darat",
+          "darat dan air",
+          "air"
+        ]
+      },
+      "explanation": "Buaya hidup di darat dan air."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0009",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Unta",
+        "emoji": "🐪"
+      },
+      "answer": "darat",
+      "payload": {
+        "options": [
+          "air",
+          "darat",
+          "darat dan air"
+        ]
+      },
+      "explanation": "Unta hidup di darat."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0011",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Kambing",
+        "emoji": "🐐"
+      },
+      "answer": "darat",
+      "payload": {
+        "options": [
+          "air",
+          "darat dan air",
+          "darat"
+        ]
+      },
+      "explanation": "Kambing hidup di darat."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0013",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Harimau",
+        "emoji": "🐅"
+      },
+      "answer": "darat",
+      "payload": {
+        "options": [
+          "darat",
+          "air",
+          "darat dan air"
+        ]
+      },
+      "explanation": "Harimau hidup di darat."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0015",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Koala",
+        "emoji": "🐨"
+      },
+      "answer": "darat",
+      "payload": {
+        "options": [
+          "darat",
+          "darat dan air",
+          "air"
+        ]
+      },
+      "explanation": "Koala hidup di darat."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0017",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Ayam",
+        "emoji": "🐓"
+      },
+      "answer": "darat",
+      "payload": {
+        "options": [
+          "darat",
+          "darat dan air",
+          "air"
+        ]
+      },
+      "explanation": "Ayam hidup di darat."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0019",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Badak",
+        "emoji": "🦏"
+      },
+      "answer": "darat",
+      "payload": {
+        "options": [
+          "air",
+          "darat",
+          "darat dan air"
+        ]
+      },
+      "explanation": "Badak hidup di darat."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0022",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Sapi",
+        "emoji": "🐄"
+      },
+      "answer": "darat",
+      "payload": {
+        "options": [
+          "darat dan air",
+          "air",
+          "darat"
+        ]
+      },
+      "explanation": "Sapi hidup di darat."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0025",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Kelinci",
+        "emoji": "🐇"
+      },
+      "answer": "darat",
+      "payload": {
+        "options": [
+          "air",
+          "darat dan air",
+          "darat"
+        ]
+      },
+      "explanation": "Kelinci hidup di darat."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0030",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Di mana hewan ini hidup?",
+        "text": "Kuda",
+        "emoji": "🐎"
+      },
+      "answer": "darat",
+      "payload": {
+        "options": [
+          "darat",
+          "air",
+          "darat dan air"
+        ]
+      },
+      "explanation": "Kuda hidup di darat."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0002",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Ayam",
+        "emoji": "🐓"
+      },
+      "answer": "omnivora (pemakan segala)",
+      "payload": {
+        "options": [
+          "karnivora (pemakan daging)",
+          "herbivora (pemakan tumbuhan)",
+          "omnivora (pemakan segala)"
+        ]
+      },
+      "explanation": "Ayam termasuk omnivora (pemakan segala)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0005",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Singa",
+        "emoji": "🦁"
+      },
+      "answer": "karnivora (pemakan daging)",
+      "payload": {
+        "options": [
+          "karnivora (pemakan daging)",
+          "omnivora (pemakan segala)",
+          "herbivora (pemakan tumbuhan)"
+        ]
+      },
+      "explanation": "Singa termasuk karnivora (pemakan daging)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0007",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Harimau",
+        "emoji": "🐅"
+      },
+      "answer": "karnivora (pemakan daging)",
+      "payload": {
+        "options": [
+          "omnivora (pemakan segala)",
+          "herbivora (pemakan tumbuhan)",
+          "karnivora (pemakan daging)"
+        ]
+      },
+      "explanation": "Harimau termasuk karnivora (pemakan daging)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0010",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Kuda",
+        "emoji": "🐎"
+      },
+      "answer": "herbivora (pemakan tumbuhan)",
+      "payload": {
+        "options": [
+          "omnivora (pemakan segala)",
+          "herbivora (pemakan tumbuhan)",
+          "karnivora (pemakan daging)"
+        ]
+      },
+      "explanation": "Kuda termasuk herbivora (pemakan tumbuhan)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0012",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Kucing",
+        "emoji": "🐈"
+      },
+      "answer": "karnivora (pemakan daging)",
+      "payload": {
+        "options": [
+          "herbivora (pemakan tumbuhan)",
+          "omnivora (pemakan segala)",
+          "karnivora (pemakan daging)"
+        ]
+      },
+      "explanation": "Kucing termasuk karnivora (pemakan daging)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0014",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Badak",
+        "emoji": "🦏"
+      },
+      "answer": "herbivora (pemakan tumbuhan)",
+      "payload": {
+        "options": [
+          "herbivora (pemakan tumbuhan)",
+          "omnivora (pemakan segala)",
+          "karnivora (pemakan daging)"
+        ]
+      },
+      "explanation": "Badak termasuk herbivora (pemakan tumbuhan)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0018",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Elang",
+        "emoji": "🦅"
+      },
+      "answer": "karnivora (pemakan daging)",
+      "payload": {
+        "options": [
+          "karnivora (pemakan daging)",
+          "herbivora (pemakan tumbuhan)",
+          "omnivora (pemakan segala)"
+        ]
+      },
+      "explanation": "Elang termasuk karnivora (pemakan daging)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0020",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Burung hantu",
+        "emoji": "🦉"
+      },
+      "answer": "karnivora (pemakan daging)",
+      "payload": {
+        "options": [
+          "herbivora (pemakan tumbuhan)",
+          "karnivora (pemakan daging)",
+          "omnivora (pemakan segala)"
+        ]
+      },
+      "explanation": "Burung hantu termasuk karnivora (pemakan daging)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0023",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Gajah",
+        "emoji": "🐘"
+      },
+      "answer": "herbivora (pemakan tumbuhan)",
+      "payload": {
+        "options": [
+          "karnivora (pemakan daging)",
+          "herbivora (pemakan tumbuhan)",
+          "omnivora (pemakan segala)"
+        ]
+      },
+      "explanation": "Gajah termasuk herbivora (pemakan tumbuhan)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0024",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Kambing",
+        "emoji": "🐐"
+      },
+      "answer": "herbivora (pemakan tumbuhan)",
+      "payload": {
+        "options": [
+          "omnivora (pemakan segala)",
+          "herbivora (pemakan tumbuhan)",
+          "karnivora (pemakan daging)"
+        ]
+      },
+      "explanation": "Kambing termasuk herbivora (pemakan tumbuhan)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0026",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Buaya",
+        "emoji": "🐊"
+      },
+      "answer": "karnivora (pemakan daging)",
+      "payload": {
+        "options": [
+          "herbivora (pemakan tumbuhan)",
+          "karnivora (pemakan daging)",
+          "omnivora (pemakan segala)"
+        ]
+      },
+      "explanation": "Buaya termasuk karnivora (pemakan daging)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0028",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Koala",
+        "emoji": "🐨"
+      },
+      "answer": "herbivora (pemakan tumbuhan)",
+      "payload": {
+        "options": [
+          "herbivora (pemakan tumbuhan)",
+          "karnivora (pemakan daging)",
+          "omnivora (pemakan segala)"
+        ]
+      },
+      "explanation": "Koala termasuk herbivora (pemakan tumbuhan)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0029",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Ular",
+        "emoji": "🐍"
+      },
+      "answer": "karnivora (pemakan daging)",
+      "payload": {
+        "options": [
+          "karnivora (pemakan daging)",
+          "herbivora (pemakan tumbuhan)",
+          "omnivora (pemakan segala)"
+        ]
+      },
+      "explanation": "Ular termasuk karnivora (pemakan daging)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0003",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Jerapah"
+      },
+      "answer": "herbivora (pemakan tumbuhan)",
+      "payload": {
+        "options": [
+          "karnivora (pemakan daging)",
+          "herbivora (pemakan tumbuhan)",
+          "omnivora (pemakan segala)"
+        ]
+      },
+      "explanation": "Jerapah termasuk herbivora (pemakan tumbuhan)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0006",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Kanguru"
+      },
+      "answer": "herbivora (pemakan tumbuhan)",
+      "payload": {
+        "options": [
+          "karnivora (pemakan daging)",
+          "omnivora (pemakan segala)",
+          "herbivora (pemakan tumbuhan)"
+        ]
+      },
+      "explanation": "Kanguru termasuk herbivora (pemakan tumbuhan)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0008",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Badak jawa"
+      },
+      "answer": "herbivora (pemakan tumbuhan)",
+      "payload": {
+        "options": [
+          "herbivora (pemakan tumbuhan)",
+          "omnivora (pemakan segala)",
+          "karnivora (pemakan daging)"
+        ]
+      },
+      "explanation": "Badak jawa termasuk herbivora (pemakan tumbuhan)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0016",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Harimau sumatra"
+      },
+      "answer": "karnivora (pemakan daging)",
+      "payload": {
+        "options": [
+          "omnivora (pemakan segala)",
+          "karnivora (pemakan daging)",
+          "herbivora (pemakan tumbuhan)"
+        ]
+      },
+      "explanation": "Harimau sumatra termasuk karnivora (pemakan daging)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0021",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Zebra"
+      },
+      "answer": "herbivora (pemakan tumbuhan)",
+      "payload": {
+        "options": [
+          "karnivora (pemakan daging)",
+          "omnivora (pemakan segala)",
+          "herbivora (pemakan tumbuhan)"
+        ]
+      },
+      "explanation": "Zebra termasuk herbivora (pemakan tumbuhan)."
+    },
+    {
+      "id": "dunia-hewan.sd-a.0027",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Hewan ini termasuk pemakan apa?",
+        "text": "Komodo"
+      },
+      "answer": "karnivora (pemakan daging)",
+      "payload": {
+        "options": [
+          "karnivora (pemakan daging)",
+          "herbivora (pemakan tumbuhan)",
+          "omnivora (pemakan segala)"
+        ]
+      },
+      "explanation": "Komodo termasuk karnivora (pemakan daging)."
+    }
+  ]
+}

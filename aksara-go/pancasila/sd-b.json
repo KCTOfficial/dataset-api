@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "gameId": "pancasila",
+  "segment": "sd-b",
+  "jenjang": "SD",
+  "interaction": "MULTI_CHOICE",
+  "questions": [
+    {
+      "id": "pancasila.sd-b.0001",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Bagaimana bunyi sila ini?",
+        "text": "Sila pertama"
+      },
+      "answer": "Ketuhanan Yang Maha Esa",
+      "payload": {
+        "options": [
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "Ketuhanan Yang Maha Esa"
+        ]
+      },
+      "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, dilambangkan dengan bintang."
+    },
+    {
+      "id": "pancasila.sd-b.0002",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Bagaimana bunyi sila ini?",
+        "text": "Sila kedua"
+      },
+      "answer": "Kemanusiaan yang adil dan beradab",
+      "payload": {
+        "options": [
+          "Kemanusiaan yang adil dan beradab",
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "Persatuan Indonesia"
+        ]
+      },
+      "explanation": "Sila kedua, Kemanusiaan yang adil dan beradab, dilambangkan dengan rantai."
+    },
+    {
+      "id": "pancasila.sd-b.0003",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Bagaimana bunyi sila ini?",
+        "text": "Sila ketiga"
+      },
+      "answer": "Persatuan Indonesia",
+      "payload": {
+        "options": [
+          "Ketuhanan Yang Maha Esa",
+          "Persatuan Indonesia",
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+        ]
+      },
+      "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
+    },
+    {
+      "id": "pancasila.sd-b.0004",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Bagaimana bunyi sila ini?",
+        "text": "Sila keempat"
+      },
+      "answer": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+      "payload": {
+        "options": [
+          "Ketuhanan Yang Maha Esa",
+          "Persatuan Indonesia",
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+        ]
+      },
+      "explanation": "Sila keempat, Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, dilambangkan dengan kepala banteng."
+    },
+    {
+      "id": "pancasila.sd-b.0005",
+      "difficulty": 1,
+      "prompt": {
+        "instruction": "Bagaimana bunyi sila ini?",
+        "text": "Sila kelima"
+      },
+      "answer": "Keadilan sosial bagi seluruh rakyat Indonesia",
+      "payload": {
+        "options": [
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "Kemanusiaan yang adil dan beradab",
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+        ]
+      },
+      "explanation": "Sila kelima, Keadilan sosial bagi seluruh rakyat Indonesia, dilambangkan dengan padi dan kapas."
+    },
+    {
+      "id": "pancasila.sd-b.0006",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Kalimat ini adalah bunyi sila ke berapa?",
+        "text": "Ketuhanan Yang Maha Esa"
+      },
+      "answer": "sila pertama",
+      "payload": {
+        "options": [
+          "sila kedua",
+          "sila pertama",
+          "sila keempat",
+          "sila ketiga"
+        ]
+      },
+      "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, dilambangkan dengan bintang."
+    },
+    {
+      "id": "pancasila.sd-b.0007",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Kalimat ini adalah bunyi sila ke berapa?",
+        "text": "Kemanusiaan yang adil dan beradab"
+      },
+      "answer": "sila kedua",
+      "payload": {
+        "options": [
+          "sila kelima",
+          "sila ketiga",
+          "sila kedua",
+          "sila keempat"
+        ]
+      },
+      "explanation": "Sila kedua, Kemanusiaan yang adil dan beradab, dilambangkan dengan rantai."
+    },
+    {
+      "id": "pancasila.sd-b.0008",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Kalimat ini adalah bunyi sila ke berapa?",
+        "text": "Persatuan Indonesia"
+      },
+      "answer": "sila ketiga",
+      "payload": {
+        "options": [
+          "sila kelima",
+          "sila kedua",
+          "sila pertama",
+          "sila ketiga"
+        ]
+      },
+      "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
+    },
+    {
+      "id": "pancasila.sd-b.0009",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Kalimat ini adalah bunyi sila ke berapa?",
+        "text": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+      },
+      "answer": "sila keempat",
+      "payload": {
+        "options": [
+          "sila ketiga",
+          "sila keempat",
+          "sila kedua",
+          "sila pertama"
+        ]
+      },
+      "explanation": "Sila keempat, Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, dilambangkan dengan kepala banteng."
+    },
+    {
+      "id": "pancasila.sd-b.0010",
+      "difficulty": 2,
+      "prompt": {
+        "instruction": "Kalimat ini adalah bunyi sila ke berapa?",
+        "text": "Keadilan sosial bagi seluruh rakyat Indonesia"
+      },
+      "answer": "sila kelima",
+      "payload": {
+        "options": [
+          "sila keempat",
+          "sila ketiga",
+          "sila kedua",
+          "sila kelima"
+        ]
+      },
+      "explanation": "Sila kelima, Keadilan sosial bagi seluruh rakyat Indonesia, dilambangkan dengan padi dan kapas."
+    },
+    {
+      "id": "pancasila.sd-b.0011",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Lambang ini melambangkan sila apa?",
+        "text": "Bintang"
+      },
+      "answer": "Ketuhanan Yang Maha Esa",
+      "payload": {
+        "options": [
+          "Ketuhanan Yang Maha Esa",
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "Kemanusiaan yang adil dan beradab"
+        ]
+      },
+      "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, dilambangkan dengan bintang."
+    },
+    {
+      "id": "pancasila.sd-b.0012",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Lambang ini melambangkan sila apa?",
+        "text": "Rantai"
+      },
+      "answer": "Kemanusiaan yang adil dan beradab",
+      "payload": {
+        "options": [
+          "Kemanusiaan yang adil dan beradab",
+          "Ketuhanan Yang Maha Esa",
+          "Persatuan Indonesia"
+        ]
+      },
+      "explanation": "Sila kedua, Kemanusiaan yang adil dan beradab, dilambangkan dengan rantai."
+    },
+    {
+      "id": "pancasila.sd-b.0013",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Lambang ini melambangkan sila apa?",
+        "text": "Pohon beringin"
+      },
+      "answer": "Persatuan Indonesia",
+      "payload": {
+        "options": [
+          "Ketuhanan Yang Maha Esa",
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "Persatuan Indonesia"
+        ]
+      },
+      "explanation": "Sila ketiga, Persatuan Indonesia, dilambangkan dengan pohon beringin."
+    },
+    {
+      "id": "pancasila.sd-b.0014",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Lambang ini melambangkan sila apa?",
+        "text": "Kepala banteng"
+      },
+      "answer": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+      "payload": {
+        "options": [
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "Kemanusiaan yang adil dan beradab"
+        ]
+      },
+      "explanation": "Sila keempat, Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, dilambangkan dengan kepala banteng."
+    },
+    {
+      "id": "pancasila.sd-b.0015",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Lambang ini melambangkan sila apa?",
+        "text": "Padi dan kapas"
+      },
+      "answer": "Keadilan sosial bagi seluruh rakyat Indonesia",
+      "payload": {
+        "options": [
+          "Kemanusiaan yang adil dan beradab",
+          "Ketuhanan Yang Maha Esa",
+          "Keadilan sosial bagi seluruh rakyat Indonesia"
+        ]
+      },
+      "explanation": "Sila kelima, Keadilan sosial bagi seluruh rakyat Indonesia, dilambangkan dengan padi dan kapas."
+    },
+    {
+      "id": "pancasila.sd-b.0016",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Berapa helai bulu pada setiap sayap Garuda Pancasila?"
+      },
+      "answer": "17",
+      "payload": {
+        "options": [
+          "19",
+          "45",
+          "17",
+          "8"
+        ]
+      },
+      "explanation": "Sayap Garuda berbulu 17, ekor 8, pangkal ekor 19, dan leher 45."
+    },
+    {
+      "id": "pancasila.sd-b.0017",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Berapa helai bulu pada ekor Garuda Pancasila?"
+      },
+      "answer": "8",
+      "payload": {
+        "options": [
+          "45",
+          "17",
+          "8",
+          "19"
+        ]
+      },
+      "explanation": "Ekor Garuda berbulu 8, melambangkan bulan Agustus."
+    },
+    {
+      "id": "pancasila.sd-b.0018",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Berapa helai bulu pada pangkal ekor Garuda Pancasila?"
+      },
+      "answer": "19",
+      "payload": {
+        "options": [
+          "19",
+          "17",
+          "8",
+          "45"
+        ]
+      },
+      "explanation": "Pangkal ekor Garuda berbulu 19."
+    },
+    {
+      "id": "pancasila.sd-b.0019",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Berapa helai bulu pada leher Garuda Pancasila?"
+      },
+      "answer": "45",
+      "payload": {
+        "options": [
+          "45",
+          "19",
+          "17",
+          "8"
+        ]
+      },
+      "explanation": "Leher Garuda berbulu 45."
+    },
+    {
+      "id": "pancasila.sd-b.0020",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Jumlah bulu Garuda Pancasila melambangkan tanggal apa?"
+      },
+      "answer": "17 Agustus 1945",
+      "payload": {
+        "options": [
+          "1 Juni 1945",
+          "28 Oktober 1928",
+          "17 Agustus 1945",
+          "22 Juni 1945"
+        ]
+      },
+      "explanation": "Bulu 17, 8, dan 1945 melambangkan tanggal Proklamasi, 17 Agustus 1945."
+    },
+    {
+      "id": "pancasila.sd-b.0021",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Warna merah pada bendera Indonesia melambangkan apa?"
+      },
+      "answer": "keberanian",
+      "payload": {
+        "options": [
+          "kedamaian",
+          "keberanian",
+          "kesucian",
+          "kesuburan"
+        ]
+      },
+      "explanation": "Merah melambangkan keberanian, putih melambangkan kesucian."
+    },
+    {
+      "id": "pancasila.sd-b.0022",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Warna putih pada bendera Indonesia melambangkan apa?"
+      },
+      "answer": "kesucian",
+      "payload": {
+        "options": [
+          "kemakmuran",
+          "kesucian",
+          "kesuburan",
+          "keberanian"
+        ]
+      },
+      "explanation": "Putih melambangkan kesucian, merah melambangkan keberanian."
+    },
+    {
+      "id": "pancasila.sd-b.0023",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Apa arti semboyan Bhinneka Tunggal Ika?"
+      },
+      "answer": "berbeda-beda tetapi tetap satu",
+      "payload": {
+        "options": [
+          "bersatu kita teguh",
+          "gotong royong",
+          "maju terus pantang mundur",
+          "berbeda-beda tetapi tetap satu"
+        ]
+      },
+      "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu."
+    },
+    {
+      "id": "pancasila.sd-b.0024",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Berapa jumlah mata rantai pada lambang sila kedua?"
+      },
+      "answer": "17",
+      "payload": {
+        "options": [
+          "45",
+          "17",
+          "9",
+          "8"
+        ]
+      },
+      "explanation": "Rantai sila kedua terdiri dari 17 mata rantai: 9 bulat dan 8 persegi."
+    },
+    {
+      "id": "pancasila.sd-b.0025",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Berapa jumlah mata rantai yang berbentuk bulat pada lambang sila kedua?"
+      },
+      "answer": "9",
+      "payload": {
+        "options": [
+          "17",
+          "9",
+          "8",
+          "5"
+        ]
+      },
+      "explanation": "Mata rantai bulat berjumlah 9 dan mata rantai persegi berjumlah 8."
+    },
+    {
+      "id": "pancasila.sd-b.0026",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Berapa jumlah mata rantai yang berbentuk persegi pada lambang sila kedua?"
+      },
+      "answer": "8",
+      "payload": {
+        "options": [
+          "17",
+          "9",
+          "5",
+          "8"
+        ]
+      },
+      "explanation": "Mata rantai persegi berjumlah 8 dan mata rantai bulat berjumlah 9."
+    },
+    {
+      "id": "pancasila.sd-b.0027",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Lebar bendera Indonesia adalah berapa bagian dari panjangnya?"
+      },
+      "answer": "2/3",
+      "payload": {
+        "options": [
+          "1/2",
+          "3/4",
+          "2/3",
+          "1/3"
+        ]
+      },
+      "explanation": "Lebar bendera Indonesia adalah 2/3 dari panjangnya."
+    },
+    {
+      "id": "pancasila.sd-b.0028",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Pilih jawaban yang benar.",
+        "text": "Tanggal berapa diperingati sebagai Hari Lahir Pancasila?"
+      },
+      "answer": "1 Juni",
+      "payload": {
+        "options": [
+          "17 Agustus",
+          "1 Oktober",
+          "1 Juni",
+          "28 Oktober"
+        ]
+      },
+      "explanation": "Hari Lahir Pancasila diperingati setiap 1 Juni."
+    }
+  ]
+}

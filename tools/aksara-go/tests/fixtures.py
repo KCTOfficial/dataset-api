@@ -20,6 +20,10 @@ def meta_for(game_id, segments=None, **overrides):
         "colorToken": spec["colorToken"],
         "segments": segments if segments is not None else spec["segments"],
     }
+    if spec["minClient"] != 1:
+        meta["minClient"] = spec["minClient"]
+        if spec["contentKind"] == "curated":
+            meta["sources"] = [{"title": "Contoh rujukan", "url": "https://id.wikipedia.org/"}]
     meta.update(overrides)
     return meta
 

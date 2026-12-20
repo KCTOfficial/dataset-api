@@ -1,4 +1,8 @@
-"""Build `aksara-go/manifest.json` from the files on disk (never edited by hand)."""
+"""Build the dataset manifests from the files on disk (never edited by hand).
+
+`manifest.json` lists the games a level-1 client can render (`minClient` 1). For every higher
+level N up to the highest `minClient`, `manifest-N.json` lists the games with `minClient` <= N.
+All manifests share one `datasetVersion`."""
 
 import os
 import re
@@ -19,6 +23,31 @@ def segment_files(game_dir):
     return [s for s in catalog.SEGMENT_ORDER if s in present]
 
 
+MANIFEST_NAME = re.compile(r"^manifest(?:-([2-9]|[1-9][0-9]+))?\.json$")
+
+
+def manifest_name(level):
+    return "manifest.json" if level == 1 else f"manifest-{level}.json"
+
+
+def min_client(meta):
+    value = meta.get("minClient", 1) if isinstance(meta, dict) else 1
+    return value if isinstance(value, int) and not isinstance(value, bool) and value >= 1 else 1
+
+
+def read_meta(root, game_id):
+    try:
+        raw = jsonio.read_bytes(os.path.join(root, game_id, "meta.json"))
+        return raw, jsonio.loads(raw)
+    except (OSError, ValueError):
+        return b"", {}
+
+
+def max_level(root):
+    """Highest client level any game needs (at least 1)."""
+    return max([1] + [min_client(read_meta(root, g)[1]) for g in game_folders(root)])
+
+
 def file_status(meta, segment, digest, valid):
     """Procedural: reviewed when valid. Curated: reviewed only if the reviewed checksum still matches."""
     if meta.get("contentKind") == "procedural":
@@ -27,17 +56,15 @@ def file_status(meta, segment, digest, valid):
     return "reviewed" if valid and isinstance(review, dict) and review.get("sha256") == digest else "draft"
 
 
-def build(root, invalid_paths=frozenset(), version=None):
-    """Return the manifest object. `invalid_paths` are relative file paths that failed validation."""
+def build(root, invalid_paths=frozenset(), version=None, level=1):
+    """Return the manifest object for client `level`. `invalid_paths` are relative file paths that failed
+    validation."""
     games = []
     for game_id in game_folders(root):
         game_dir = os.path.join(root, game_id)
-        meta_path = os.path.join(game_dir, "meta.json")
-        try:
-            meta_raw = jsonio.read_bytes(meta_path)
-            meta = jsonio.loads(meta_raw)
-        except (OSError, ValueError):
-            meta_raw, meta = b"", {}
+        meta_raw, meta = read_meta(root, game_id)
+        if min_client(meta) > level:
+            continue
         files = []
         for segment in segment_files(game_dir):
             rel = f"{game_id}/{segment}.json"

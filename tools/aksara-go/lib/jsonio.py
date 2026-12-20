@@ -10,11 +10,13 @@ import os
 
 FILE_KEYS = ["schemaVersion", "gameId", "segment", "jenjang", "interaction", "questions"]
 QUESTION_KEYS = ["id", "difficulty", "interaction", "prompt", "answer", "payload", "explanation"]
-PROMPT_KEYS = ["text", "hint", "emoji", "number", "letters", "sequence", "left", "right"]
+PROMPT_KEYS = ["instruction", "text", "hint", "emoji", "number", "letters", "sequence", "left", "right"]
 META_KEYS = [
     "gameId", "title", "description", "category", "contentKind", "interaction",
-    "instruction", "emoji", "colorToken", "segments", "review",
+    "instruction", "emoji", "colorToken", "segments", "minClient", "sources", "review",
 ]
+
+SOURCE_KEYS = ["title", "url", "citation"]
 
 
 class DuplicateKeyError(ValueError):
@@ -57,6 +59,8 @@ def canonical_meta(meta):
     meta = _ordered(meta, META_KEYS)
     if isinstance(meta.get("review"), dict):
         meta["review"] = _sorted_dict(meta["review"])
+    if isinstance(meta.get("sources"), list):
+        meta["sources"] = [_ordered(s, SOURCE_KEYS) if isinstance(s, dict) else s for s in meta["sources"]]
     return meta
 
 

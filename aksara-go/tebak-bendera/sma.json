@@ -1,0 +1,755 @@
+{
+  "schemaVersion": 1,
+  "gameId": "tebak-bendera",
+  "segment": "sma",
+  "jenjang": "SMA",
+  "interaction": "MULTI_CHOICE",
+  "questions": [
+    {
+      "id": "tebak-bendera.sma.0001",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇧🇦"
+      },
+      "answer": "Bosnia dan Herzegovina",
+      "payload": {
+        "options": [
+          "Siprus",
+          "Bolivia",
+          "Yaman",
+          "Bosnia dan Herzegovina"
+        ]
+      },
+      "explanation": "Ini bendera Bosnia dan Herzegovina, negara di benua Eropa."
+    },
+    {
+      "id": "tebak-bendera.sma.0004",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇳🇮"
+      },
+      "answer": "Nikaragua",
+      "payload": {
+        "options": [
+          "Republik Demokratik Kongo",
+          "Nikaragua",
+          "Jibuti",
+          "Burundi"
+        ]
+      },
+      "explanation": "Ini bendera Nikaragua, negara di benua Amerika Utara."
+    },
+    {
+      "id": "tebak-bendera.sma.0007",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇨🇫"
+      },
+      "answer": "Republik Afrika Tengah",
+      "payload": {
+        "options": [
+          "Republik Afrika Tengah",
+          "Siprus",
+          "Montenegro",
+          "Mozambik"
+        ]
+      },
+      "explanation": "Ini bendera Republik Afrika Tengah, negara di benua Afrika."
+    },
+    {
+      "id": "tebak-bendera.sma.0010",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇵🇾"
+      },
+      "answer": "Paraguay",
+      "payload": {
+        "options": [
+          "Paraguay",
+          "Bahrain",
+          "Bulgaria",
+          "Suriname"
+        ]
+      },
+      "explanation": "Ini bendera Paraguay, negara di benua Amerika Selatan."
+    },
+    {
+      "id": "tebak-bendera.sma.0013",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇧🇧"
+      },
+      "answer": "Barbados",
+      "payload": {
+        "options": [
+          "Barbados",
+          "Vanuatu",
+          "Tuvalu",
+          "Gambia"
+        ]
+      },
+      "explanation": "Ini bendera Barbados, negara di benua Amerika Utara."
+    },
+    {
+      "id": "tebak-bendera.sma.0016",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇧🇯"
+      },
+      "answer": "Benin",
+      "payload": {
+        "options": [
+          "Libya",
+          "Guyana",
+          "Kepulauan Marshall",
+          "Benin"
+        ]
+      },
+      "explanation": "Ini bendera Benin, negara di benua Afrika."
+    },
+    {
+      "id": "tebak-bendera.sma.0021",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇰🇬"
+      },
+      "answer": "Kirgizstan",
+      "payload": {
+        "options": [
+          "Grenada",
+          "Paraguay",
+          "Panama",
+          "Kirgizstan"
+        ]
+      },
+      "explanation": "Ini bendera Kirgizstan, negara di benua Asia."
+    },
+    {
+      "id": "tebak-bendera.sma.0024",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇹🇲"
+      },
+      "answer": "Turkmenistan",
+      "payload": {
+        "options": [
+          "Turkmenistan",
+          "Moldova",
+          "Gabon",
+          "Dominika"
+        ]
+      },
+      "explanation": "Ini bendera Turkmenistan, negara di benua Asia."
+    },
+    {
+      "id": "tebak-bendera.sma.0027",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇧🇫"
+      },
+      "answer": "Burkina Faso",
+      "payload": {
+        "options": [
+          "El Salvador",
+          "Panama",
+          "Mali",
+          "Burkina Faso"
+        ]
+      },
+      "explanation": "Ini bendera Burkina Faso, negara di benua Afrika."
+    },
+    {
+      "id": "tebak-bendera.sma.0029",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇱🇧"
+      },
+      "answer": "Lebanon",
+      "payload": {
+        "options": [
+          "Azerbaijan",
+          "Lebanon",
+          "Slovenia",
+          "Angola"
+        ]
+      },
+      "explanation": "Ini bendera Lebanon, negara di benua Asia."
+    },
+    {
+      "id": "tebak-bendera.sma.0032",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇲🇻"
+      },
+      "answer": "Maladewa",
+      "payload": {
+        "options": [
+          "Maladewa",
+          "Oman",
+          "San Marino",
+          "Mikronesia"
+        ]
+      },
+      "explanation": "Ini bendera Maladewa, negara di benua Asia."
+    },
+    {
+      "id": "tebak-bendera.sma.0035",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇧🇾"
+      },
+      "answer": "Belarus",
+      "payload": {
+        "options": [
+          "Belarus",
+          "Gambia",
+          "Republik Afrika Tengah",
+          "Angola"
+        ]
+      },
+      "explanation": "Ini bendera Belarus, negara di benua Eropa."
+    },
+    {
+      "id": "tebak-bendera.sma.0038",
+      "difficulty": 3,
+      "prompt": {
+        "instruction": "Bendera negara manakah ini?",
+        "text": "Tebak nama negaranya!",
+        "emoji": "🇵🇼"
+      },
+      "answer": "Palau",
+      "payload": {
+        "options": [
+          "Bhutan",
+          "Malta",
+          "Palau",
+          "Andorra"
+        ]
+      },
+      "explanation": "Ini bendera Palau, negara di benua Australia dan Oseania."
+    },
+    {
+      "id": "tebak-bendera.sma.0002",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Tuvalu"
+      },
+      "answer": "🇹🇻",
+      "payload": {
+        "options": [
+          "🇹🇹",
+          "🇲🇬",
+          "🇹🇻",
+          "🇧🇧"
+        ]
+      },
+      "explanation": "Ini bendera Tuvalu, negara di benua Australia dan Oseania."
+    },
+    {
+      "id": "tebak-bendera.sma.0005",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Kazakhstan"
+      },
+      "answer": "🇰🇿",
+      "payload": {
+        "options": [
+          "🇭🇹",
+          "🇲🇱",
+          "🇰🇿",
+          "🇵🇾"
+        ]
+      },
+      "explanation": "Ini bendera Kazakhstan."
+    },
+    {
+      "id": "tebak-bendera.sma.0008",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Republik Dominika"
+      },
+      "answer": "🇩🇴",
+      "payload": {
+        "options": [
+          "🇩🇴",
+          "🇧🇬",
+          "🇬🇲",
+          "🇰🇮"
+        ]
+      },
+      "explanation": "Ini bendera Republik Dominika, negara di benua Amerika Utara."
+    },
+    {
+      "id": "tebak-bendera.sma.0011",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Maladewa"
+      },
+      "answer": "🇲🇻",
+      "payload": {
+        "options": [
+          "🇿🇼",
+          "🇲🇻",
+          "🇲🇰",
+          "🇬🇳"
+        ]
+      },
+      "explanation": "Ini bendera Maladewa, negara di benua Asia."
+    },
+    {
+      "id": "tebak-bendera.sma.0014",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Azerbaijan"
+      },
+      "answer": "🇦🇿",
+      "payload": {
+        "options": [
+          "🇹🇻",
+          "🇦🇿",
+          "🇬🇹",
+          "🇰🇲"
+        ]
+      },
+      "explanation": "Ini bendera Azerbaijan."
+    },
+    {
+      "id": "tebak-bendera.sma.0017",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Barbados"
+      },
+      "answer": "🇧🇧",
+      "payload": {
+        "options": [
+          "🇳🇪",
+          "🇬🇳",
+          "🇧🇧",
+          "🇬🇶"
+        ]
+      },
+      "explanation": "Ini bendera Barbados, negara di benua Amerika Utara."
+    },
+    {
+      "id": "tebak-bendera.sma.0019",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Belize"
+      },
+      "answer": "🇧🇿",
+      "payload": {
+        "options": [
+          "🇱🇸",
+          "🇧🇿",
+          "🇹🇻",
+          "🇨🇫"
+        ]
+      },
+      "explanation": "Ini bendera Belize, negara di benua Amerika Utara."
+    },
+    {
+      "id": "tebak-bendera.sma.0022",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Nauru"
+      },
+      "answer": "🇳🇷",
+      "payload": {
+        "options": [
+          "🇳🇷",
+          "🇱🇻",
+          "🇸🇱",
+          "🇧🇬"
+        ]
+      },
+      "explanation": "Ini bendera Nauru, negara di benua Australia dan Oseania."
+    },
+    {
+      "id": "tebak-bendera.sma.0025",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Malta"
+      },
+      "answer": "🇲🇹",
+      "payload": {
+        "options": [
+          "🇷🇼",
+          "🇩🇲",
+          "🇲🇭",
+          "🇲🇹"
+        ]
+      },
+      "explanation": "Ini bendera Malta, negara di benua Eropa."
+    },
+    {
+      "id": "tebak-bendera.sma.0028",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Bolivia"
+      },
+      "answer": "🇧🇴",
+      "payload": {
+        "options": [
+          "🇧🇴",
+          "🇲🇩",
+          "🇸🇴",
+          "🇳🇦"
+        ]
+      },
+      "explanation": "Ini bendera Bolivia, negara di benua Amerika Selatan."
+    },
+    {
+      "id": "tebak-bendera.sma.0030",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Bulgaria"
+      },
+      "answer": "🇧🇬",
+      "payload": {
+        "options": [
+          "🇲🇬",
+          "🇹🇻",
+          "🇧🇮",
+          "🇧🇬"
+        ]
+      },
+      "explanation": "Ini bendera Bulgaria, negara di benua Eropa."
+    },
+    {
+      "id": "tebak-bendera.sma.0033",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Ekuador"
+      },
+      "answer": "🇪🇨",
+      "payload": {
+        "options": [
+          "🇱🇮",
+          "🇪🇨",
+          "🇸🇧",
+          "🇸🇲"
+        ]
+      },
+      "explanation": "Ini bendera Ekuador, negara di benua Amerika Selatan."
+    },
+    {
+      "id": "tebak-bendera.sma.0036",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Belarus"
+      },
+      "answer": "🇧🇾",
+      "payload": {
+        "options": [
+          "🇸🇧",
+          "🇧🇦",
+          "🇧🇾",
+          "🇦🇲"
+        ]
+      },
+      "explanation": "Ini bendera Belarus, negara di benua Eropa."
+    },
+    {
+      "id": "tebak-bendera.sma.0039",
+      "difficulty": 4,
+      "prompt": {
+        "instruction": "Pilih bendera negara ini.",
+        "text": "Burkina Faso"
+      },
+      "answer": "🇧🇫",
+      "payload": {
+        "options": [
+          "🇬🇲",
+          "🇱🇹",
+          "🇧🇫",
+          "🇵🇾"
+        ]
+      },
+      "explanation": "Ini bendera Burkina Faso, negara di benua Afrika."
+    },
+    {
+      "id": "tebak-bendera.sma.0003",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Republik Dominika",
+        "emoji": "🇩🇴"
+      },
+      "answer": "Amerika Utara",
+      "payload": {
+        "options": [
+          "Eropa",
+          "Australia dan Oseania",
+          "Afrika",
+          "Amerika Utara"
+        ]
+      },
+      "explanation": "Republik Dominika terletak di benua Amerika Utara."
+    },
+    {
+      "id": "tebak-bendera.sma.0006",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Tajikistan",
+        "emoji": "🇹🇯"
+      },
+      "answer": "Asia",
+      "payload": {
+        "options": [
+          "Australia dan Oseania",
+          "Amerika Selatan",
+          "Asia",
+          "Eropa"
+        ]
+      },
+      "explanation": "Tajikistan terletak di benua Asia."
+    },
+    {
+      "id": "tebak-bendera.sma.0009",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Burkina Faso",
+        "emoji": "🇧🇫"
+      },
+      "answer": "Afrika",
+      "payload": {
+        "options": [
+          "Australia dan Oseania",
+          "Amerika Utara",
+          "Afrika",
+          "Asia"
+        ]
+      },
+      "explanation": "Burkina Faso terletak di benua Afrika."
+    },
+    {
+      "id": "tebak-bendera.sma.0012",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Mozambik",
+        "emoji": "🇲🇿"
+      },
+      "answer": "Afrika",
+      "payload": {
+        "options": [
+          "Amerika Selatan",
+          "Eropa",
+          "Afrika",
+          "Amerika Utara"
+        ]
+      },
+      "explanation": "Mozambik terletak di benua Afrika."
+    },
+    {
+      "id": "tebak-bendera.sma.0015",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Lebanon",
+        "emoji": "🇱🇧"
+      },
+      "answer": "Asia",
+      "payload": {
+        "options": [
+          "Asia",
+          "Amerika Utara",
+          "Eropa",
+          "Amerika Selatan"
+        ]
+      },
+      "explanation": "Lebanon terletak di benua Asia."
+    },
+    {
+      "id": "tebak-bendera.sma.0018",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Turkmenistan",
+        "emoji": "🇹🇲"
+      },
+      "answer": "Asia",
+      "payload": {
+        "options": [
+          "Eropa",
+          "Amerika Selatan",
+          "Australia dan Oseania",
+          "Asia"
+        ]
+      },
+      "explanation": "Turkmenistan terletak di benua Asia."
+    },
+    {
+      "id": "tebak-bendera.sma.0020",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Grenada",
+        "emoji": "🇬🇩"
+      },
+      "answer": "Amerika Utara",
+      "payload": {
+        "options": [
+          "Amerika Utara",
+          "Amerika Selatan",
+          "Eropa",
+          "Asia"
+        ]
+      },
+      "explanation": "Grenada terletak di benua Amerika Utara."
+    },
+    {
+      "id": "tebak-bendera.sma.0023",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "San Marino",
+        "emoji": "🇸🇲"
+      },
+      "answer": "Eropa",
+      "payload": {
+        "options": [
+          "Amerika Utara",
+          "Asia",
+          "Afrika",
+          "Eropa"
+        ]
+      },
+      "explanation": "San Marino terletak di benua Eropa."
+    },
+    {
+      "id": "tebak-bendera.sma.0026",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Panama",
+        "emoji": "🇵🇦"
+      },
+      "answer": "Amerika Utara",
+      "payload": {
+        "options": [
+          "Amerika Utara",
+          "Amerika Selatan",
+          "Asia",
+          "Australia dan Oseania"
+        ]
+      },
+      "explanation": "Panama terletak di benua Amerika Utara."
+    },
+    {
+      "id": "tebak-bendera.sma.0031",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Rwanda",
+        "emoji": "🇷🇼"
+      },
+      "answer": "Afrika",
+      "payload": {
+        "options": [
+          "Asia",
+          "Australia dan Oseania",
+          "Amerika Selatan",
+          "Afrika"
+        ]
+      },
+      "explanation": "Rwanda terletak di benua Afrika."
+    },
+    {
+      "id": "tebak-bendera.sma.0034",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Yaman",
+        "emoji": "🇾🇪"
+      },
+      "answer": "Asia",
+      "payload": {
+        "options": [
+          "Amerika Selatan",
+          "Afrika",
+          "Asia",
+          "Eropa"
+        ]
+      },
+      "explanation": "Yaman terletak di benua Asia."
+    },
+    {
+      "id": "tebak-bendera.sma.0037",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Uganda",
+        "emoji": "🇺🇬"
+      },
+      "answer": "Afrika",
+      "payload": {
+        "options": [
+          "Eropa",
+          "Afrika",
+          "Amerika Utara",
+          "Asia"
+        ]
+      },
+      "explanation": "Uganda terletak di benua Afrika."
+    },
+    {
+      "id": "tebak-bendera.sma.0040",
+      "difficulty": 5,
+      "prompt": {
+        "instruction": "Negara ini terletak di benua apa?",
+        "text": "Barbados",
+        "emoji": "🇧🇧"
+      },
+      "answer": "Amerika Utara",
+      "payload": {
+        "options": [
+          "Australia dan Oseania",
+          "Afrika",
+          "Eropa",
+          "Amerika Utara"
+        ]
+      },
+      "explanation": "Barbados terletak di benua Amerika Utara."
+    }
+  ]
+}
