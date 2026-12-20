@@ -40,7 +40,11 @@ KELOMPOK = ("kenalan", "menulis", "jagoan")
 KELEBIHAN = ("rajin", "teliti", "tekun", "susun", "hitung", "kenal", "semangat")
 PUJIAN = ("hebat", "bagus", "cobaLagi", "benar", "salahHitung")
 NILAI_TULIS_TINGKAT = ("bawaan", "krayon", "pensil", "pulpen", "penaEmas")
-NILAI_TULIS_RENTANG = {"zona": (0, 1), "luruh": (0.1, 3), "bobotArah": (0, 1)}
+NILAI_TULIS_RENTANG = {
+    "zona": (0, 1), "luruh": (0.1, 3), "bobotArah": (0, 1),
+    # feature-titik-boleh-terlewat
+    "ambangLanjut": (0.5, 1), "ambangTigaBintang": (0, 1), "maksLompat": (0, 3),
+}
 # Kalimat suara dashboard (SuaraDashboard di aplikasi) dan penanda yang wajib ada di kalimat itu.
 SUARA_DASHBOARD = {
     "sapa": ("nama",), "sapaLanjut": (), "sapaTanpaNama": (), "main": (), "lanjut": (), "buku": (), "pemain": (),
@@ -466,6 +470,8 @@ def check_aturan(p: Problems, data: dict[str, dict]) -> None:
             lo, hi = NILAI_TULIS_RENTANG[f]
             if not isinstance(val, (int, float)) or isinstance(val, bool) or not lo <= val <= hi:
                 p.add(rel, f"nilaiTulis.{lvl}.{f} harus angka {lo} sampai {hi}: {val}")
+            elif f == "maksLompat" and not isinstance(val, int):
+                p.add(rel, f"nilaiTulis.{lvl}.maksLompat harus bilangan bulat: {val}")
 
 
 def check_suara(p: Problems, data: dict[str, dict]) -> None:
